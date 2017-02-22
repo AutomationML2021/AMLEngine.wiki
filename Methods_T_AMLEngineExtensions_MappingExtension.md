@@ -1,0 +1,26 @@
+# MappingExtension Methods
+ 
+
+The <a href="T_AMLEngineExtensions_MappingExtension">MappingExtension</a> type exposes the following members.
+
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_FindCaexObjectByName">FindCaexObjectByName</a></td><td>
+Find a Caex-Object by Name in the provided Collection of CAEXObjects</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_GetAllInternalElementsDeep">GetAllInternalElementsDeep</a></td><td>
+Gets all Internal Elements of a SystemUnitClass and its SubElements</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_GetAllPropertySetElementsDeep">GetAllPropertySetElementsDeep</a></td><td>
+Get all InternalElements of the SystemUnitClass, which are PropertySets, regardless of there nesting level</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_GetOwnAndDerivedAttributes">GetOwnAndDerivedAttributes</a></td><td>
+Get all Attributes of the CAEXObjects, including all own and derived attributes</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_HasMappingToSystemUnitAttribute">HasMappingToSystemUnitAttribute</a></td><td>
+An InternalElement is searched for a MappingObject, which has an AttributeNameMapping with a SystemUnitAttributeName, which is equal to the name of the input attribute</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_InternalElementDirectlyMappsToSystemUnitClass">InternalElementDirectlyMappsToSystemUnitClass</a></td><td>
+Test, if an InternalElements RoleRequirement ist directly supported from any SupportedRole of the SystemUnitClass</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_InternalElementMappsToSystemUnitClassWithAncestorRole">InternalElementMappsToSystemUnitClassWithAncestorRole</a></td><td>
+Test, if an InternalElements RoleRequirement is supported from any SupportedRole of the SystemUnitClass and the SupportedRole is an Ancestor of the Required Role. The returned result is the Ancestor Generation of the Supported Role (-1=no Ancestor, 0=Identical, 1=Parent, 2=GrandParent, ...)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_IsPropertySetElement">IsPropertySetElement</a></td><td>
+An InternalElement is checked, whether its required role is derived from the AutomationML PropertySet RoleClass. This RoleClass is identified via its Path which should be <a href="F_AMLEngineExtensions_MappingExtension_AutomationMLPropertySetRoleClassReference">AutomationMLPropertySetRoleClassReference</a></td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_IsPropertySetRoleClass">IsPropertySetRoleClass</a></td><td>
+This Methods tests. if a role class is derived from the AutomationMLBaseRoleClass - PropertySet.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_PropertySetAttributeMapping">PropertySetAttributeMapping</a></td><td>
+This Extension Methods performs a search on the systemUnitClass and its elements for any InternalElement with an assigned PropertySet and an assigned MappingObject and AttributeNameMapping, which has a SystemUnitAttributeName, which maps to the Name of the input attribute. It returns the InternalElement Object, if it is found, otherwise the result is null</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_AMLEngineExtensions_MappingExtension_RoleRequirementIsSupportedBySystemUnitClass">RoleRequirementIsSupportedBySystemUnitClass</a></td><td>
+Test, if RoleRequirement ist directly supported from any SupportedRole of the SystemUnitClass</td></tr></table>&nbsp;
+<a href="#mappingextension-methods">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_AMLEngineExtensions_MappingExtension">MappingExtension Class</a><br /><a href="N_AMLEngineExtensions">AMLEngineExtensions Namespace</a><br />
