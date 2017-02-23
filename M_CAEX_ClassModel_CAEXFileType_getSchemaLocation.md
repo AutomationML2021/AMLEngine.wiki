@@ -3,7 +3,7 @@
 
 Get the CAEX Schema location of this xml document
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Get the CAEX Schema location of this xml document
 public string getSchemaLocation()
 ```
 
-**VB**<br />
-``` VB
-Public Function getSchemaLocation As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ getSchemaLocation()
-```
-
-**J#**<br />
-``` J#
-public String getSchemaLocation()
 ```
 
 

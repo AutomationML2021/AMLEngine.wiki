@@ -6,7 +6,7 @@ Struct for modeling meta information as defined in the AutomationML standard
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.MetaInformation<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.MetaInformation<br />
 public class MetaInformation
 ```
 
-**VB**<br />
-``` VB
-Public Class MetaInformation
-```
-
 **C++**<br />
 ``` C++
 public ref class MetaInformation
-```
-
-**J#**<br />
-``` J#
-public class MetaInformation
 ```
 
 The MetaInformation type exposes the following members.

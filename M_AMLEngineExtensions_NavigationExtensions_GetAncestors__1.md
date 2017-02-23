@@ -3,7 +3,7 @@
 
 Gets all Ancestors in the Hierarchy of the specified Caex-Object, which are of Type T
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,14 +16,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAncestors(Of T As CAEXBasicObject) ( 
-	obj As CAEXBasicObject
-) As IEnumerable(Of T)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,11 +25,6 @@ where T : CAEXBasicObject
 static IEnumerable<T>^ GetAncestors(
 	CAEXBasicObject^ obj
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

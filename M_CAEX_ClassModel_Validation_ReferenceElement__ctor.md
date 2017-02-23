@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_Validation_ReferenceElement">ReferenceElement</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public ReferenceElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	element As XmlElement,
-	refAttributeName As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 ReferenceElement(
 	XmlElement^ element, 
 	String^ refAttributeName
-)
-```
-
-**J#**<br />
-``` J#
-public ReferenceElement(
-	XmlElement element,
-	String refAttributeName
 )
 ```
 

@@ -6,7 +6,7 @@ Helper class containing useful methods for handling aml documents
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.BasicExtensions<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.BasicExtensions<br />
 public static class BasicExtensions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class BasicExtensions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class BasicExtensions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class BasicExtensions
 ```
 
 The BasicExtensions type exposes the following members.

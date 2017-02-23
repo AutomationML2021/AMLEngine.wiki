@@ -10,7 +10,7 @@ Gets the count.</td></tr><tr><td>![Public property](media/pubproperty.gif "Publi
 Gets a value indicating whether this <a href="T_CAEX_ClassModel_AttributeType_MemberElement_Value2">AttributeType.MemberElement_Value2</a> is exists.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_MemberElement_Value2_First">First</a></td><td>
 Gets the first.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_MemberElement_Value2_Info">Info</a></td><td>
 Gets the information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_MemberElement_Value2_Item">Item</a></td><td>
-Gets the <a href="T_CAEX_ClassModel_xs_anyType">anyType</a> with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_MemberElement_Value2_Last">Last</a></td><td>
+Gets the anyType with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_MemberElement_Value2_Last">Last</a></td><td>
 Gets the last.</td></tr></table>&nbsp;
 <a href="#memberelement_value2-properties">Back to Top</a>
 

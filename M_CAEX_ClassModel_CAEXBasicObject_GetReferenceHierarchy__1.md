@@ -3,7 +3,7 @@
 
 Getting the reference hierarchy. hierarchy is build up as a queue. the most specialized class is first one in queue
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,13 +16,6 @@ where T : class, IClassWithBaseClassReference
 
 ```
 
-**VB**<br />
-``` VB
-Public Function GetReferenceHierarchy(Of T As {Class, IClassWithBaseClassReference}) ( 
-	startElement As T
-) As Queue(Of IClassWithBaseClassReference)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,11 +24,6 @@ where T : ref class, IClassWithBaseClassReference
 virtual Queue<IClassWithBaseClassReference^>^ GetReferenceHierarchy(
 	T startElement
 ) sealed
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

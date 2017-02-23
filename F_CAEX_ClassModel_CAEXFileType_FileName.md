@@ -3,7 +3,7 @@
 
 The file name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The file name
 public CAEXFileType.MemberAttribute_FileName FileName
 ```
 
-**VB**<br />
-``` VB
-Public FileName As CAEXFileType.MemberAttribute_FileName
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXFileType.MemberAttribute_FileName^ FileName
-```
-
-**J#**<br />
-``` J#
-public CAEXFileType.MemberAttribute_FileName FileName
 ```
 
 

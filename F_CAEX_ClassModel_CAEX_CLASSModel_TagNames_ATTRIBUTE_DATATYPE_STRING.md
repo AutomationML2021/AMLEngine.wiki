@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'AttributeDataType'. CAEX-Wrapper is <a href="T_CAEX_ClassModel_AttributeDataTypeType">AttributeDataTypeType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'AttributeDataType'. CAEX-Wrapper is <a href="T_CAE
 public const string ATTRIBUTE_DATATYPE_STRING = "AttributeDataType"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_DATATYPE_STRING As String = "AttributeDataType"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_DATATYPE_STRING = "AttributeDataType"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_DATATYPE_STRING
 ```
 
 

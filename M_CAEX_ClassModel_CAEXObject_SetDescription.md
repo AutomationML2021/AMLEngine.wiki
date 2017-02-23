@@ -3,7 +3,7 @@
 
 This method sets a description. If no description exists, it is created.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void SetDescription(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub SetDescription ( 
-	description As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void SetDescription(
 	String^ description
-)
-```
-
-**J#**<br />
-``` J#
-public void SetDescription(
-	String description
 )
 ```
 

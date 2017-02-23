@@ -5,7 +5,7 @@
 
 Sets the value for the RefBaseClassPath attribute
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,27 +15,12 @@ Sets the value for the RefBaseClassPath attribute
 string SetRefBaseClassPath { set; }
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute("SetRefBaseClassPath is deprecated, please use ReferencedClassPath instead.")>
-WriteOnly Property SetRefBaseClassPath As String
-	Set
-```
-
 **C++**<br />
 ``` C++
 [ObsoleteAttribute(L"SetRefBaseClassPath is deprecated, please use ReferencedClassPath instead.")]
 property String^ SetRefBaseClassPath {
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-/** @attribute ObsoleteAttribute("SetRefBaseClassPath is deprecated, please use ReferencedClassPath instead.") */
-void set_SetRefBaseClassPath(String value)
-
 ```
 
 

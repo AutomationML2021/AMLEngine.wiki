@@ -3,7 +3,7 @@
 
 Importing a RoleClassLib from another document context. Unlike method Insert_RoleClassLibHierarchy(..) RoleClassLibs that are coming from other files can be inserted.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public RoleClassLibType Import_RoleClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Import_RoleClassLibHierarchy ( 
-	roleClassLib As RoleClassLibType
-) As RoleClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleClassLibType^ Import_RoleClassLibHierarchy(
 	RoleClassLibType^ roleClassLib
-)
-```
-
-**J#**<br />
-``` J#
-public RoleClassLibType Import_RoleClassLibHierarchy(
-	RoleClassLibType roleClassLib
 )
 ```
 

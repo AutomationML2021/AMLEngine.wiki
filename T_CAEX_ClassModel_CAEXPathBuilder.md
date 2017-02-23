@@ -6,7 +6,7 @@ The Class PathSeparator contains Path Analysis and Path Building Methods as they
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXPathBuilder<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXPathBuilder<br />
 public static class CAEXPathBuilder
 ```
 
-**VB**<br />
-``` VB
-Public NotInheritable Class CAEXPathBuilder
-```
-
 **C++**<br />
 ``` C++
 public ref class CAEXPathBuilder abstract sealed
-```
-
-**J#**<br />
-``` J#
-public final class CAEXPathBuilder
 ```
 
 The CAEXPathBuilder type exposes the following members.

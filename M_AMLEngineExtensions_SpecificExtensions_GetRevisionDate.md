@@ -3,7 +3,7 @@
 
 returns the RevisionDate of the current Revision object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static DateTime GetRevisionDate(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetRevisionDate ( 
-	revision As RevisionType
-) As DateTime
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static DateTime GetRevisionDate(
 	RevisionType^ revision
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static DateTime GetRevisionDate(
-	RevisionType revision
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Creates a new list attribute for an element which can have attributes.
 
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -19,19 +19,6 @@ public static AttributeType CreateListAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function CreateListAttribute ( 
-	element As IObjectWithAttributes,
-	attributeName As String,
-	itemsCount As Integer,
-	itemType As String,
-	Optional itemName As String = "item",
-	Optional isOrderedList As Boolean = false
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -43,19 +30,6 @@ static AttributeType^ CreateListAttribute(
 	String^ itemType, 
 	String^ itemName = L"item", 
 	bool isOrderedList = false
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AttributeType CreateListAttribute(
-	IObjectWithAttributes element,
-	String attributeName,
-	int itemsCount,
-	String itemType,
-	String itemName = "item",
-	boolean isOrderedList = false
 )
 ```
 

@@ -6,7 +6,7 @@ Class AutomationMLInterfaceClassLib contains path's to standard interface classe
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.AutomationMLInterfaceClassLib<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.AutomationMLInterfaceClassLib
 public static class AutomationMLInterfaceClassLib
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class AutomationMLInterfaceClassLib
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class AutomationMLInterfaceClassLib abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class AutomationMLInterfaceClassLib
 ```
 
 The AutomationMLInterfaceClassLib type exposes the following members.

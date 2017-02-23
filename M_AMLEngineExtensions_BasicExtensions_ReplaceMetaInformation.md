@@ -3,7 +3,7 @@
 
 This function replaces any existing meta information corresponding to the identical oldWriterID with the new meta information defined in the newMetainformation
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static bool ReplaceMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function ReplaceMetaInformation ( 
-	myCAEXFile As CAEXFileType,
-	oldWriterID As String,
-	newMetainformation As MetaInformation
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static bool ReplaceMetaInformation(
 	CAEXFileType^ myCAEXFile, 
 	String^ oldWriterID, 
 	MetaInformation^ newMetainformation
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean ReplaceMetaInformation(
-	CAEXFileType myCAEXFile,
-	String oldWriterID,
-	MetaInformation newMetainformation
 )
 ```
 

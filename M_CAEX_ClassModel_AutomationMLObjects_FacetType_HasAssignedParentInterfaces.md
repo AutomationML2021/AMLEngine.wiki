@@ -3,7 +3,7 @@
 
 Tests, if there are parent interfaces which are already assigned with the facet
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static bool HasAssignedParentInterfaces(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function HasAssignedParentInterfaces ( 
-	facet As InternalElementType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static bool HasAssignedParentInterfaces(
 	InternalElementType^ facet
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean HasAssignedParentInterfaces(
-	InternalElementType facet
 )
 ```
 

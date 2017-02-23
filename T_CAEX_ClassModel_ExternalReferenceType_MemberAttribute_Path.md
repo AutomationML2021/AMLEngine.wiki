@@ -6,7 +6,7 @@ Class MemberAttribute_Path.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ExternalReferenceType.MemberAttribute_Path<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ExternalReferenceType.MemberAttri
 public class MemberAttribute_Path
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_Path
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_Path
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_Path
 ```
 
 The ExternalReferenceType.MemberAttribute_Path type exposes the following members.

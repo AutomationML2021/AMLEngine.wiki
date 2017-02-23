@@ -3,7 +3,7 @@
 
 The author name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The author name
 public RevisionType.MemberElement_AuthorName AuthorName
 ```
 
-**VB**<br />
-``` VB
-Public AuthorName As RevisionType.MemberElement_AuthorName
-```
-
 **C++**<br />
 ``` C++
 public:
 RevisionType.MemberElement_AuthorName^ AuthorName
-```
-
-**J#**<br />
-``` J#
-public RevisionType.MemberElement_AuthorName AuthorName
 ```
 
 

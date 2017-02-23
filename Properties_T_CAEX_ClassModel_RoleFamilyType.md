@@ -15,7 +15,7 @@ Get the description of this object. The returned object is null when no descript
 Get and set the Frame attribute
  (Inherited from <a href="T_CAEX_ClassModel_RoleClassType">RoleClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleFamilyType_GetRefBaseClassPath">GetRefBaseClassPath</a></td><td>
 Gets the reference base class path.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleFamilyType_IDValue">IDValue</a></td><td>
-Gets the identifier value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleFamilyType_ReferencedClassName">ReferencedClassName</a></td><td>
+Gets the identifier value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleFamilyType_ReferencedClassName">ReferencedClassName</a></td><td>
 Gets the name of the referenced base class.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleFamilyType_ReferencedClassPath">ReferencedClassPath</a></td><td>
 Gets the full path of the referenced base class.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RoleClassType_RefURIAttribute">RefURIAttribute</a></td><td>
 Gets and sets the GeometryReference defined for this object.

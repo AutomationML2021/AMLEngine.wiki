@@ -3,7 +3,7 @@
 
 relationship type for package to part or root part to part relations to a collada part.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ relationship type for package to part or root part to part relations to a collad
 public static readonly AutomationMLContainer.RelationshipType Collada
 ```
 
-**VB**<br />
-``` VB
-Public Shared ReadOnly Collada As AutomationMLContainer.RelationshipType
-```
-
 **C++**<br />
 ``` C++
 public:
 static initonly AutomationMLContainer.RelationshipType^ Collada
-```
-
-**J#**<br />
-``` J#
-public static final AutomationMLContainer.RelationshipType Collada
 ```
 
 

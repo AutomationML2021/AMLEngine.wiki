@@ -3,7 +3,7 @@
 
 Get all internal links from an internal element and all child internal elements (recursive)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<InternalLinkType> GetAllInternalLinks(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAllInternalLinks ( 
-	systemUnitClass As SystemUnitClassType
-) As IEnumerable(Of InternalLinkType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<InternalLinkType^>^ GetAllInternalLinks(
 	SystemUnitClassType^ systemUnitClass
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<InternalLinkType> GetAllInternalLinks(
-	SystemUnitClassType systemUnitClass
 )
 ```
 

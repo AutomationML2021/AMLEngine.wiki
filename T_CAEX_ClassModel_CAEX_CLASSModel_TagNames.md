@@ -6,7 +6,7 @@ Class CAEX_CLASSModel_TagNames.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEX_CLASSModel_TagNames<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEX_CLASSModel_TagNames<br />
 public static class CAEX_CLASSModel_TagNames
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class CAEX_CLASSModel_TagNames
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class CAEX_CLASSModel_TagNames abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class CAEX_CLASSModel_TagNames
 ```
 
 The CAEX_CLASSModel_TagNames type exposes the following members.

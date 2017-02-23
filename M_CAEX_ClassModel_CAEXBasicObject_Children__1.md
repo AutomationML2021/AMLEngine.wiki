@@ -3,7 +3,7 @@
 
 Gets all Children of this instance which are of Type T. This returns only the direct Children.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,21 +14,11 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-Public Function Children(Of T As CAEXBasicObject) As IEnumerable(Of T)
-```
-
 **C++**<br />
 ``` C++
 public:
 generic<typename T>
 where T : CAEXBasicObjectIEnumerable<T>^ Children()
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

@@ -5,7 +5,7 @@
 
 Gets the last attribute node.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,23 +15,11 @@ Gets the last attribute node.
 public XmlNode getLastAttributeNode()
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute>
-Public Function getLastAttributeNode As XmlNode
-```
-
 **C++**<br />
 ``` C++
 public:
 [ObsoleteAttribute]
 XmlNode^ getLastAttributeNode()
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute */
-public XmlNode getLastAttributeNode()
 ```
 
 

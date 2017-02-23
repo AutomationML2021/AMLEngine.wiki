@@ -3,7 +3,7 @@
 
 Tries to parse the Attribute Value string as double. This method uses the XmlConvert ToDouble(String) method and a fallback conversion, if the first conversion fails.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool TryGetDouble(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function TryGetDouble ( 
-	<OutAttribute> ByRef doubleValue As Double
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool TryGetDouble(
 	[OutAttribute] double% doubleValue
-)
-```
-
-**J#**<br />
-``` J#
-public boolean TryGetDouble(
-	/** @attribute OutAttribute */ /** @ref */double doubleValue
 )
 ```
 

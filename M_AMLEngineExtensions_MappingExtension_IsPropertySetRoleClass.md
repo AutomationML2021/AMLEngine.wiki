@@ -3,7 +3,7 @@
 
 This Methods tests. if a role class is derived from the AutomationMLBaseRoleClass - PropertySet.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static bool IsPropertySetRoleClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function IsPropertySetRoleClass ( 
-	roleClass As RoleFamilyType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static bool IsPropertySetRoleClass(
 	RoleFamilyType^ roleClass
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean IsPropertySetRoleClass(
-	RoleFamilyType roleClass
 )
 ```
 

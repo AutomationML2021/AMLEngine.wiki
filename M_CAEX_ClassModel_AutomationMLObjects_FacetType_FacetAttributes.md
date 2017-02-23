@@ -3,7 +3,7 @@
 
 gets all facet attributes which can be related to the specified source attribute. if a relation is not defined, no elements are returned.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,14 +12,6 @@ gets all facet attributes which can be related to the specified source attribute
 public static IEnumerable<AttributeType> FacetAttributes(
 	this AttributeType sourceAttribute
 )
-```
-
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FacetAttributes ( 
-	sourceAttribute As AttributeType
-) As IEnumerable(Of AttributeType)
 ```
 
 **C++**<br />
@@ -31,17 +23,9 @@ static IEnumerable<AttributeType^>^ FacetAttributes(
 )
 ```
 
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<AttributeType> FacetAttributes(
-	AttributeType sourceAttribute
-)
-```
-
 
 #### Parameters
-&nbsp;<dl><dt>sourceAttribute</dt><dd>Type: <a href="T_CAEX_ClassModel_AttributeType">CAEX_ClassModel.AttributeType</a><br />\[Missing <param name="sourceAttribute"/> documentation for "M:CAEX_ClassModel.AutomationMLObjects.FacetType.FacetAttributes(CAEX_ClassModel.AttributeType)"\]</dd></dl>
+&nbsp;<dl><dt>sourceAttribute</dt><dd>Type: <a href="T_CAEX_ClassModel_AttributeType">CAEX_ClassModel.AttributeType</a><br /></dd></dl>
 
 #### Return Value
 Type: IEnumerable(<a href="T_CAEX_ClassModel_AttributeType">AttributeType</a>)<br />

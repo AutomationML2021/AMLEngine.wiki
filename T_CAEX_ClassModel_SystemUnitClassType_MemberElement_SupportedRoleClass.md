@@ -6,7 +6,7 @@ Class MemberElement_SupportedRoleClass.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitClassType.MemberElement_SupportedRoleClass<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitClassType.MemberElement
 public class MemberElement_SupportedRoleClass : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_SupportedRoleClass
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_SupportedRoleClass : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_SupportedRoleClass implements IEnumerable
 ```
 
 The SystemUnitClassType.MemberElement_SupportedRoleClass type exposes the following members.

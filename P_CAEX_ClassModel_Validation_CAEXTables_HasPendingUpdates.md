@@ -3,7 +3,7 @@
 
 Gets a value indicating whether this instance has pending updates.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets a value indicating whether this instance has pending updates.
 public bool HasPendingUpdates { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property HasPendingUpdates As Boolean
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property bool HasPendingUpdates {
 	bool get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public boolean get_HasPendingUpdates()
-
 ```
 
 

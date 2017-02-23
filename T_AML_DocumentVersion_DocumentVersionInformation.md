@@ -6,7 +6,7 @@ Class for modeling document version information as defined in the AutomationML B
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.DocumentVersion.DocumentVersionInformation<br />
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;AML.DocumentVersion.DocumentVersionInformation<br
 public class DocumentVersionInformation
 ```
 
-**VB**<br />
-``` VB
-Public Class DocumentVersionInformation
-```
-
 **C++**<br />
 ``` C++
 public ref class DocumentVersionInformation
-```
-
-**J#**<br />
-``` J#
-public class DocumentVersionInformation
 ```
 
 The DocumentVersionInformation type exposes the following members.

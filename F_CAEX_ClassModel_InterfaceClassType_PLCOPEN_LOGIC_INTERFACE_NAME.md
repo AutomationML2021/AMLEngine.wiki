@@ -3,7 +3,7 @@
 
 The plcopen logic interface name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The plcopen logic interface name
 public const string PLCOPEN_LOGIC_INTERFACE_NAME = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface"
 ```
 
-**VB**<br />
-``` VB
-Public Const PLCOPEN_LOGIC_INTERFACE_NAME As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PLCOPEN_LOGIC_INTERFACE_NAME = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface"
-```
-
-**J#**<br />
-``` J#
-public static final String PLCOPEN_LOGIC_INTERFACE_NAME
 ```
 
 

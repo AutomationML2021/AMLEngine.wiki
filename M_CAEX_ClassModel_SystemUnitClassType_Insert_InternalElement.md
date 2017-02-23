@@ -3,7 +3,7 @@
 
 Adding an InternalElement to this object. Remark: When inserting the same object at different positions, it is only inserted at the last desired position. If you want to insert the same element more than once, you have to create a clone copy of the object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public void Insert_InternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_InternalElement ( 
-	internalElement As InternalElementType,
-	Optional asFirst As Boolean = true
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_InternalElement(
 	InternalElementType^ internalElement, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_InternalElement(
-	InternalElementType internalElement,
-	boolean asFirst = true
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Removes all InternalElement and ExternalInterface Elements from a SystemUnit Class.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,14 +16,6 @@ where T : CAEXObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function RemoveSubElements(Of T As CAEXObject) ( 
-	obj As CAEXObject
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,11 +25,6 @@ where T : CAEXObject
 static T RemoveSubElements(
 	CAEXObject^ obj
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

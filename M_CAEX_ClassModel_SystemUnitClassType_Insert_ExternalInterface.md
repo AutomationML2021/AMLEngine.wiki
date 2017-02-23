@@ -3,7 +3,7 @@
 
 Inserting an ExternalInterface to this class. The Element is inserted at the first Element of any existing ExternalInterfaces if nothing else is explicit defined
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,14 +15,6 @@ public void Insert_ExternalInterface(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_ExternalInterface ( 
-	interfaceElement As InterfaceClassType,
-	Optional asFirst As Boolean = true
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -30,14 +22,6 @@ virtual void Insert_ExternalInterface(
 	InterfaceClassType^ interfaceElement, 
 	bool asFirst = true
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final void Insert_ExternalInterface(
-	InterfaceClassType interfaceElement,
-	boolean asFirst = true
-)
 ```
 
 

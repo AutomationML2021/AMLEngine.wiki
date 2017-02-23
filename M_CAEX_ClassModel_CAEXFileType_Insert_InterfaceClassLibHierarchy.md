@@ -3,7 +3,7 @@
 
 Insert an existing InterfaceClassLib to this aml file as the Last InterfaceClassLib
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_InterfaceClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_InterfaceClassLibHierarchy ( 
-	interfaceClassLibNode As InterfaceClassLibType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_InterfaceClassLibHierarchy(
 	InterfaceClassLibType^ interfaceClassLibNode
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_InterfaceClassLibHierarchy(
-	InterfaceClassLibType interfaceClassLibNode
 )
 ```
 

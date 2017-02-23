@@ -3,7 +3,7 @@
 
 Append done right.... takes care of the position in the aml file
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static InstanceHierarchyType AppendCorrect(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AppendCorrect ( 
-	instanceHierarchy As CAEXFileType.MemberElement_InstanceHierarchy
-) As InstanceHierarchyType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static InstanceHierarchyType^ AppendCorrect(
 	CAEXFileType.MemberElement_InstanceHierarchy^ instanceHierarchy
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InstanceHierarchyType AppendCorrect(
-	CAEXFileType.MemberElement_InstanceHierarchy instanceHierarchy
 )
 ```
 

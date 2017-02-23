@@ -3,7 +3,7 @@
 
 Returns an enumerator that iterates through the collection.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Returns an enumerator that iterates through the collection.
 public IEnumerator<T> GetEnumerator()
 ```
 
-**VB**<br />
-``` VB
-Public Function GetEnumerator As IEnumerator(Of T)
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual IEnumerator<T>^ GetEnumerator() sealed
-```
-
-**J#**<br />
-``` J#
-public final IEnumerator<T> GetEnumerator()
 ```
 
 

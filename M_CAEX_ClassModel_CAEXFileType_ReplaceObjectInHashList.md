@@ -7,7 +7,7 @@ Replace the object in the hash-list, necessary if the object has got a new CAEXW
 author: Josef Prinz
 
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -19,28 +19,12 @@ public void ReplaceObjectInHashList(
 )
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute("Don't use this method. The Wrapper Objects are not in the Hash-Lists any more!")>
-Public Sub ReplaceObjectInHashList ( 
-	obj As CAEXObject
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ObsoleteAttribute(L"Don't use this method. The Wrapper Objects are not in the Hash-Lists any more!")]
 void ReplaceObjectInHashList(
 	CAEXObject^ obj
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute("Don't use this method. The Wrapper Objects are not in the Hash-Lists any more!") */
-public void ReplaceObjectInHashList(
-	CAEXObject obj
 )
 ```
 

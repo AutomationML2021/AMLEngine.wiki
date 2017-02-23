@@ -3,7 +3,7 @@
 
 Enables every CAEXBasicObject, to get its class Library. You must specify the type of the ClassLibrary-Type that you expect.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,14 +16,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetClassLibrary(Of T As CAEXBasicObject) ( 
-	obj As CAEXBasicObject
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,11 +25,6 @@ where T : CAEXBasicObject
 static T GetClassLibrary(
 	CAEXBasicObject^ obj
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

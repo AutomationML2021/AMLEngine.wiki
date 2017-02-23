@@ -3,7 +3,7 @@
 
 the Reference for the standard PropertySet RoleClass in AutomationML
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ the Reference for the standard PropertySet RoleClass in AutomationML
 public static string AutomationMLPropertySetRoleClassReference
 ```
 
-**VB**<br />
-``` VB
-Public Shared AutomationMLPropertySetRoleClassReference As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ AutomationMLPropertySetRoleClassReference
-```
-
-**J#**<br />
-``` J#
-public static String AutomationMLPropertySetRoleClassReference
 ```
 
 

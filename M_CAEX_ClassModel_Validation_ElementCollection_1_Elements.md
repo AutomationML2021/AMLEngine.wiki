@@ -3,7 +3,7 @@
 
 If the collection contains ReferenceElements, alls ReferenceElements with a reference to the XmlElement are returned.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<T> Elements(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Elements ( 
-	element As XmlElement
-) As IEnumerable(Of T)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<T>^ Elements(
 	XmlElement^ element
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<T> Elements(
-	XmlElement element
 )
 ```
 

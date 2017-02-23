@@ -3,7 +3,7 @@
 
 Dictionary for Comparing Results
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Dictionary for Comparing Results
 public static Dictionary<Tuple<CAEXBasicObject, CAEXBasicObject>, CaexObjectComparerResult> CaexComparedObjects
 ```
 
-**VB**<br />
-``` VB
-Public Shared CaexComparedObjects As Dictionary(Of Tuple(Of CAEXBasicObject, CAEXBasicObject), CaexObjectComparerResult)
-```
-
 **C++**<br />
 ``` C++
 public:
 static Dictionary<Tuple<CAEXBasicObject^, CAEXBasicObject^>^, CaexObjectComparerResult>^ CaexComparedObjects
-```
-
-**J#**<br />
-``` J#
-public static Dictionary<Tuple<CAEXBasicObject, CAEXBasicObject>, CaexObjectComparerResult> CaexComparedObjects
 ```
 
 

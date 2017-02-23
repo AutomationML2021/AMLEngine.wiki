@@ -6,7 +6,7 @@ Class MemberAttribute_Alias.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ExternalReferenceType.MemberAttribute_Alias<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ExternalReferenceType.MemberAttri
 public class MemberAttribute_Alias
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_Alias
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_Alias
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_Alias
 ```
 
 The ExternalReferenceType.MemberAttribute_Alias type exposes the following members.

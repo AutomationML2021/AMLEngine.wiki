@@ -3,7 +3,7 @@
 
 relationship type for package to part or root part to part relations to a part, containing an AutomationML library.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ relationship type for package to part or root part to part relations to a part, 
 public static readonly AutomationMLContainer.RelationshipType Library
 ```
 
-**VB**<br />
-``` VB
-Public Shared ReadOnly Library As AutomationMLContainer.RelationshipType
-```
-
 **C++**<br />
 ``` C++
 public:
 static initonly AutomationMLContainer.RelationshipType^ Library
-```
-
-**J#**<br />
-``` J#
-public static final AutomationMLContainer.RelationshipType Library
 ```
 
 

@@ -3,7 +3,7 @@
 
 number of all checked objects
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ number of all checked objects
 public int NumberOfAllObjects { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property NumberOfAllObjects As Integer
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property int NumberOfAllObjects {
 	int get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public int get_NumberOfAllObjects()
-
 ```
 
 

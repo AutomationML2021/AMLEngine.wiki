@@ -3,7 +3,7 @@
 
 The Type Name of any CAEXBasicObject. The CAEX-Wrapper is <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Type Name of any CAEXBasicObject. The CAEX-Wrapper is <a href="T_CAEX_ClassM
 public const string CAEXBASICOBJECT = "CAEXBasicObject"
 ```
 
-**VB**<br />
-``` VB
-Public Const CAEXBASICOBJECT As String = "CAEXBasicObject"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ CAEXBASICOBJECT = "CAEXBasicObject"
-```
-
-**J#**<br />
-``` J#
-public static final String CAEXBASICOBJECT
 ```
 
 

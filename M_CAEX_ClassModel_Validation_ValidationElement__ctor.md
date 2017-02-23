@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_Validation_ValidationElement">ValidationElement</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public ValidationElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	element As XmlElement,
-	validationKey As ValidationKey
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 ValidationElement(
 	XmlElement^ element, 
 	ValidationKey^ validationKey
-)
-```
-
-**J#**<br />
-``` J#
-public ValidationElement(
-	XmlElement element,
-	ValidationKey validationKey
 )
 ```
 

@@ -6,7 +6,7 @@ Class CAEXTable is a Dictionary of CAEX-Elements. The Type of the Element is eit
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Collections.Generic.Dictionary(String, <a href="T_CAEX_ClassModel_Validation_ElementCollection_1">ElementCollection</a>(*T*))<br />&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.Validation.CAEXTable(T)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_Validation_CAEXPathReferenceTable">CAEX_ClassModel.Validation.CAEXPathReferenceTable</a><br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,21 +16,10 @@ public class CAEXTable<T> : Dictionary<string, ElementCollection<T>>
 
 ```
 
-**VB**<br />
-``` VB
-Public Class CAEXTable(Of T)
-	Inherits Dictionary(Of String, ElementCollection(Of T))
-```
-
 **C++**<br />
 ``` C++
 generic<typename T>
 public ref class CAEXTable : public Dictionary<String^, ElementCollection<T>^>
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

@@ -3,7 +3,7 @@
 
 Sets the reference base class path.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Sets the reference base class path.
 public string SetRefBaseClassPath { set; }
 ```
 
-**VB**<br />
-``` VB
-Public WriteOnly Property SetRefBaseClassPath As String
-	Set
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual property String^ SetRefBaseClassPath {
 	void set (String^ value) sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final void set_SetRefBaseClassPath(String value)
-
 ```
 
 

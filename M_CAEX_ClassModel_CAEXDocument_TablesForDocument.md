@@ -3,7 +3,7 @@
 
 Gets the Tables for the CAEXDocument, which is a Wrapper around the specified XmlDocument.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static CAEXTables TablesForDocument(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function TablesForDocument ( 
-	doc As XmlDocument
-) As CAEXTables
-```
-
 **C++**<br />
 ``` C++
 public:
 static CAEXTables^ TablesForDocument(
 	XmlDocument^ doc
-)
-```
-
-**J#**<br />
-``` J#
-public static CAEXTables TablesForDocument(
-	XmlDocument doc
 )
 ```
 

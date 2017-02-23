@@ -3,7 +3,7 @@
 
 Gets the external interfaces.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Gets the external interfaces.
 IEnumerable<InterfaceClassType> GetExternalInterfaces()
 ```
 
-**VB**<br />
-``` VB
-Function GetExternalInterfaces As IEnumerable(Of InterfaceClassType)
-```
-
 **C++**<br />
 ``` C++
 IEnumerable<InterfaceClassType^>^ GetExternalInterfaces()
-```
-
-**J#**<br />
-``` J#
-IEnumerable<InterfaceClassType> GetExternalInterfaces()
 ```
 
 

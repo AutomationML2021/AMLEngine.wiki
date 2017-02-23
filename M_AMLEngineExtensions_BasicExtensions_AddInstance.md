@@ -3,7 +3,7 @@
 
 Inserts a new class instance to the parentInternalElement. If there are existing instances of the same Type, the Element is inserted after the last Element of that Type. Before Insertion, the Uniqueness of the Name among the siblings of that Type is checked.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool AddInstance(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AddInstance ( 
-	parentInternalElement As InternalElementType,
-	newInstanceObject As CAEXObject
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool AddInstance(
 	InternalElementType^ parentInternalElement, 
 	CAEXObject^ newInstanceObject
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean AddInstance(
-	InternalElementType parentInternalElement,
-	CAEXObject newInstanceObject
 )
 ```
 

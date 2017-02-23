@@ -3,7 +3,7 @@
 
 Free internal data structures.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static void DisposeCutPoints(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub DisposeCutPoints ( 
-	doc As CAEXDocument
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static void DisposeCutPoints(
 	CAEXDocument^ doc
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void DisposeCutPoints(
-	CAEXDocument doc
 )
 ```
 

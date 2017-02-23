@@ -3,7 +3,7 @@
 
 Returns an enumeration of all Uris, which are found in the specified document. This is a utility method to localize referenced files, which may be part of an AutomationML container. The Method uses the Tables of the CAEXDocument. Please ensure, that the tables are updated before you use this method.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<Uri> Uris(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function Uris ( 
-	document As CAEXDocument
-) As IEnumerable(Of Uri)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<Uri^>^ Uris(
 	CAEXDocument^ document
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<Uri> Uris(
-	CAEXDocument document
 )
 ```
 

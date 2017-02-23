@@ -6,7 +6,7 @@ Class ListAttribute supports List Attributes as it is defined in the BPR 'Modell
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.ListAttribute.ListAttribute<br />
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AML.ListAttribute.ListAttribute<br />
 public static class ListAttribute
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class ListAttribute
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class ListAttribute abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class ListAttribute
 ```
 
 The ListAttribute type exposes the following members.

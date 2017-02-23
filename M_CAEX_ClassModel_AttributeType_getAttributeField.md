@@ -3,7 +3,7 @@
 
 Get the whole attribute field containing a collection of all attributes of this object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Get the whole attribute field containing a collection of all attributes of this 
 public MemberElement_Attribute getAttributeField()
 ```
 
-**VB**<br />
-``` VB
-Public Function getAttributeField As MemberElement_Attribute
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual MemberElement_Attribute^ getAttributeField() sealed
-```
-
-**J#**<br />
-``` J#
-public final MemberElement_Attribute getAttributeField()
 ```
 
 

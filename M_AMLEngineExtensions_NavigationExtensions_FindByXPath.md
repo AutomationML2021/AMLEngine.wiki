@@ -3,7 +3,7 @@
 
 Searches a CAEXBasicObject from the given xPath, you must cast the returned CAEXBasicObject into the type you expect. The search bases on XPath and is slow. For speed optimization, use FindFastByPath instead. If your CAEX file has changed, update the hash tables before using this function using updateCAEXObjectHashLists before.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static CAEXBasicObject FindByXPath(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FindByXPath ( 
-	obj As CAEXBasicObject,
-	xPath As String
-) As CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static CAEXBasicObject^ FindByXPath(
 	CAEXBasicObject^ obj, 
 	String^ xPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CAEXBasicObject FindByXPath(
-	CAEXBasicObject obj,
-	String xPath
 )
 ```
 

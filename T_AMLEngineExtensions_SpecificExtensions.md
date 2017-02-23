@@ -6,7 +6,7 @@ Specific extensions of the AMLEngine
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.SpecificExtensions<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.SpecificExtensions<br />
 public static class SpecificExtensions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class SpecificExtensions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class SpecificExtensions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class SpecificExtensions
 ```
 
 The SpecificExtensions type exposes the following members.

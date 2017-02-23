@@ -3,7 +3,7 @@
 
 Determines whether the specified caex-Object has registered references.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool HasRegisteredReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function HasRegisteredReference ( 
-	caexBasicObject As CAEXBasicObject
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool HasRegisteredReference(
 	CAEXBasicObject^ caexBasicObject
-)
-```
-
-**J#**<br />
-``` J#
-public boolean HasRegisteredReference(
-	CAEXBasicObject caexBasicObject
 )
 ```
 

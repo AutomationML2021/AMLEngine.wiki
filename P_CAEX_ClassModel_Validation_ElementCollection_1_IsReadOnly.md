@@ -3,7 +3,7 @@
 
 Gets a value indicating whether the ICollection(T) is read-only.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets a value indicating whether the ICollection(T) is read-only.
 public bool IsReadOnly { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property IsReadOnly As Boolean
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual property bool IsReadOnly {
 	bool get () sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final boolean get_IsReadOnly()
-
 ```
 
 

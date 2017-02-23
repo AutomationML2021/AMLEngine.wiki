@@ -3,7 +3,7 @@
 
 The XMLDocument NodeInserted and NodeRemoved Events are caught by the CAEXFileType Object
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void EnableEventHandling(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub EnableEventHandling ( 
-	enable As Boolean
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void EnableEventHandling(
 	bool enable
-)
-```
-
-**J#**<br />
-``` J#
-public void EnableEventHandling(
-	boolean enable
 )
 ```
 

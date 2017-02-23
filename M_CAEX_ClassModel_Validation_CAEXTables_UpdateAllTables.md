@@ -9,7 +9,7 @@ For an asynchronous execution, this Method will only be executed, if it is not a
 #### Return Value
 Type: Boolean<br />`true`, if this method call is queued in the update execution queue
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -20,25 +20,11 @@ public bool UpdateAllTables(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function UpdateAllTables ( 
-	Optional async As Boolean = true
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool UpdateAllTables(
 	bool async = true
-)
-```
-
-**J#**<br />
-``` J#
-public boolean UpdateAllTables(
-	boolean async = true
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Number of managed Interface Instances
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Number of managed Interface Instances
 public int NumberOfInterfaceInstances { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property NumberOfInterfaceInstances As Integer
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property int NumberOfInterfaceInstances {
 	int get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public int get_NumberOfInterfaceInstances()
-
 ```
 
 

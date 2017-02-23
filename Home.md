@@ -6,7 +6,7 @@ The AMLEngine allows you to interact with AutomationML documents programmaticall
 
 ## Getting Started
 
-For a getting started guide see <a href="90edda95-c90c-4904-938a-97c3dd8a534d">Getting started</a>
+For a getting started guide see <a href="Getting started">Getting started</a>
 
 
 
@@ -19,10 +19,8 @@ The source code of the AMLEngine is available for AutomationML members only. The
 ## Credits
 &nbsp;<ul><li>
 Release Maintanance, Contributor: <b>Josef Prinz</b></li><li>
-
-                Contributor: <b>Malte Pirsch</b></li><li>
-
-                Contributor: <b>Rainer Drath</b></li><li>
+Contributor: <b>Malte Pirsch</b></li><li>
+Contributor: <b>Rainer Drath</b></li><li>
 Contributor: <b>Christian Messinger</b></li><li>
 Contributor: <b>Oliver Gramberg</b></li></ul>
 
@@ -30,4 +28,4 @@ Contributor: <b>Oliver Gramberg</b></li></ul>
 
 
 #### Other Resources
-<a href="46f9d3f4-3726-4e92-9414-03d47560a24c">Version History</a><br />
+<a href="Version history">Version History</a><br />

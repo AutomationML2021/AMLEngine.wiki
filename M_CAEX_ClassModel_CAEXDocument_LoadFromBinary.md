@@ -3,7 +3,7 @@
 
 Loading a CAEX file from the specified Byte-Array.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static CAEXDocument LoadFromBinary(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function LoadFromBinary ( 
-	binary As Byte()
-) As CAEXDocument
-```
-
 **C++**<br />
 ``` C++
 public:
 static CAEXDocument^ LoadFromBinary(
 	array<unsigned char>^ binary
-)
-```
-
-**J#**<br />
-``` J#
-public static CAEXDocument LoadFromBinary(
-	byte[] binary
 )
 ```
 

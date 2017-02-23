@@ -3,7 +3,7 @@
 
 Changes the semantic of the specified attribute and converts to a list attribute. A first item is added to the List attribute which is initialized with valued from the converted attribute. If the Attribute is already a list attribute or the attribute contains child attributes it will not be converted.
 
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool ConvertToListAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function ConvertToListAttribute ( 
-	attribute As AttributeType,
-	Optional itemName As String = "item"
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool ConvertToListAttribute(
 	AttributeType^ attribute, 
 	String^ itemName = L"item"
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean ConvertToListAttribute(
-	AttributeType attribute,
-	String itemName = "item"
 )
 ```
 

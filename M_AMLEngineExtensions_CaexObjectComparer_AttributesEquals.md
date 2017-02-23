@@ -3,7 +3,7 @@
 
 Compare all Attributes of two Objects with Attributes
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static CaexObjectComparerResult AttributesEquals(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AttributesEquals ( 
-	withAttribute As CAEXObject,
-	compareWith As CAEXObject,
-	UseDictionary As Boolean
-) As CaexObjectComparerResult
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static CaexObjectComparerResult AttributesEquals(
 	CAEXObject^ withAttribute, 
 	CAEXObject^ compareWith, 
 	bool UseDictionary
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CaexObjectComparerResult AttributesEquals(
-	CAEXObject withAttribute,
-	CAEXObject compareWith,
-	boolean UseDictionary
 )
 ```
 

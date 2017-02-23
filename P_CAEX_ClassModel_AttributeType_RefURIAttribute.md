@@ -3,7 +3,7 @@
 
 Gets and sets the GeometryReference defined for this object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets and sets the GeometryReference defined for this object.
 public RefURIAttributeType RefURIAttribute { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property RefURIAttribute As RefURIAttributeType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual property RefURIAttributeType^ RefURIAttribute {
 	RefURIAttributeType^ get () sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final RefURIAttributeType get_RefURIAttribute()
-
 ```
 
 

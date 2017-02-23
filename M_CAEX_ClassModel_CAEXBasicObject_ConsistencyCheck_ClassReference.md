@@ -3,7 +3,7 @@
 
 Check if the given classPath is a valid path to an existent class in the AML file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool ConsistencyCheck_ClassReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function ConsistencyCheck_ClassReference ( 
-	classPath As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool ConsistencyCheck_ClassReference(
 	String^ classPath
-)
-```
-
-**J#**<br />
-``` J#
-public boolean ConsistencyCheck_ClassReference(
-	String classPath
 )
 ```
 

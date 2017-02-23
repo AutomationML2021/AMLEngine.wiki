@@ -3,7 +3,7 @@
 
 The sequencing logic interface class path (a Part 4 Interface)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The sequencing logic interface class path (a Part 4 Interface)
 public const string SequencingLogicInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface/SequencingLogicInterface"
 ```
 
-**VB**<br />
-``` VB
-Public Const SequencingLogicInterface As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface/SequencingLogicInterface"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ SequencingLogicInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface/SequencingLogicInterface"
-```
-
-**J#**<br />
-``` J#
-public static final String SequencingLogicInterface
 ```
 
 

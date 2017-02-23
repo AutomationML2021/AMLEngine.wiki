@@ -3,7 +3,7 @@
 
 Sets the NewVersion of the current Revision object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void SetNewVersion(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetNewVersion ( 
-	revision As RevisionType,
-	s As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void SetNewVersion(
 	RevisionType^ revision, 
 	String^ s
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetNewVersion(
-	RevisionType revision,
-	String s
 )
 ```
 

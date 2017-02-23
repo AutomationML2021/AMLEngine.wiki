@@ -3,7 +3,7 @@
 
 The Name of the Xml-Schema Location Attribute 'xsi:noNamespaceSchemaLocation'
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the Xml-Schema Location Attribute 'xsi:noNamespaceSchemaLocation'
 public const string ATTRIBUTE_NAME_SCHEMA_LOCATION = "xsi:noNamespaceSchemaLocation"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_NAME_SCHEMA_LOCATION As String = "xsi:noNamespaceSchemaLocation"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_NAME_SCHEMA_LOCATION = "xsi:noNamespaceSchemaLocation"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_NAME_SCHEMA_LOCATION
 ```
 
 

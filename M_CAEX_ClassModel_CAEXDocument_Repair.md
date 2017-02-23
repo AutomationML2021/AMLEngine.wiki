@@ -3,7 +3,7 @@
 
 Repairs the specified validated element. This Method will block, if any Update-Tasks are pending in the <a href="P_CAEX_ClassModel_CAEXDocument_Tables">Tables</a> Instance.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,27 +15,11 @@ public bool Repair(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Repair ( 
-	validatedElement As ValidationElement,
-	selectedRepairOption As RepairTypeEnum
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool Repair(
 	ValidationElement^ validatedElement, 
-	RepairTypeEnum selectedRepairOption
-)
-```
-
-**J#**<br />
-``` J#
-public boolean Repair(
-	ValidationElement validatedElement,
 	RepairTypeEnum selectedRepairOption
 )
 ```

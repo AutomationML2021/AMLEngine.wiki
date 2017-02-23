@@ -3,7 +3,7 @@
 
 Gets the RefBaseClassPath attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,24 +12,11 @@ Gets the RefBaseClassPath attribute.
 MemberAttribute_RefBaseClassPath GetRefBaseClassPath { get; }
 ```
 
-**VB**<br />
-``` VB
-ReadOnly Property GetRefBaseClassPath As MemberAttribute_RefBaseClassPath
-	Get
-```
-
 **C++**<br />
 ``` C++
 property MemberAttribute_RefBaseClassPath^ GetRefBaseClassPath {
 	MemberAttribute_RefBaseClassPath^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-MemberAttribute_RefBaseClassPath get_GetRefBaseClassPath()
-
 ```
 
 

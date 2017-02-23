@@ -3,7 +3,7 @@
 
 perform an action on each InterfaceClassLib in the CaexFile
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void ForEachInterfaceClassLib(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub ForEachInterfaceClassLib ( 
-	caexFile As CAEXFileType,
-	action As Action(Of InterfaceClassLibType)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void ForEachInterfaceClassLib(
 	CAEXFileType^ caexFile, 
 	Action<InterfaceClassLibType^>^ action
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void ForEachInterfaceClassLib(
-	CAEXFileType caexFile,
-	Action<InterfaceClassLibType> action
 )
 ```
 

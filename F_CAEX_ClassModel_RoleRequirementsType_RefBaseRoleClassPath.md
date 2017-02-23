@@ -3,7 +3,7 @@
 
 The reference base role class path
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The reference base role class path
 public RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath RefBaseRoleClassPath
 ```
 
-**VB**<br />
-``` VB
-Public RefBaseRoleClassPath As RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath^ RefBaseRoleClassPath
-```
-
-**J#**<br />
-``` J#
-public RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath RefBaseRoleClassPath
 ```
 
 

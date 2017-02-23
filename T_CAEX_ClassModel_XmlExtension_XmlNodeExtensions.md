@@ -6,7 +6,7 @@ Class XmlNodeExtensions.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.XmlExtension.XmlNodeExtensions<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_XmlExtension">CAEX_ClassModel.XmlExtension</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_XmlExtension">CAEX_ClassModel.XmlExtension</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.XmlExtension.XmlNodeExtensions<br
 public static class XmlNodeExtensions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class XmlNodeExtensions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class XmlNodeExtensions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class XmlNodeExtensions
 ```
 
 The XmlNodeExtensions type exposes the following members.

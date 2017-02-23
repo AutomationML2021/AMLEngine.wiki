@@ -3,7 +3,7 @@
 
 Creates CAEX object out of an XML node, returning the altova base type
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static TypeBase CreateAltovaWrapper(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function CreateAltovaWrapper ( 
-	node As XmlNode
-) As TypeBase
-```
-
 **C++**<br />
 ``` C++
 public:
 static TypeBase^ CreateAltovaWrapper(
 	XmlNode^ node
-)
-```
-
-**J#**<br />
-``` J#
-public static TypeBase CreateAltovaWrapper(
-	XmlNode node
 )
 ```
 

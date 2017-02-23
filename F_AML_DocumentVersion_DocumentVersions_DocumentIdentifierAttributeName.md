@@ -3,7 +3,7 @@
 
 The document identifier attribute name used in the Document element
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The document identifier attribute name used in the Document element
 public const string DocumentIdentifierAttributeName = "DocumentIdentifier"
 ```
 
-**VB**<br />
-``` VB
-Public Const DocumentIdentifierAttributeName As String = "DocumentIdentifier"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ DocumentIdentifierAttributeName = "DocumentIdentifier"
-```
-
-**J#**<br />
-``` J#
-public static final String DocumentIdentifierAttributeName
 ```
 
 

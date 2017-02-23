@@ -3,7 +3,7 @@
 
 The system unit class library
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The system unit class library
 public CAEXFileType.MemberElement_SystemUnitClassLib SystemUnitClassLib
 ```
 
-**VB**<br />
-``` VB
-Public SystemUnitClassLib As CAEXFileType.MemberElement_SystemUnitClassLib
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXFileType.MemberElement_SystemUnitClassLib^ SystemUnitClassLib
-```
-
-**J#**<br />
-``` J#
-public CAEXFileType.MemberElement_SystemUnitClassLib SystemUnitClassLib
 ```
 
 

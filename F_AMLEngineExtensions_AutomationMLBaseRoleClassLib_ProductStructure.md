@@ -3,7 +3,7 @@
 
 The product structure role class path
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The product structure role class path
 public const string ProductStructure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProductStructure"
 ```
 
-**VB**<br />
-``` VB
-Public Const ProductStructure As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProductStructure"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ProductStructure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProductStructure"
-```
-
-**J#**<br />
-``` J#
-public static final String ProductStructure
 ```
 
 

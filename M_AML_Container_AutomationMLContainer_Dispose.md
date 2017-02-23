@@ -3,7 +3,7 @@
 
 Performs application-defined tasks associated with the release, return or resetting of unmanaged resources.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Performs application-defined tasks associated with the release, return or resett
 public void Dispose()
 ```
 
-**VB**<br />
-``` VB
-Public Sub Dispose
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual void Dispose() sealed
-```
-
-**J#**<br />
-``` J#
-public final void Dispose()
 ```
 
 

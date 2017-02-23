@@ -3,7 +3,7 @@
 
 Validates and repairs the frame datatypes if the datatype is not defined or not of type 'xs:double'
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static bool ValidateAndRepairFrameDatatypes(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function ValidateAndRepairFrameDatatypes ( 
-	node As XmlElement
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 static bool ValidateAndRepairFrameDatatypes(
 	XmlElement^ node
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean ValidateAndRepairFrameDatatypes(
-	XmlElement node
 )
 ```
 

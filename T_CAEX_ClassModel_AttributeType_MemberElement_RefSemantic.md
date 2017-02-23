@@ -6,7 +6,7 @@ Class MemberElement_RefSemantic.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberElement_RefSemantic<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberElement_RefSe
 public class MemberElement_RefSemantic : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_RefSemantic
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_RefSemantic : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_RefSemantic implements IEnumerable
 ```
 
 The AttributeType.MemberElement_RefSemantic type exposes the following members.

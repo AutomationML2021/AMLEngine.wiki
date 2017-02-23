@@ -3,7 +3,7 @@
 
 The required maximum value
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The required maximum value
 public OrdinalScaledTypeType.MemberElement_RequiredMaxValue RequiredMaxValue
 ```
 
-**VB**<br />
-``` VB
-Public RequiredMaxValue As OrdinalScaledTypeType.MemberElement_RequiredMaxValue
-```
-
 **C++**<br />
 ``` C++
 public:
 OrdinalScaledTypeType.MemberElement_RequiredMaxValue^ RequiredMaxValue
-```
-
-**J#**<br />
-``` J#
-public OrdinalScaledTypeType.MemberElement_RequiredMaxValue RequiredMaxValue
 ```
 
 

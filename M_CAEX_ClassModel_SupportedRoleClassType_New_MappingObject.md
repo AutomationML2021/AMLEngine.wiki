@@ -3,7 +3,7 @@
 
 Adding a new MappingObject element to this SupportedRoleClass. It is only allowed to add one RoleRequirements node.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Adding a new MappingObject element to this SupportedRoleClass. It is only allowe
 public MappingType New_MappingObject()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_MappingObject As MappingType
-```
-
 **C++**<br />
 ``` C++
 public:
 MappingType^ New_MappingObject()
-```
-
-**J#**<br />
-``` J#
-public MappingType New_MappingObject()
 ```
 
 

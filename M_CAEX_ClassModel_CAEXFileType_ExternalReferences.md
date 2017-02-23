@@ -3,7 +3,7 @@
 
 Enumeration Method for all ExternalReferences of the CAEXFile.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Enumeration Method for all ExternalReferences of the CAEXFile.
 public IEnumerable<ExternalReferenceType> ExternalReferences()
 ```
 
-**VB**<br />
-``` VB
-Public Function ExternalReferences As IEnumerable(Of ExternalReferenceType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<ExternalReferenceType^>^ ExternalReferences()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<ExternalReferenceType> ExternalReferences()
 ```
 
 

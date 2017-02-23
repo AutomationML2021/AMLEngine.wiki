@@ -3,7 +3,7 @@
 
 Add a new Value element to this attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,15 @@ Add a new Value element to this attribute.
 public anyType New_Value()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Value As anyType
-```
-
 **C++**<br />
 ``` C++
 public:
 anyType^ New_Value()
 ```
 
-**J#**<br />
-``` J#
-public anyType New_Value()
-```
-
 
 #### Return Value
-Type: <a href="T_CAEX_ClassModel_xs_anyType">anyType</a><br />The new Value element.
+Type: anyType<br />The new Value element.
 
 ## Exceptions
 &nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="T_CAEX_ClassModel_SchemaConformanceException">SchemaConformanceException</a></td><td>A Value node is already existent. It is not allowed to add more than one Value node to current element according to CAEX Schema</td></tr></table>

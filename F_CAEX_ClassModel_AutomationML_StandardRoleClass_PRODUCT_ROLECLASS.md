@@ -3,7 +3,7 @@
 
 The product
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The product
 public const string PRODUCT_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product"
 ```
 
-**VB**<br />
-``` VB
-Public Const PRODUCT_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PRODUCT_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product"
-```
-
-**J#**<br />
-``` J#
-public static final String PRODUCT_ROLECLASS
 ```
 
 

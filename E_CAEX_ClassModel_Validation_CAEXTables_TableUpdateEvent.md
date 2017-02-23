@@ -3,18 +3,13 @@
 
 Occurs when any table is updated. This Event is raised from a thread, running in Background.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public event EventHandler<UpdateEventArgs> TableUpdateEvent
-```
-
-**VB**<br />
-``` VB
-Public Event TableUpdateEvent As EventHandler(Of UpdateEventArgs)
 ```
 
 **C++**<br />
@@ -24,15 +19,6 @@ public:
 	void add (EventHandler<UpdateEventArgs^>^ value);
 	void remove (EventHandler<UpdateEventArgs^>^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @event */
-public void add_TableUpdateEvent (EventHandler<UpdateEventArgs> value)
-/** @event */
-public void remove_TableUpdateEvent (EventHandler<UpdateEventArgs> value)
-
 ```
 
 

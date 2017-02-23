@@ -3,7 +3,7 @@
 
 Inserts an item to the IList(T) at the specified index.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,14 +15,6 @@ public void Insert(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert ( 
-	index As Integer,
-	item As T
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -30,14 +22,6 @@ virtual void Insert(
 	int index, 
 	T item
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final void Insert(
-	int index,
-	T item
-)
 ```
 
 

@@ -3,7 +3,7 @@
 
 Enumeration Method for all InterfaceClass Libraries of the CAEXFile.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Enumeration Method for all InterfaceClass Libraries of the CAEXFile.
 public IEnumerable<InterfaceClassLibType> InterfaceClassLibraries()
 ```
 
-**VB**<br />
-``` VB
-Public Function InterfaceClassLibraries As IEnumerable(Of InterfaceClassLibType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<InterfaceClassLibType^>^ InterfaceClassLibraries()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<InterfaceClassLibType> InterfaceClassLibraries()
 ```
 
 

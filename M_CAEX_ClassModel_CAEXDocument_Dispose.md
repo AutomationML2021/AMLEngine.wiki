@@ -3,7 +3,7 @@
 
 Führt anwendungsspezifische Aufgaben durch, die mit der Freigabe, der Zurückgabe oder dem Zurücksetzen von nicht verwalteten Ressourcen zusammenhängen.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Führt anwendungsspezifische Aufgaben durch, die mit der Freigabe, der Zurückga
 public void Dispose()
 ```
 
-**VB**<br />
-``` VB
-Public Sub Dispose
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual void Dispose() sealed
-```
-
-**J#**<br />
-``` J#
-public final void Dispose()
 ```
 
 

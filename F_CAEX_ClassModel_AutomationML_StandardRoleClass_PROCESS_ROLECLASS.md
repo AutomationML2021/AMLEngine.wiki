@@ -3,7 +3,7 @@
 
 The process
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The process
 public const string PROCESS_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Process"
 ```
 
-**VB**<br />
-``` VB
-Public Const PROCESS_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Process"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PROCESS_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Process"
-```
-
-**J#**<br />
-``` J#
-public static final String PROCESS_ROLECLASS
 ```
 
 

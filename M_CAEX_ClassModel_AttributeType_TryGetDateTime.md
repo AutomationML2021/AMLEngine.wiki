@@ -3,7 +3,7 @@
 
 Tries to parse the Attribute Value string as dateTime. This method uses the XmlConvert ToDateTime(String, XmlDateTimeSerializationMode) method.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public bool TryGetDateTime(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function TryGetDateTime ( 
-	dateTimeOption As XmlDateTimeSerializationMode,
-	<OutAttribute> ByRef dateTimeValue As DateTime
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool TryGetDateTime(
 	XmlDateTimeSerializationMode dateTimeOption, 
 	[OutAttribute] DateTime% dateTimeValue
-)
-```
-
-**J#**<br />
-``` J#
-public boolean TryGetDateTime(
-	XmlDateTimeSerializationMode dateTimeOption,
-	/** @attribute OutAttribute */ /** @ref */DateTime dateTimeValue
 )
 ```
 

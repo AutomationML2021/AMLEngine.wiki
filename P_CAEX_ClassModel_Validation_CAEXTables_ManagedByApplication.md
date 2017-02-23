@@ -14,20 +14,13 @@ This sample shows how to enabled the AmlEngine to use the DocumentTables for fas
 ```
 
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public bool ManagedByApplication { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property ManagedByApplication As Boolean
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -37,15 +30,6 @@ property bool ManagedByApplication {
 	bool get ();
 	void set (bool value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public boolean get_ManagedByApplication()
-/** @property */
-public void set_ManagedByApplication(boolean value)
-
 ```
 
 

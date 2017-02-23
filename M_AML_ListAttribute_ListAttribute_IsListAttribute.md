@@ -3,7 +3,7 @@
 
 Determines whether the specified attribute is a list attribute.
 
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static bool IsListAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function IsListAttribute ( 
-	attribute As AttributeType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static bool IsListAttribute(
 	AttributeType^ attribute
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean IsListAttribute(
-	AttributeType attribute
 )
 ```
 

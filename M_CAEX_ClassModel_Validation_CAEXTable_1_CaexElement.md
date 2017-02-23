@@ -3,7 +3,7 @@
 
 Gets the first CAEX-Element, associated with the specified key
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public CAEXBasicObject CaexElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function CaexElement ( 
-	Key As String
-) As CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXBasicObject^ CaexElement(
 	String^ Key
-)
-```
-
-**J#**<br />
-``` J#
-public CAEXBasicObject CaexElement(
-	String Key
 )
 ```
 

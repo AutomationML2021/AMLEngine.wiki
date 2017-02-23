@@ -3,7 +3,7 @@
 
 Creating a new revision element. According to CAEX schema each revision element must contain at least the two sub elements "RevisionDate" and "AuthorName". They are created with this revision object. The sibling order according to the CAEX Schema is preserved in that way, that revision nodes are always inserted nodes of type VersionType
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public RevisionType New_Revision(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Revision ( 
-	date As DateTime,
-	author As String,
-	Optional asFirst As Boolean = true
-) As RevisionType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,15 +24,6 @@ virtual RevisionType^ New_Revision(
 	String^ author, 
 	bool asFirst = true
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final RevisionType New_Revision(
-	DateTime date,
-	String author,
-	boolean asFirst = true
-)
 ```
 
 

@@ -3,7 +3,7 @@
 
 Adding an new Copyright node to this object. If a Copyright node is already existent when calling this method an exception is thrown.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Adding an new Copyright node to this object. If a Copyright node is already exis
 public CopyrightType New_Copyright()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Copyright As CopyrightType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual CopyrightType^ New_Copyright() sealed
-```
-
-**J#**<br />
-``` J#
-public final CopyrightType New_Copyright()
 ```
 
 

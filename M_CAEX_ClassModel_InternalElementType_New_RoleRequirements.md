@@ -3,7 +3,7 @@
 
 Adding a new RoleRequirements element to this InternalElement. It is only allowed to add one RoleRequirements node.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Adding a new RoleRequirements element to this InternalElement. It is only allowe
 public RoleRequirementsType New_RoleRequirements()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_RoleRequirements As RoleRequirementsType
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleRequirementsType^ New_RoleRequirements()
-```
-
-**J#**<br />
-``` J#
-public RoleRequirementsType New_RoleRequirements()
 ```
 
 

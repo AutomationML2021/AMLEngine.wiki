@@ -3,7 +3,7 @@
 
 Gets the values of all items in the list attribute
 
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<string> Values(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function Values ( 
-	attribute As AttributeType
-) As IEnumerable(Of String)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<String^>^ Values(
 	AttributeType^ attribute
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<String> Values(
-	AttributeType attribute
 )
 ```
 

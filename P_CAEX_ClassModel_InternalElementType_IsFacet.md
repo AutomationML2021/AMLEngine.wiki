@@ -3,7 +3,7 @@
 
 Gets a value indicating whether this instance is a Facet-Object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets a value indicating whether this instance is a Facet-Object.
 public bool IsFacet { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property IsFacet As Boolean
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property bool IsFacet {
 	bool get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public boolean get_IsFacet()
-
 ```
 
 

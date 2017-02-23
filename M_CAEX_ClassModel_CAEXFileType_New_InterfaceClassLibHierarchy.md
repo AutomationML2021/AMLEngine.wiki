@@ -3,7 +3,7 @@
 
 Adding a new InterfaceClassLib hierarchy node to this CAEX file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public InterfaceClassLibType New_InterfaceClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_InterfaceClassLibHierarchy ( 
-	name As String
-) As InterfaceClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 InterfaceClassLibType^ New_InterfaceClassLibHierarchy(
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-public InterfaceClassLibType New_InterfaceClassLibHierarchy(
-	String name
 )
 ```
 

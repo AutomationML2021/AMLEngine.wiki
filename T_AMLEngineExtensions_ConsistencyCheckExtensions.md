@@ -6,7 +6,7 @@ Consistency check related extensions of the AMLEngine
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.ConsistencyCheckExtensions<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.ConsistencyCheckExtensions<br
 public static class ConsistencyCheckExtensions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class ConsistencyCheckExtensions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class ConsistencyCheckExtensions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class ConsistencyCheckExtensions
 ```
 
 The ConsistencyCheckExtensions type exposes the following members.

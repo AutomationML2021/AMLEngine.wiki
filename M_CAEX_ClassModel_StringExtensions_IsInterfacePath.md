@@ -3,7 +3,7 @@
 
 Determines whether [is interface path] [the specified path].
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static bool IsInterfacePath(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function IsInterfacePath ( 
-	path As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static bool IsInterfacePath(
 	String^ path
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean IsInterfacePath(
-	String path
 )
 ```
 

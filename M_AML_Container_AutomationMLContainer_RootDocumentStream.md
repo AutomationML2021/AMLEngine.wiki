@@ -3,7 +3,7 @@
 
 Gets the stream of the root aml document. If no root document is found, the return value is `null`.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Gets the stream of the root aml document. If no root document is found, the retu
 public Stream RootDocumentStream()
 ```
 
-**VB**<br />
-``` VB
-Public Function RootDocumentStream As Stream
-```
-
 **C++**<br />
 ``` C++
 public:
 Stream^ RootDocumentStream()
-```
-
-**J#**<br />
-``` J#
-public Stream RootDocumentStream()
 ```
 
 

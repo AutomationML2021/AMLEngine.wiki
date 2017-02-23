@@ -3,7 +3,7 @@
 
 Determines the index of a specific item in the IList(T).
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public int IndexOf(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function IndexOf ( 
-	item As T
-) As Integer
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual int IndexOf(
 	T item
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final int IndexOf(
-	T item
-)
 ```
 
 

@@ -3,7 +3,7 @@
 
 Retrieves all attributes and child attributes as a flat list.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public List<AttributeType> GetAllAttributes(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetAllAttributes ( 
-	objWithAttributes As IObjectWithAttributes
-) As List(Of AttributeType)
-```
-
 **C++**<br />
 ``` C++
 public:
 List<AttributeType^>^ GetAllAttributes(
 	IObjectWithAttributes^ objWithAttributes
-)
-```
-
-**J#**<br />
-``` J#
-public List<AttributeType> GetAllAttributes(
-	IObjectWithAttributes objWithAttributes
 )
 ```
 

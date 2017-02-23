@@ -3,7 +3,7 @@
 
 The nominal scaled type
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The nominal scaled type
 public AttributeValueRequirementType.MemberElement_NominalScaledType NominalScaledType
 ```
 
-**VB**<br />
-``` VB
-Public NominalScaledType As AttributeValueRequirementType.MemberElement_NominalScaledType
-```
-
 **C++**<br />
 ``` C++
 public:
 AttributeValueRequirementType.MemberElement_NominalScaledType^ NominalScaledType
-```
-
-**J#**<br />
-``` J#
-public AttributeValueRequirementType.MemberElement_NominalScaledType NominalScaledType
 ```
 
 

@@ -3,7 +3,7 @@
 
 A new ExternalReference node is added to the CAEX file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public ExternalReferenceType New_ExternalReferenceHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_ExternalReferenceHierarchy ( 
-	path As String,
-	alias As String
-) As ExternalReferenceType
-```
-
 **C++**<br />
 ``` C++
 public:
 ExternalReferenceType^ New_ExternalReferenceHierarchy(
 	String^ path, 
 	String^ alias
-)
-```
-
-**J#**<br />
-``` J#
-public ExternalReferenceType New_ExternalReferenceHierarchy(
-	String path,
-	String alias
 )
 ```
 

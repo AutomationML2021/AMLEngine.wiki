@@ -3,7 +3,7 @@
 
 Returns an enumeration of the related parts for the specified part and relationship type.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public IEnumerable<PackagePart> GetRelatedParts(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetRelatedParts ( 
-	part As PackagePart,
-	relationShipType As AutomationMLContainer.RelationshipType
-) As IEnumerable(Of PackagePart)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<PackagePart^>^ GetRelatedParts(
 	PackagePart^ part, 
 	AutomationMLContainer.RelationshipType^ relationShipType
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<PackagePart> GetRelatedParts(
-	PackagePart part,
-	AutomationMLContainer.RelationshipType relationShipType
 )
 ```
 

@@ -11,7 +11,7 @@ This PathHashList is not used for fast search methods anymore. The Fast Search i
 #### Property Value
 Type: Dictionary(String, <a href="T_CAEX_ClassModel_CAEXObject">CAEXObject</a>)<br />The path hash list.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -21,13 +21,6 @@ Type: Dictionary(String, <a href="T_CAEX_ClassModel_CAEXObject">CAEXObject</a>)<
 public Dictionary<string, CAEXObject> PathHashList { get; }
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute>
-Public ReadOnly Property PathHashList As Dictionary(Of String, CAEXObject)
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -35,14 +28,6 @@ public:
 property Dictionary<String^, CAEXObject^>^ PathHashList {
 	Dictionary<String^, CAEXObject^>^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-/** @attribute ObsoleteAttribute */
-public Dictionary<String, CAEXObject> get_PathHashList()
-
 ```
 
 

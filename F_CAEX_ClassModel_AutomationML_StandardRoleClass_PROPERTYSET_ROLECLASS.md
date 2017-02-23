@@ -3,7 +3,7 @@
 
 The property set
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The property set
 public const string PROPERTYSET_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
 ```
 
-**VB**<br />
-``` VB
-Public Const PROPERTYSET_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PROPERTYSET_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
-```
-
-**J#**<br />
-``` J#
-public static final String PROPERTYSET_ROLECLASS
 ```
 
 

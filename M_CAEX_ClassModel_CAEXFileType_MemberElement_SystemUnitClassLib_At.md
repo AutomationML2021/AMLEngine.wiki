@@ -3,7 +3,7 @@
 
 Object at the specified index.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,24 +14,10 @@ public SystemUnitClassLibType At(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function At ( 
-	index As Integer
-) As SystemUnitClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitClassLibType^ At(
-	int index
-)
-```
-
-**J#**<br />
-``` J#
-public SystemUnitClassLibType At(
 	int index
 )
 ```

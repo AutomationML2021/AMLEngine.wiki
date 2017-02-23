@@ -3,7 +3,7 @@
 
 Determines whether the facet has this interface of the parent.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool HasInterfaceOfParent(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function HasInterfaceOfParent ( 
-	facet As InternalElementType,
-	externalInterface As InterfaceClassType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool HasInterfaceOfParent(
 	InternalElementType^ facet, 
 	InterfaceClassType^ externalInterface
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean HasInterfaceOfParent(
-	InternalElementType facet,
-	InterfaceClassType externalInterface
 )
 ```
 

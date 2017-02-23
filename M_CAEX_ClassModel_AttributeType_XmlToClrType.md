@@ -3,7 +3,7 @@
 
 Gets the clr type for the specified xmlType. The Mapping is done according to <a href="https://msdn.microsoft.com/en-us/library/xa669bew(v=vs.110).aspx" target="_blank">Mapping XML Data Types to CLR Types</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static Type XmlToClrType(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function XmlToClrType ( 
-	xmlType As String
-) As Type
-```
-
 **C++**<br />
 ``` C++
 public:
 static Type^ XmlToClrType(
 	String^ xmlType
-)
-```
-
-**J#**<br />
-``` J#
-public static Type XmlToClrType(
-	String xmlType
 )
 ```
 

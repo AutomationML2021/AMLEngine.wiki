@@ -3,7 +3,7 @@
 
 Adding a new InternalElement to this InstanceHierarchy.;
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public InternalElementType New_InternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_InternalElement ( 
-	internalElementName As String
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType^ New_InternalElement(
 	String^ internalElementName
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType New_InternalElement(
-	String internalElementName
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Getting a List of all Elements with InternalLinks of all InstanceHierarchies and SystemUnitClassLibraries in the CAEXFile. The List may contain InternalElements and SystemUnitClass elements.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Getting a List of all Elements with InternalLinks of all InstanceHierarchies and
 public List<SystemUnitClassType> GetAllElementsWithInternalLinks()
 ```
 
-**VB**<br />
-``` VB
-Public Function GetAllElementsWithInternalLinks As List(Of SystemUnitClassType)
-```
-
 **C++**<br />
 ``` C++
 public:
 List<SystemUnitClassType^>^ GetAllElementsWithInternalLinks()
-```
-
-**J#**<br />
-``` J#
-public List<SystemUnitClassType> GetAllElementsWithInternalLinks()
 ```
 
 

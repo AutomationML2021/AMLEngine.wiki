@@ -3,7 +3,7 @@
 
 The port connector interface class path (a Part 1 Interface)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The port connector interface class path (a Part 1 Interface)
 public const string PortConnector = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/PortConnector"
 ```
 
-**VB**<br />
-``` VB
-Public Const PortConnector As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/PortConnector"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PortConnector = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/PortConnector"
-```
-
-**J#**<br />
-``` J#
-public static final String PortConnector
 ```
 
 

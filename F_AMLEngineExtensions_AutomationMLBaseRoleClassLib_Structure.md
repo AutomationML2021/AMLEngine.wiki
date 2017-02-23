@@ -3,7 +3,7 @@
 
 The structure role class path
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The structure role class path
 public const string Structure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure"
 ```
 
-**VB**<br />
-``` VB
-Public Const Structure As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ Structure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure"
-```
-
-**J#**<br />
-``` J#
-public static final String Structure
 ```
 
 

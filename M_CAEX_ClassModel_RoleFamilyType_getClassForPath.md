@@ -3,7 +3,7 @@
 
 Resolving a reference to a base class if this RoleFamilyType has a reference to a base class
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public RoleFamilyType getClassForPath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function getClassForPath ( 
-	referencedClassPath As String
-) As RoleFamilyType
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleFamilyType^ getClassForPath(
 	String^ referencedClassPath
-)
-```
-
-**J#**<br />
-``` J#
-public RoleFamilyType getClassForPath(
-	String referencedClassPath
 )
 ```
 

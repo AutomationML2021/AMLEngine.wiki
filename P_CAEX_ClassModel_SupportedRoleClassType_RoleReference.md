@@ -3,20 +3,13 @@
 
 Gets or sets the role reference.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public string RoleReference { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property RoleReference As String
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ virtual property String^ RoleReference {
 	String^ get () sealed;
 	void set (String^ value) sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final String get_RoleReference()
-/** @property */
-public final void set_RoleReference(String value)
-
 ```
 
 

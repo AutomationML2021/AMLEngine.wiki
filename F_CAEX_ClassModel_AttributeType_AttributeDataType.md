@@ -3,7 +3,7 @@
 
 The attribute data type
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The attribute data type
 public AttributeType.MemberAttribute_AttributeDataType AttributeDataType
 ```
 
-**VB**<br />
-``` VB
-Public AttributeDataType As AttributeType.MemberAttribute_AttributeDataType
-```
-
 **C++**<br />
 ``` C++
 public:
 AttributeType.MemberAttribute_AttributeDataType^ AttributeDataType
-```
-
-**J#**<br />
-``` J#
-public AttributeType.MemberAttribute_AttributeDataType AttributeDataType
 ```
 
 

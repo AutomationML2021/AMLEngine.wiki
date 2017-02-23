@@ -3,7 +3,7 @@
 
 perform an action on each supported RoleClass in the systemUnitClass
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void ForEachSupportedRoleClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub ForEachSupportedRoleClass ( 
-	systemUnitClass As SystemUnitClassType,
-	action As Action(Of SupportedRoleClassType)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void ForEachSupportedRoleClass(
 	SystemUnitClassType^ systemUnitClass, 
 	Action<SupportedRoleClassType^>^ action
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void ForEachSupportedRoleClass(
-	SystemUnitClassType systemUnitClass,
-	Action<SupportedRoleClassType> action
 )
 ```
 

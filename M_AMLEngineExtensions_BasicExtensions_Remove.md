@@ -3,7 +3,7 @@
 
 Deletes the object from the AML document.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static void Remove(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub Remove ( 
-	obj As TypeBase
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static void Remove(
 	TypeBase^ obj
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void Remove(
-	TypeBase obj
 )
 ```
 

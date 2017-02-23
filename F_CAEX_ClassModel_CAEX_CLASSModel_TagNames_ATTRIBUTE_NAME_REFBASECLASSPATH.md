@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Attribute 'RefBaseClassPath'. This is a Property in all Classes that implement <a href="T_CAEX_ClassModel_IClassWithBaseClassReference">IClassWithBaseClassReference</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Attribute 'RefBaseClassPath'. This is a Property in all Cla
 public const string ATTRIBUTE_NAME_REFBASECLASSPATH = "RefBaseClassPath"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_NAME_REFBASECLASSPATH As String = "RefBaseClassPath"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_NAME_REFBASECLASSPATH = "RefBaseClassPath"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_NAME_REFBASECLASSPATH
 ```
 
 

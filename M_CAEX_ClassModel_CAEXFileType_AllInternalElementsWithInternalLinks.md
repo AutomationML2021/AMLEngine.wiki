@@ -3,7 +3,7 @@
 
 Getting an enumerable of InternalElements with InternalLinks of all InstanceHierarchies and SystemUnitClassLibraries in the CAEXFile.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Getting an enumerable of InternalElements with InternalLinks of all InstanceHier
 public IEnumerable<InternalElementType> AllInternalElementsWithInternalLinks()
 ```
 
-**VB**<br />
-``` VB
-Public Function AllInternalElementsWithInternalLinks As IEnumerable(Of InternalElementType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<InternalElementType^>^ AllInternalElementsWithInternalLinks()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<InternalElementType> AllInternalElementsWithInternalLinks()
 ```
 
 

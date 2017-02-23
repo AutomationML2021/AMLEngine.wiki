@@ -3,7 +3,7 @@
 
 The name of the "Name" attribute
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The name of the "Name" attribute
 public static string NAME_ATTRIBUTE
 ```
 
-**VB**<br />
-``` VB
-Public Shared NAME_ATTRIBUTE As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ NAME_ATTRIBUTE
-```
-
-**J#**<br />
-``` J#
-public static String NAME_ATTRIBUTE
 ```
 
 

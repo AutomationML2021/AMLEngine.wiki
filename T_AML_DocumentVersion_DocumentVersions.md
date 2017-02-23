@@ -6,7 +6,7 @@ Class DocumentVersions defines extension methods for the CAEXFileType to retriev
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.DocumentVersion.DocumentVersions<br />
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AML.DocumentVersion.DocumentVersions<br />
 public static class DocumentVersions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class DocumentVersions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class DocumentVersions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class DocumentVersions
 ```
 
 The DocumentVersions type exposes the following members.

@@ -3,7 +3,7 @@
 
 Sets the schema location in the CAEX File.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void setSchemaLocation(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub setSchemaLocation ( 
-	schemaLocation As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void setSchemaLocation(
 	String^ schemaLocation
-)
-```
-
-**J#**<br />
-``` J#
-public void setSchemaLocation(
-	String schemaLocation
 )
 ```
 

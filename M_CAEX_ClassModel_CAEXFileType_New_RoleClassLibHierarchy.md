@@ -3,7 +3,7 @@
 
 Adding a new RoleClassLib to this CAEX file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public RoleClassLibType New_RoleClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_RoleClassLibHierarchy ( 
-	name As String
-) As RoleClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleClassLibType^ New_RoleClassLibHierarchy(
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-public RoleClassLibType New_RoleClassLibHierarchy(
-	String name
 )
 ```
 

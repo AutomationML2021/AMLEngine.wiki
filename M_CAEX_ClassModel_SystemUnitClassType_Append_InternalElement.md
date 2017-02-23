@@ -3,7 +3,7 @@
 
 Inserts the internal element after the defined Predecessor. If the Predecessor is null, the InternalElement is inserted at the first position of any other InternalElements
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public void Append_InternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Append_InternalElement ( 
-	internalElement As InternalElementType,
-	internalElementPredecessor As InternalElementType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Append_InternalElement(
 	InternalElementType^ internalElement, 
 	InternalElementType^ internalElementPredecessor
-)
-```
-
-**J#**<br />
-``` J#
-public void Append_InternalElement(
-	InternalElementType internalElement,
-	InternalElementType internalElementPredecessor
 )
 ```
 

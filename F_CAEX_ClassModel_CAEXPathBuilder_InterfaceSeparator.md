@@ -3,7 +3,7 @@
 
 The interface separator used before an interface
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The interface separator used before an interface
 public const char InterfaceSeparator = ':'
 ```
 
-**VB**<br />
-``` VB
-Public Const InterfaceSeparator As Char = ":"C
-```
-
 **C++**<br />
 ``` C++
 public:
 literal wchar_t InterfaceSeparator = ':'
-```
-
-**J#**<br />
-``` J#
-public static final char InterfaceSeparator
 ```
 
 

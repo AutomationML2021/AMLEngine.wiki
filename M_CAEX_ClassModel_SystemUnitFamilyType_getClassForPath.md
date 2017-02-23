@@ -5,7 +5,7 @@
 
 Getting the class for a given path. The path value is evaluated via an XPath search through the document.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,28 +17,12 @@ public SystemUnitFamilyType getClassForPath(
 )
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute("Use getReferencedSystemUnitClass of base class CAEXBasicObject instead")>
-Public Function getClassForPath ( 
-	referencedClassPath As String
-) As SystemUnitFamilyType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ObsoleteAttribute(L"Use getReferencedSystemUnitClass of base class CAEXBasicObject instead")]
 SystemUnitFamilyType^ getClassForPath(
 	String^ referencedClassPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute("Use getReferencedSystemUnitClass of base class CAEXBasicObject instead") */
-public SystemUnitFamilyType getClassForPath(
-	String referencedClassPath
 )
 ```
 

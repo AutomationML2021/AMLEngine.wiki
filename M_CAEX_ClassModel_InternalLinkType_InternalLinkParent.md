@@ -3,7 +3,7 @@
 
 Gives the SystemUnitClass Object, the InternalLink is associated to.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Gives the SystemUnitClass Object, the InternalLink is associated to.
 public SystemUnitClassType InternalLinkParent()
 ```
 
-**VB**<br />
-``` VB
-Public Function InternalLinkParent As SystemUnitClassType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitClassType^ InternalLinkParent()
-```
-
-**J#**<br />
-``` J#
-public SystemUnitClassType InternalLinkParent()
 ```
 
 

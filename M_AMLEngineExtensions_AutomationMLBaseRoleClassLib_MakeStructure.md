@@ -3,7 +3,7 @@
 
 Makes the structure.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static void MakeStructure(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub MakeStructure ( 
-	usedRole As IObjectWithRoleReference
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static void MakeStructure(
 	IObjectWithRoleReference^ usedRole
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void MakeStructure(
-	IObjectWithRoleReference usedRole
 )
 ```
 

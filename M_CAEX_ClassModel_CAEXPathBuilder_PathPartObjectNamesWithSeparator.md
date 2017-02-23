@@ -3,7 +3,7 @@
 
 Returns the Path Part object names of a caex Path with the Separator Char at the Names End
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static IEnumerable<string> PathPartObjectNamesWithSeparator(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function PathPartObjectNamesWithSeparator ( 
-	path As String
-) As IEnumerable(Of String)
-```
-
 **C++**<br />
 ``` C++
 public:
 static IEnumerable<String^>^ PathPartObjectNamesWithSeparator(
 	String^ path
-)
-```
-
-**J#**<br />
-``` J#
-public static IEnumerable<String> PathPartObjectNamesWithSeparator(
-	String path
 )
 ```
 

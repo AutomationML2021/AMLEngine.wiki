@@ -3,7 +3,7 @@
 
 The logic object interface class path (a Part 4 Interface)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The logic object interface class path (a Part 4 Interface)
 public const string LogicObjectInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicObjectInterface"
 ```
 
-**VB**<br />
-``` VB
-Public Const LogicObjectInterface As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicObjectInterface"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ LogicObjectInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicObjectInterface"
-```
-
-**J#**<br />
-``` J#
-public static final String LogicObjectInterface
 ```
 
 

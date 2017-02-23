@@ -3,7 +3,7 @@
 
 Getting the XmlNode for a class path. Use FindFastByPath for speed optimizations.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public virtual XmlNode getReferencedClass(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Function getReferencedClass ( 
-	referencedClassPath As String
-) As XmlNode
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual XmlNode^ getReferencedClass(
 	String^ referencedClassPath
-)
-```
-
-**J#**<br />
-``` J#
-public XmlNode getReferencedClass(
-	String referencedClassPath
 )
 ```
 

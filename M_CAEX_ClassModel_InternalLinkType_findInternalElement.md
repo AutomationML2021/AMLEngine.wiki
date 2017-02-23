@@ -3,7 +3,7 @@
 
 Resolve a reference to an InternalElement, starting at the <a href="M_CAEX_ClassModel_InternalLinkType_InternalLinkParent">InternalLinkParent()</a> and return the referenced element if found. Use FindFastByID for speed optimizations.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public SystemUnitClassType findInternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function findInternalElement ( 
-	referenceGUID As String
-) As SystemUnitClassType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitClassType^ findInternalElement(
 	String^ referenceGUID
-)
-```
-
-**J#**<br />
-``` J#
-public SystemUnitClassType findInternalElement(
-	String referenceGUID
 )
 ```
 

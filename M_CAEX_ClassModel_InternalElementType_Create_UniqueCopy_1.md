@@ -3,7 +3,7 @@
 
 Creates a copy with a unique ID.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public InternalElementType Create_UniqueCopy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Create_UniqueCopy ( 
-	deepClone As Boolean
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType^ Create_UniqueCopy(
 	bool deepClone
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType Create_UniqueCopy(
-	boolean deepClone
 )
 ```
 

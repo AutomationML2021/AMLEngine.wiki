@@ -3,7 +3,7 @@
 
 perform an action on each External Interface in the systemunitClass
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void ForEachExternalInterface(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub ForEachExternalInterface ( 
-	systemUnitClass As SystemUnitClassType,
-	action As Action(Of InterfaceClassType)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void ForEachExternalInterface(
 	SystemUnitClassType^ systemUnitClass, 
 	Action<InterfaceClassType^>^ action
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void ForEachExternalInterface(
-	SystemUnitClassType systemUnitClass,
-	Action<InterfaceClassType> action
 )
 ```
 

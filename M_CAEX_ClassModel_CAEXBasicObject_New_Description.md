@@ -3,7 +3,7 @@
 
 Creating a new description element. An exception is thrown when a description element is already present.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Creating a new description element. An exception is thrown when a description el
 public DescriptionType New_Description()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Description As DescriptionType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual DescriptionType^ New_Description() sealed
-```
-
-**J#**<br />
-``` J#
-public final DescriptionType New_Description()
 ```
 
 

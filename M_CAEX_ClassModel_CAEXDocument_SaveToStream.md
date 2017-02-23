@@ -3,7 +3,7 @@
 
 gets a binary Stream, containing the current document's xml with UT8 Encoding.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public Stream SaveToStream(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function SaveToStream ( 
-	prettyPrint As Boolean
-) As Stream
-```
-
 **C++**<br />
 ``` C++
 public:
 Stream^ SaveToStream(
 	bool prettyPrint
-)
-```
-
-**J#**<br />
-``` J#
-public Stream SaveToStream(
-	boolean prettyPrint
 )
 ```
 

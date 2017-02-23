@@ -6,7 +6,7 @@ Class MemberElement_Constraint.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberElement_Constraint<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberElement_Const
 public class MemberElement_Constraint : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_Constraint
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_Constraint : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_Constraint implements IEnumerable
 ```
 
 The AttributeType.MemberElement_Constraint type exposes the following members.

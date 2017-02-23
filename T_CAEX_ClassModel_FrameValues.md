@@ -6,7 +6,7 @@ A frame holds position information of an object. The object position is defined 
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.FrameValues<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.FrameValues<br />
 public class FrameValues : INotifyPropertyChanged
 ```
 
-**VB**<br />
-``` VB
-Public Class FrameValues
-	Implements INotifyPropertyChanged
-```
-
 **C++**<br />
 ``` C++
 public ref class FrameValues : INotifyPropertyChanged
-```
-
-**J#**<br />
-``` J#
-public class FrameValues implements INotifyPropertyChanged
 ```
 
 The FrameValues type exposes the following members.

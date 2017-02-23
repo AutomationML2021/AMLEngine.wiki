@@ -3,7 +3,7 @@
 
 The old version
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The old version
 public RevisionType.MemberElement_OldVersion OldVersion
 ```
 
-**VB**<br />
-``` VB
-Public OldVersion As RevisionType.MemberElement_OldVersion
-```
-
 **C++**<br />
 ``` C++
 public:
 RevisionType.MemberElement_OldVersion^ OldVersion
-```
-
-**J#**<br />
-``` J#
-public RevisionType.MemberElement_OldVersion OldVersion
 ```
 
 

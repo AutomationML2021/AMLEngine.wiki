@@ -3,7 +3,7 @@
 
 Gets all Descendants of this instance which are of the specified descendantType. This returns all subordinate Children and their Descendants.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public IEnumerable<CAEXBasicObject> Descendants(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Descendants ( 
-	descendantType As Type,
-	creator As Func(Of XmlNode, CAEXBasicObject)
-) As IEnumerable(Of CAEXBasicObject)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<CAEXBasicObject^>^ Descendants(
 	Type^ descendantType, 
 	Func<XmlNode^, CAEXBasicObject^>^ creator
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<CAEXBasicObject> Descendants(
-	Type descendantType,
-	Func<XmlNode, CAEXBasicObject> creator
 )
 ```
 

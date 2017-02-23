@@ -6,7 +6,7 @@ Class CAEXPathReferenceTable is used for a CAEXTable containing Elements with Pa
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Collections.Generic.Dictionary(String, <a href="T_CAEX_ClassModel_Validation_ElementCollection_1">ElementCollection</a>(<a href="T_CAEX_ClassModel_Validation_ReferenceElement">ReferenceElement</a>))<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_Validation_CAEXTable_1">CAEX_ClassModel.Validation.CAEXTable</a>(<a href="T_CAEX_ClassModel_Validation_ReferenceElement">ReferenceElement</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.Validation.CAEXPathReferenceTable<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;System.Collections.Generic.Dictionary(String, <a 
 public class CAEXPathReferenceTable : CAEXTable<ReferenceElement>
 ```
 
-**VB**<br />
-``` VB
-Public Class CAEXPathReferenceTable
-	Inherits CAEXTable(Of ReferenceElement)
-```
-
 **C++**<br />
 ``` C++
 public ref class CAEXPathReferenceTable : public CAEXTable<ReferenceElement^>
-```
-
-**J#**<br />
-``` J#
-public class CAEXPathReferenceTable extends CAEXTable<ReferenceElement>
 ```
 
 The CAEXPathReferenceTable type exposes the following members.

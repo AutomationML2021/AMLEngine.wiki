@@ -3,7 +3,7 @@
 
 Interface IObjectWithExternalInterface is implemented by <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a>, <a href="T_CAEX_ClassModel_RoleClassType">RoleClassType</a>, <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Interface IObjectWithExternalInterface is implemented by <a href="T_CAEX_ClassMo
 public interface IObjectWithExternalInterface
 ```
 
-**VB**<br />
-``` VB
-Public Interface IObjectWithExternalInterface
-```
-
 **C++**<br />
 ``` C++
 public interface class IObjectWithExternalInterface
-```
-
-**J#**<br />
-``` J#
-public interface IObjectWithExternalInterface
 ```
 
 The IObjectWithExternalInterface type exposes the following members.

@@ -3,7 +3,7 @@
 
 Creates the caex wrapper.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,13 +16,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function CreateCAEXWrapper(Of T As CAEXBasicObject) ( 
-	node As XmlNode
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,17 +26,12 @@ static T CreateCAEXWrapper(
 )
 ```
 
-**J#**<br />
-``` J#
-
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>node</dt><dd>Type: System.Xml.XmlNode<br />The node.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:CAEX_ClassModel.CAEXBasicObject.CreateCAEXWrapper``1(System.Xml.XmlNode)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
 Type: *T*<br />T.

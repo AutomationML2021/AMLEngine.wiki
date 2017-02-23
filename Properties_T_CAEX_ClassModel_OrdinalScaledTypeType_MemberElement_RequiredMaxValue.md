@@ -10,7 +10,7 @@ Gets the count.</td></tr><tr><td>![Public property](media/pubproperty.gif "Publi
 Gets a value indicating whether this <a href="T_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue">OrdinalScaledTypeType.MemberElement_RequiredMaxValue</a> is exists.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue_First">First</a></td><td>
 Gets the first.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue_Info">Info</a></td><td>
 Gets the information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue_Item">Item</a></td><td>
-Gets the <a href="T_CAEX_ClassModel_xs_anyType">anyType</a> with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue_Last">Last</a></td><td>
+Gets the anyType with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_OrdinalScaledTypeType_MemberElement_RequiredMaxValue_Last">Last</a></td><td>
 Gets the last.</td></tr></table>&nbsp;
 <a href="#memberelement_requiredmaxvalue-properties">Back to Top</a>
 

@@ -3,7 +3,7 @@
 
 The revision date
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The revision date
 public RevisionType.MemberElement_RevisionDate RevisionDate
 ```
 
-**VB**<br />
-``` VB
-Public RevisionDate As RevisionType.MemberElement_RevisionDate
-```
-
 **C++**<br />
 ``` C++
 public:
 RevisionType.MemberElement_RevisionDate^ RevisionDate
-```
-
-**J#**<br />
-``` J#
-public RevisionType.MemberElement_RevisionDate RevisionDate
 ```
 
 

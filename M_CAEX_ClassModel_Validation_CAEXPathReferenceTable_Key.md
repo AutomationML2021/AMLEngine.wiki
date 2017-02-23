@@ -3,7 +3,7 @@
 
 Gives the normalized Key for a CAEXPath, as it is used to access elements in the table.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public override string Key(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overrides Function Key ( 
-	caexPath As String
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual String^ Key(
 	String^ caexPath
 ) override
-```
-
-**J#**<br />
-``` J#
-public String Key(
-	String caexPath
-)
 ```
 
 

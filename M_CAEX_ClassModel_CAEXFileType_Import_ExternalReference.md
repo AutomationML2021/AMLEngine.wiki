@@ -3,7 +3,7 @@
 
 Importing an ExternalReference from another document context. If another externalReference with the same path and the same alias Attribute exists, nothing is imported.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public ExternalReferenceType Import_ExternalReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Import_ExternalReference ( 
-	externalReference As ExternalReferenceType
-) As ExternalReferenceType
-```
-
 **C++**<br />
 ``` C++
 public:
 ExternalReferenceType^ Import_ExternalReference(
 	ExternalReferenceType^ externalReference
-)
-```
-
-**J#**<br />
-``` J#
-public ExternalReferenceType Import_ExternalReference(
-	ExternalReferenceType externalReference
 )
 ```
 

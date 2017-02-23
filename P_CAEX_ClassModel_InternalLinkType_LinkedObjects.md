@@ -3,20 +3,13 @@
 
 Gets or sets the linked objects.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public LinkedObjects LinkedObjects { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property LinkedObjects As LinkedObjects
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property LinkedObjects^ LinkedObjects {
 	LinkedObjects^ get ();
 	void set (LinkedObjects^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public LinkedObjects get_LinkedObjects()
-/** @property */
-public void set_LinkedObjects(LinkedObjects value)
-
 ```
 
 

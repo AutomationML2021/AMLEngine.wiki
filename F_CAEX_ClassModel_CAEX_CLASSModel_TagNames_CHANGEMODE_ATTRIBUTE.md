@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Attribute 'ChangeMode'. This is an attribute of any <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Attribute 'ChangeMode'. This is an attribute of any <a href
 public const string CHANGEMODE_ATTRIBUTE = "ChangeMode"
 ```
 
-**VB**<br />
-``` VB
-Public Const CHANGEMODE_ATTRIBUTE As String = "ChangeMode"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ CHANGEMODE_ATTRIBUTE = "ChangeMode"
-```
-
-**J#**<br />
-``` J#
-public static final String CHANGEMODE_ATTRIBUTE
 ```
 
 

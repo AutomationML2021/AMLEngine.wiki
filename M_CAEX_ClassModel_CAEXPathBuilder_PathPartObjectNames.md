@@ -3,7 +3,7 @@
 
 Returns the Path Part object names of a caex Path. If any object name contains a path separator character the path part is enclosed in square brackets '[', ']'. The square brackets are removed from the object name in the returned result (default behavior). If keepPathPartBrackets is set to true, square brackets are not removed.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public static IEnumerable<string> PathPartObjectNames(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function PathPartObjectNames ( 
-	path As String,
-	Optional keepPathPartBrackets As Boolean = false
-) As IEnumerable(Of String)
-```
-
 **C++**<br />
 ``` C++
 public:
 static IEnumerable<String^>^ PathPartObjectNames(
 	String^ path, 
 	bool keepPathPartBrackets = false
-)
-```
-
-**J#**<br />
-``` J#
-public static IEnumerable<String> PathPartObjectNames(
-	String path,
-	boolean keepPathPartBrackets = false
 )
 ```
 

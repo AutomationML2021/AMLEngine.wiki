@@ -3,7 +3,7 @@
 
 makes all absolute pathes of external reference relative
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void MakeExternalReferencesRelative(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub MakeExternalReferencesRelative ( 
-	doc As CAEXDocument,
-	docPath As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void MakeExternalReferencesRelative(
 	CAEXDocument^ doc, 
 	String^ docPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void MakeExternalReferencesRelative(
-	CAEXDocument doc,
-	String docPath
 )
 ```
 

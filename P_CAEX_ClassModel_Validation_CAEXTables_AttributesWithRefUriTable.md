@@ -3,7 +3,7 @@
 
 Gets the table which contains all attributes with external references. Attributes are listed, if the AttributeDataType is xs:anyURI and the value is not null or empty. The Table uses the attribute value as key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the table which contains all attributes with external references. Attribute
 public CAEXTable<XmlElement> AttributesWithRefUriTable { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property AttributesWithRefUriTable As CAEXTable(Of XmlElement)
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property CAEXTable<XmlElement^>^ AttributesWithRefUriTable {
 	CAEXTable<XmlElement^>^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public CAEXTable<XmlElement> get_AttributesWithRefUriTable()
-
 ```
 
 

@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'ExternalReference'. The CAEX-Wrapper is <a href="T_CAEX_ClassModel_ExternalReferenceType">ExternalReferenceType</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'ExternalReference'. The CAEX-Wrapper is <a href="T
 public const string EXTERNALREFERENCE_STRING = "ExternalReference"
 ```
 
-**VB**<br />
-``` VB
-Public Const EXTERNALREFERENCE_STRING As String = "ExternalReference"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ EXTERNALREFERENCE_STRING = "ExternalReference"
-```
-
-**J#**<br />
-``` J#
-public static final String EXTERNALREFERENCE_STRING
 ```
 
 

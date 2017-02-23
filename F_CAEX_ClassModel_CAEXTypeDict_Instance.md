@@ -3,7 +3,7 @@
 
 The singleton instance of the CAEXType Dictionary
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The singleton instance of the CAEXType Dictionary
 public static CAEXTypeDict Instance
 ```
 
-**VB**<br />
-``` VB
-Public Shared Instance As CAEXTypeDict
-```
-
 **C++**<br />
 ``` C++
 public:
 static CAEXTypeDict^ Instance
-```
-
-**J#**<br />
-``` J#
-public static CAEXTypeDict Instance
 ```
 
 

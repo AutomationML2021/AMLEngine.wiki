@@ -3,7 +3,7 @@
 
 Caexes the object comparer result string.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,24 +14,10 @@ public static string CaexObjectComparerResultString(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function CaexObjectComparerResultString ( 
-	result As CaexObjectComparerResult
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ CaexObjectComparerResultString(
-	CaexObjectComparerResult result
-)
-```
-
-**J#**<br />
-``` J#
-public static String CaexObjectComparerResultString(
 	CaexObjectComparerResult result
 )
 ```

@@ -3,7 +3,7 @@
 
 Adding a new InternalElement to this object. If not explicit defined, the InternalElement is added as first InternalElement.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public InternalElementType New_InternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_InternalElement ( 
-	name As String,
-	Optional asFirst As Boolean = true
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType^ New_InternalElement(
 	String^ name, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType New_InternalElement(
-	String name,
-	boolean asFirst = true
 )
 ```
 

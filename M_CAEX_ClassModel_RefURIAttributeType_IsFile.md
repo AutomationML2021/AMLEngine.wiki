@@ -3,7 +3,7 @@
 
 Determines whether this instance is file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Determines whether this instance is file.
 public bool IsFile()
 ```
 
-**VB**<br />
-``` VB
-Public Function IsFile As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool IsFile()
-```
-
-**J#**<br />
-``` J#
-public boolean IsFile()
 ```
 
 

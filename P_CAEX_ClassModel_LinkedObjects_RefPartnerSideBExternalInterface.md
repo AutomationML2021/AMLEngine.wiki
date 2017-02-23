@@ -3,20 +3,13 @@
 
 Gets or sets the reference partner side B External Interface.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public ExternalInterfaceType RefPartnerSideBExternalInterface { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property RefPartnerSideBExternalInterface As ExternalInterfaceType
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property ExternalInterfaceType^ RefPartnerSideBExternalInterface {
 	ExternalInterfaceType^ get ();
 	void set (ExternalInterfaceType^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public ExternalInterfaceType get_RefPartnerSideBExternalInterface()
-/** @property */
-public void set_RefPartnerSideBExternalInterface(ExternalInterfaceType value)
-
 ```
 
 

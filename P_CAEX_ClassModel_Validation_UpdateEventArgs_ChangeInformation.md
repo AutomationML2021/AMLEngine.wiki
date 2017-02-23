@@ -3,7 +3,7 @@
 
 Gets the change information to explain what has been changed in the document
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the change information to explain what has been changed in the document
 public string ChangeInformation { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property ChangeInformation As String
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property String^ ChangeInformation {
 	String^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_ChangeInformation()
-
 ```
 
 

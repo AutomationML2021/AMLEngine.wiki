@@ -3,7 +3,7 @@
 
 Gets the full path of the referenced base class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,28 +12,12 @@ Gets the full path of the referenced base class.
 string ReferencedClassPath { get; set; }
 ```
 
-**VB**<br />
-``` VB
-Property ReferencedClassPath As String
-	Get
-	Set
-```
-
 **C++**<br />
 ``` C++
 property String^ ReferencedClassPath {
 	String^ get ();
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-String get_ReferencedClassPath()
-/** @property */
-void set_ReferencedClassPath(String value)
-
 ```
 
 

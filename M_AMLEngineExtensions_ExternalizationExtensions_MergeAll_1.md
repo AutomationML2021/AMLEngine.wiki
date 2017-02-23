@@ -3,7 +3,7 @@
 
 Takes one aml document, resolves the external references, merges them into one and makes it self sufficient.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public static bool MergeAll(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function MergeAll ( 
-	rootDocPath As String,
-	ByRef MergeComments As List(Of String)
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 static bool MergeAll(
 	String^ rootDocPath, 
 	List<String^>^% MergeComments
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean MergeAll(
-	String rootDocPath,
-	/** @ref */List<String> MergeComments
 )
 ```
 

@@ -6,7 +6,7 @@ Class CAEXNodeEqualityComparer Compares the Nodes of two CAEX Objects
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXNodeEqualityComparer(T)<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,22 +17,11 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-Public Class CAEXNodeEqualityComparer(Of T As CAEXBasicObject)
-	Implements IEqualityComparer(Of T)
-```
-
 **C++**<br />
 ``` C++
 generic<typename T>
 where T : CAEXBasicObject
 public ref class CAEXNodeEqualityComparer : IEqualityComparer<T>
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

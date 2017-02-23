@@ -3,7 +3,7 @@
 
 Determines, if the specified relationship type exists.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool RelationShipExists(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function RelationShipExists ( 
-	relationShipType As AutomationMLContainer.RelationshipType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool RelationShipExists(
 	AutomationMLContainer.RelationshipType^ relationShipType
-)
-```
-
-**J#**<br />
-``` J#
-public boolean RelationShipExists(
-	AutomationMLContainer.RelationshipType relationShipType
 )
 ```
 

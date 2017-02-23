@@ -3,7 +3,7 @@
 
 The role attribute name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The role attribute name
 public AttributeNameMappingType.MemberAttribute_RoleAttributeName RoleAttributeName
 ```
 
-**VB**<br />
-``` VB
-Public RoleAttributeName As AttributeNameMappingType.MemberAttribute_RoleAttributeName
-```
-
 **C++**<br />
 ``` C++
 public:
 AttributeNameMappingType.MemberAttribute_RoleAttributeName^ RoleAttributeName
-```
-
-**J#**<br />
-``` J#
-public AttributeNameMappingType.MemberAttribute_RoleAttributeName RoleAttributeName
 ```
 
 

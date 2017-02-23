@@ -3,7 +3,7 @@
 
 Gets the <a href="T_CAEX_ClassModel_SystemUnitFamilyType">SystemUnitFamilyType</a> with the specified i.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,29 +14,12 @@ public SystemUnitFamilyType this[
 ] { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Default Property Item ( 
-	i As Integer
-) As SystemUnitFamilyType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property SystemUnitFamilyType^ default[int i] {
 	SystemUnitFamilyType^ get (int i);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public SystemUnitFamilyType get_Item(
-	int i
-)
-
 ```
 
 

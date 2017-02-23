@@ -3,7 +3,7 @@
 
 Inserts the external interface
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,27 +15,11 @@ void Insert_ExternalInterface(
 )
 ```
 
-**VB**<br />
-``` VB
-Sub Insert_ExternalInterface ( 
-	interfaceElement As InterfaceClassType,
-	Optional asFirst As Boolean = true
-)
-```
-
 **C++**<br />
 ``` C++
 void Insert_ExternalInterface(
 	InterfaceClassType^ interfaceElement, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-void Insert_ExternalInterface(
-	InterfaceClassType interfaceElement,
-	boolean asFirst = true
 )
 ```
 

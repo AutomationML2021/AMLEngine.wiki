@@ -3,7 +3,7 @@
 
 Gets the number of elements contained in the ICollection(T).
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the number of elements contained in the ICollection(T).
 public int Count { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Count As Integer
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual property int Count {
 	int get () sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final int get_Count()
-
 ```
 
 

@@ -6,7 +6,7 @@ Class MemberAttribute_Unit.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberAttribute_Unit<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberAttribute_Uni
 public class MemberAttribute_Unit
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_Unit
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_Unit
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_Unit
 ```
 
 The AttributeType.MemberAttribute_Unit type exposes the following members.

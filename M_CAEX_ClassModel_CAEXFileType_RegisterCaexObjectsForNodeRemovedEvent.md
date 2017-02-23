@@ -3,7 +3,7 @@
 
 Register an XMLNode Object for a NodeRemoved Event in the CAEXFileTypes XMLDocument
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public void RegisterCaexObjectsForNodeRemovedEvent(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub RegisterCaexObjectsForNodeRemovedEvent ( 
-	node As XmlNode,
-	add As Boolean,
-	handler As XmlNodeChangedEventHandler
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ void RegisterCaexObjectsForNodeRemovedEvent(
 	XmlNode^ node, 
 	bool add, 
 	XmlNodeChangedEventHandler^ handler
-)
-```
-
-**J#**<br />
-``` J#
-public void RegisterCaexObjectsForNodeRemovedEvent(
-	XmlNode node,
-	boolean add,
-	XmlNodeChangedEventHandler handler
 )
 ```
 

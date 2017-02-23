@@ -3,7 +3,7 @@
 
 perform an action on each SystemUnitClass - Child in the systemUnitClass
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void ForEachSystemUnitClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub ForEachSystemUnitClass ( 
-	systemUnitClass As SystemUnitFamilyType,
-	action As Action(Of SystemUnitFamilyType)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void ForEachSystemUnitClass(
 	SystemUnitFamilyType^ systemUnitClass, 
 	Action<SystemUnitFamilyType^>^ action
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void ForEachSystemUnitClass(
-	SystemUnitFamilyType systemUnitClass,
-	Action<SystemUnitFamilyType> action
 )
 ```
 

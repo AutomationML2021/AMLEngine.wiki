@@ -3,7 +3,7 @@
 
 Check if a CAEXObject has an assigned name which is not null or empty and if there is no other object in a list of CAEXObjects with an identical name.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool NameIsUnique<T>(
 )
 where T : CAEXObject
 
-```
-
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function NameIsUnique(Of T As CAEXObject) ( 
-	caexObjects As IEnumerable(Of T),
-	caexObject As CAEXObject
-) As Boolean
 ```
 
 **C++**<br />
@@ -38,17 +29,12 @@ static bool NameIsUnique(
 )
 ```
 
-**J#**<br />
-``` J#
-
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>caexObjects</dt><dd>Type: System.Collections.Generic.IEnumerable(*T*)<br />The caex objects.</dd><dt>caexObject</dt><dd>Type: <a href="T_CAEX_ClassModel_CAEXObject">CAEX_ClassModel.CAEXObject</a><br />The caex object.</dd></dl>
 
 #### Type Parameters
-&nbsp;<dl><dt>T</dt><dd>\[Missing <typeparam name="T"/> documentation for "M:AMLEngineExtensions.ConsistencyCheckExtensions.NameIsUnique``1(System.Collections.Generic.IEnumerable{``0},CAEX_ClassModel.CAEXObject)"\]</dd></dl>
+&nbsp;<dl><dt>T</dt><dd /></dl>
 
 #### Return Value
 Type: Boolean<br />`true` if name is unique, `false` otherwise.

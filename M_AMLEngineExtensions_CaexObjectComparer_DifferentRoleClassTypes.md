@@ -3,7 +3,7 @@
 
 Get all RoleClassType - Tuples and the Compare-Result from the Compare Result-Dictionary with a RoleClassDiff-Flag
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Get all RoleClassType - Tuples and the Compare-Result from the Compare Result-Di
 public static IEnumerable<Tuple<RoleClassType, RoleClassType, CaexObjectComparerResult>> DifferentRoleClassTypes()
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function DifferentRoleClassTypes As IEnumerable(Of Tuple(Of RoleClassType, RoleClassType, CaexObjectComparerResult))
-```
-
 **C++**<br />
 ``` C++
 public:
 static IEnumerable<Tuple<RoleClassType^, RoleClassType^, CaexObjectComparerResult>^>^ DifferentRoleClassTypes()
-```
-
-**J#**<br />
-``` J#
-public static IEnumerable<Tuple<RoleClassType, RoleClassType, CaexObjectComparerResult>> DifferentRoleClassTypes()
 ```
 
 

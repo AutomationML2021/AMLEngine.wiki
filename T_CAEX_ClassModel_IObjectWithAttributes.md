@@ -3,7 +3,7 @@
 
 Interface that defines methods and properties that apply to all classes that are able to contain attributes.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Interface that defines methods and properties that apply to all classes that are
 public interface IObjectWithAttributes
 ```
 
-**VB**<br />
-``` VB
-Public Interface IObjectWithAttributes
-```
-
 **C++**<br />
 ``` C++
 public interface class IObjectWithAttributes
-```
-
-**J#**<br />
-``` J#
-public interface IObjectWithAttributes
 ```
 
 The IObjectWithAttributes type exposes the following members.

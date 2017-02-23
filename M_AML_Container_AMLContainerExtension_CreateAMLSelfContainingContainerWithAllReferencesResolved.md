@@ -3,7 +3,7 @@
 
 Creates an AutomationML self containing container <a href="T_AML_Container_AutomationMLContainer">AutomationMLContainer</a> for the specified document. The document is used as the root part of the container. The container will contain all documents, which are referenced from the specified aml document. Referenced documents are retrieved from external references and external interfaces, which have a RefUri Attribute. All RefUri Attributes in the document are changed to relative uris. The relative uris are made relative to the specified containerPath.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static AutomationMLContainer CreateAMLSelfContainingContainerWithAllRefer
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function CreateAMLSelfContainingContainerWithAllReferencesResolved ( 
-	document As CAEXDocument,
-	containerPath As String,
-	Optional GetReferencedData As Func(Of String, String, Stream) = Nothing
-) As AutomationMLContainer
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static AutomationMLContainer^ CreateAMLSelfContainingContainerWithAllReferencesR
 	CAEXDocument^ document, 
 	String^ containerPath, 
 	Func<String^, String^, Stream^>^ GetReferencedData = nullptr
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AutomationMLContainer CreateAMLSelfContainingContainerWithAllReferencesResolved(
-	CAEXDocument document,
-	String containerPath,
-	Func<String, String, Stream> GetReferencedData = null
 )
 ```
 

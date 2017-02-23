@@ -3,7 +3,7 @@
 
 This function deletes all existing DocumentVersion information from the AutomationML document corresponding to the documentID.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool DeleteDocumentVersionInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function DeleteDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType,
-	documentIdentifier As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool DeleteDocumentVersionInformation(
 	CAEXFileType^ myCAEXFile, 
 	String^ documentIdentifier
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean DeleteDocumentVersionInformation(
-	CAEXFileType myCAEXFile,
-	String documentIdentifier
 )
 ```
 

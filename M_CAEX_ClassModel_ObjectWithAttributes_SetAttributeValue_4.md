@@ -3,7 +3,7 @@
 
 Sets an attribute value (creates attribute if it does not exist).
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -20,20 +20,6 @@ public static AttributeType SetAttributeValue(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function SetAttributeValue ( 
-	objWithAttr As IObjectWithAttributes,
-	attName As String,
-	attValue As String,
-	defaultValue As String,
-	description As String,
-	attUnit As String,
-	attAttributeDataType As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -46,20 +32,6 @@ static AttributeType^ SetAttributeValue(
 	String^ description, 
 	String^ attUnit, 
 	String^ attAttributeDataType
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AttributeType SetAttributeValue(
-	IObjectWithAttributes objWithAttr,
-	String attName,
-	String attValue,
-	String defaultValue,
-	String description,
-	String attUnit,
-	String attAttributeDataType
 )
 ```
 

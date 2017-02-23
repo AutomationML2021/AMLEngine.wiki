@@ -3,7 +3,7 @@
 
 Gets the AutomationMLBPRRoleClassLib containing all role classes used to model external document references to the AMLDocument.
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static RoleClassLibType AutomationMLBPRRoleClassLib(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AutomationMLBPRRoleClassLib ( 
-	myCaexFile As CAEXFileType
-) As RoleClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static RoleClassLibType^ AutomationMLBPRRoleClassLib(
 	CAEXFileType^ myCaexFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static RoleClassLibType AutomationMLBPRRoleClassLib(
-	CAEXFileType myCaexFile
 )
 ```
 

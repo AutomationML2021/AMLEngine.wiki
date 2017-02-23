@@ -3,7 +3,7 @@
 
 Overrides base method to get the elements related to the key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public bool TryGetValue(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function TryGetValue ( 
-	Key As String,
-	<OutAttribute> ByRef elements As ElementCollection(Of T)
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool TryGetValue(
 	String^ Key, 
 	[OutAttribute] ElementCollection<T>^% elements
-)
-```
-
-**J#**<br />
-``` J#
-public boolean TryGetValue(
-	String Key,
-	/** @attribute OutAttribute */ /** @ref */ElementCollection<T> elements
 )
 ```
 

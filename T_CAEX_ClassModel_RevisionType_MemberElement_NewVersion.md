@@ -6,7 +6,7 @@ Class MemberElement_NewVersion.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RevisionType.MemberElement_NewVersion<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RevisionType.MemberElement_NewVer
 public class MemberElement_NewVersion : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_NewVersion
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_NewVersion : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_NewVersion implements IEnumerable
 ```
 
 The RevisionType.MemberElement_NewVersion type exposes the following members.
@@ -45,7 +34,7 @@ Gets the count.</td></tr><tr><td>![Public property](media/pubproperty.gif "Publi
 Gets a value indicating whether this RevisionType.MemberElement_NewVersion is exists.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RevisionType_MemberElement_NewVersion_First">First</a></td><td>
 Gets the first.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RevisionType_MemberElement_NewVersion_Info">Info</a></td><td>
 Gets the information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RevisionType_MemberElement_NewVersion_Item">Item</a></td><td>
-Gets the <a href="T_CAEX_ClassModel_xs_stringType">stringType</a> with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RevisionType_MemberElement_NewVersion_Last">Last</a></td><td>
+Gets the stringType with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_RevisionType_MemberElement_NewVersion_Last">Last</a></td><td>
 Gets the last.</td></tr></table>&nbsp;
 <a href="#revisiontype.memberelement_newversion-class">Back to Top</a>
 

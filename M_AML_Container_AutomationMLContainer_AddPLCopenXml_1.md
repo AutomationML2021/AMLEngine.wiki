@@ -3,7 +3,7 @@
 
 Adds a PLCopenXml file to the package and creates relationships to the package and to the package part containing the root document using the relationship type <a href="F_AML_Container_AutomationMLContainer_RelationshipType_PLCopenXml">PLCopenXml</a>.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public PackagePart AddPLCopenXml(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function AddPLCopenXml ( 
-	rootDocument As PackagePart,
-	fileName As String,
-	partUri As Uri
-) As PackagePart
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ PackagePart^ AddPLCopenXml(
 	PackagePart^ rootDocument, 
 	String^ fileName, 
 	Uri^ partUri
-)
-```
-
-**J#**<br />
-``` J#
-public PackagePart AddPLCopenXml(
-	PackagePart rootDocument,
-	String fileName,
-	Uri partUri
 )
 ```
 

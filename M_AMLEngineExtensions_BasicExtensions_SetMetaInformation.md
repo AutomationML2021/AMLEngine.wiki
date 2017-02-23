@@ -3,7 +3,7 @@
 
 This method is a short version of the setMetaInformation. Metadata with identical WriterID is replaced.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void SetMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetMetaInformation ( 
-	myCAEXFile As CAEXFileType,
-	m As MetaInformation
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void SetMetaInformation(
 	CAEXFileType^ myCAEXFile, 
 	MetaInformation^ m
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetMetaInformation(
-	CAEXFileType myCAEXFile,
-	MetaInformation m
 )
 ```
 

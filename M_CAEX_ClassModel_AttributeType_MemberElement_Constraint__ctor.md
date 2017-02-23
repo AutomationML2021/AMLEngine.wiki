@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_AttributeType_MemberElement_Constraint">AttributeType.MemberElement_Constraint</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public MemberElement_Constraint(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	owner As TypeBase,
-	info As MemberInfo
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 MemberElement_Constraint(
 	TypeBase^ owner, 
 	MemberInfo^ info
-)
-```
-
-**J#**<br />
-``` J#
-public MemberElement_Constraint(
-	TypeBase owner,
-	MemberInfo info
 )
 ```
 

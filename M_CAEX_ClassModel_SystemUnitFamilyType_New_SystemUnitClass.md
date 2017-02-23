@@ -3,7 +3,7 @@
 
 Adding a new SystemUnitClass to this SystemUnitClass
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public SystemUnitFamilyType New_SystemUnitClass(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_SystemUnitClass ( 
-	name As String
-) As SystemUnitFamilyType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitFamilyType^ New_SystemUnitClass(
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-public SystemUnitFamilyType New_SystemUnitClass(
-	String name
 )
 ```
 

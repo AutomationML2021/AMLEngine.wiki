@@ -3,7 +3,7 @@
 
 Returns an enumeration of all releationships with the given relationship type.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<PackageRelationship> GetRelationShipsByType(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetRelationShipsByType ( 
-	relationType As AutomationMLContainer.RelationshipType
-) As IEnumerable(Of PackageRelationship)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<PackageRelationship^>^ GetRelationShipsByType(
 	AutomationMLContainer.RelationshipType^ relationType
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<PackageRelationship> GetRelationShipsByType(
-	AutomationMLContainer.RelationshipType relationType
 )
 ```
 

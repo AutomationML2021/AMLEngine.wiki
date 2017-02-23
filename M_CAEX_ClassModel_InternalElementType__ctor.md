@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public InternalElementType(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	init As XmlNode
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType(
 	XmlNode^ init
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType(
-	XmlNode init
 )
 ```
 

@@ -16,7 +16,7 @@ Get the description of this object. The returned object is null when no descript
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_FrameAttributeType_Frame">Frame</a></td><td>
 Gets and sets the frame values for this FrameAttribute</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_FrameAttribute">FrameAttribute</a></td><td>
 Get and set the Frame attribute
- (Inherited from <a href="T_CAEX_ClassModel_AttributeType">AttributeType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_RefURIAttribute">RefURIAttribute</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_AttributeType">AttributeType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_RefURIAttribute">RefURIAttribute</a></td><td>
 Gets and sets the GeometryReference defined for this object.
  (Inherited from <a href="T_CAEX_ClassModel_AttributeType">AttributeType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_AttributeType_RootAttribute">RootAttribute</a></td><td>
 Gets the root attribute of a sub attribute. If this instance is a sub attribute of a structured attribute, the top level root attribute is returned. If this instance is not a sub attribute, the root attribute is identical to this instance.

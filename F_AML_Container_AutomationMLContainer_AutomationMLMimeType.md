@@ -3,7 +3,7 @@
 
 The AutomationML MIME type
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The AutomationML MIME type
 public const string AutomationMLMimeType = "model/vnd.automationml.main+xml"
 ```
 
-**VB**<br />
-``` VB
-Public Const AutomationMLMimeType As String = "model/vnd.automationml.main+xml"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ AutomationMLMimeType = "model/vnd.automationml.main+xml"
-```
-
-**J#**<br />
-``` J#
-public static final String AutomationMLMimeType
 ```
 
 

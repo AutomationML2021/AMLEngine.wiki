@@ -3,7 +3,7 @@
 
 The Name of the Xml-Schema Version Attribute 'SchemaVersion' of the CAEX-Element <a href="T_CAEX_ClassModel_CAEXFileType">CAEXFileType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the Xml-Schema Version Attribute 'SchemaVersion' of the CAEX-Element
 public const string ATTRIBUTE_NAME_SCHEMA_VERSION = "SchemaVersion"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_NAME_SCHEMA_VERSION As String = "SchemaVersion"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_NAME_SCHEMA_VERSION = "SchemaVersion"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_NAME_SCHEMA_VERSION
 ```
 
 

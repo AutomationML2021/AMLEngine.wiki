@@ -3,7 +3,7 @@
 
 Adding a new ExternalInterface to this object.If it is not explicit defined, the ExternalInterface is added as the first ExternalInterface.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public InterfaceClassType New_ExternalInterface(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_ExternalInterface ( 
-	name As String,
-	Optional asFirst As Boolean = true
-) As InterfaceClassType
-```
-
 **C++**<br />
 ``` C++
 public:
 InterfaceClassType^ New_ExternalInterface(
 	String^ name, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public InterfaceClassType New_ExternalInterface(
-	String name,
-	boolean asFirst = true
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Inserts the specified InternalLink as the first InternalLink if nothing else if explicit defined.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public void Insert_InternalLink(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_InternalLink ( 
-	internalLinkElement As InternalLinkType,
-	Optional asFirst As Boolean = true
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_InternalLink(
 	InternalLinkType^ internalLinkElement, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_InternalLink(
-	InternalLinkType internalLinkElement,
-	boolean asFirst = true
 )
 ```
 

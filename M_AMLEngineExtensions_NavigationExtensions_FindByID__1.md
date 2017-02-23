@@ -3,7 +3,7 @@
 
 Searches an object starting from the given CAEXBasicObject that has the given ID, the expected type must be given in angle brackets.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,15 +17,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FindByID(Of T As CAEXBasicObject) ( 
-	obj As CAEXBasicObject,
-	guid As String
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -36,11 +27,6 @@ static T FindByID(
 	CAEXBasicObject^ obj, 
 	String^ guid
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

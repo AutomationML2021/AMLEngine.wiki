@@ -3,7 +3,7 @@
 
 Gets or sets the <a href="T_CAEX_ClassModel_Validation_ElementCollection_1">ElementCollection(T)</a> with the specified key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,15 +14,6 @@ public ElementCollection<T> this[
 ] { get; set; }
 ```
 
-**VB**<br />
-``` VB
-Public Default Property Item ( 
-	Key As String
-) As ElementCollection(Of T)
-	Get
-	Set
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -30,17 +21,6 @@ property ElementCollection<T>^ default[String^ Key] {
 	ElementCollection<T>^ get (String^ Key);
 	void set (String^ Key, ElementCollection<T>^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public ElementCollection<T> get_Item(
-	String Key
-)
-/** @property */
-public void set_Item(ElementCollection<T> value)
-
 ```
 
 

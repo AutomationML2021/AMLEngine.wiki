@@ -3,7 +3,7 @@
 
 Test, if this ExternalReference and the specified external Reference have the same Alias- and Path-Values.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool ReferenceIsEqual(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function ReferenceIsEqual ( 
-	externalReference As ExternalReferenceType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool ReferenceIsEqual(
 	ExternalReferenceType^ externalReference
-)
-```
-
-**J#**<br />
-``` J#
-public boolean ReferenceIsEqual(
-	ExternalReferenceType externalReference
 )
 ```
 

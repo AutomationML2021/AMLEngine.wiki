@@ -3,7 +3,7 @@
 
 The port
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The port
 public const string PORT_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Port"
 ```
 
-**VB**<br />
-``` VB
-Public Const PORT_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Port"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PORT_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Port"
-```
-
-**J#**<br />
-``` J#
-public static final String PORT_ROLECLASS
 ```
 
 

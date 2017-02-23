@@ -3,7 +3,7 @@
 
 The role requirements
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The role requirements
 public InternalElementType.MemberElement_RoleRequirements RoleRequirements
 ```
 
-**VB**<br />
-``` VB
-Public RoleRequirements As InternalElementType.MemberElement_RoleRequirements
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType.MemberElement_RoleRequirements^ RoleRequirements
-```
-
-**J#**<br />
-``` J#
-public InternalElementType.MemberElement_RoleRequirements RoleRequirements
 ```
 
 

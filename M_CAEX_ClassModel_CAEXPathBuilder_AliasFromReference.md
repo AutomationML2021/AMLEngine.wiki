@@ -3,7 +3,7 @@
 
 gets the Alias Name from a reference. If the Reference is not a reference with an alias, the return value is string.Empty.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static string AliasFromReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function AliasFromReference ( 
-	ClassReference As String
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ AliasFromReference(
 	String^ ClassReference
-)
-```
-
-**J#**<br />
-``` J#
-public static String AliasFromReference(
-	String ClassReference
 )
 ```
 

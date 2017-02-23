@@ -3,7 +3,7 @@
 
 The attribute name mapping
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The attribute name mapping
 public MappingType.MemberElement_AttributeNameMapping AttributeNameMapping
 ```
 
-**VB**<br />
-``` VB
-Public AttributeNameMapping As MappingType.MemberElement_AttributeNameMapping
-```
-
 **C++**<br />
 ``` C++
 public:
 MappingType.MemberElement_AttributeNameMapping^ AttributeNameMapping
-```
-
-**J#**<br />
-``` J#
-public MappingType.MemberElement_AttributeNameMapping AttributeNameMapping
 ```
 
 

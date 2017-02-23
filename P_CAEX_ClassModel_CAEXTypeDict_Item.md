@@ -3,7 +3,7 @@
 
 Gets or sets the value associated with the specified key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,29 +14,12 @@ public Type this[
 ] { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Default Property Item ( 
-	caexTagName As String
-) As Type
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property Type^ default[String^ caexTagName] {
 	Type^ get (String^ caexTagName);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public Type get_Item(
-	String caexTagName
-)
-
 ```
 
 

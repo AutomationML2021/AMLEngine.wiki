@@ -6,7 +6,7 @@ Class MemberAttribute_CorrespondingAttributePath.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RefSemanticType.MemberAttribute_CorrespondingAttributePath<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RefSemanticType.MemberAttribute_C
 public class MemberAttribute_CorrespondingAttributePath
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_CorrespondingAttributePath
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_CorrespondingAttributePath
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_CorrespondingAttributePath
 ```
 
 The RefSemanticType.MemberAttribute_CorrespondingAttributePath type exposes the following members.

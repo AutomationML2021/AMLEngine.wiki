@@ -3,7 +3,7 @@
 
 attribute containing CAEX CopyRight information
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ attribute containing CAEX CopyRight information
 public CAEXBasicObject.MemberElement_Copyright Copyright
 ```
 
-**VB**<br />
-``` VB
-Public Copyright As CAEXBasicObject.MemberElement_Copyright
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXBasicObject.MemberElement_Copyright^ Copyright
-```
-
-**J#**<br />
-``` J#
-public CAEXBasicObject.MemberElement_Copyright Copyright
 ```
 
 

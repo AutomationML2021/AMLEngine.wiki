@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'Requirements'. This is a Child of the CAEX-Wrapper <a href="T_CAEX_ClassModel_UnknownTypeType">UnknownTypeType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'Requirements'. This is a Child of the CAEX-Wrapper
 public const string ATTRIBUTE_CONSTRAINT_UNKNOWN_REQ_STRING = "Requirements"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_CONSTRAINT_UNKNOWN_REQ_STRING As String = "Requirements"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_CONSTRAINT_UNKNOWN_REQ_STRING = "Requirements"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_CONSTRAINT_UNKNOWN_REQ_STRING
 ```
 
 

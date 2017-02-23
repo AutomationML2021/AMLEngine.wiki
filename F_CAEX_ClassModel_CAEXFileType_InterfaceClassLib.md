@@ -3,7 +3,7 @@
 
 The interface class library
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The interface class library
 public CAEXFileType.MemberElement_InterfaceClassLib InterfaceClassLib
 ```
 
-**VB**<br />
-``` VB
-Public InterfaceClassLib As CAEXFileType.MemberElement_InterfaceClassLib
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXFileType.MemberElement_InterfaceClassLib^ InterfaceClassLib
-```
-
-**J#**<br />
-``` J#
-public CAEXFileType.MemberElement_InterfaceClassLib InterfaceClassLib
 ```
 
 

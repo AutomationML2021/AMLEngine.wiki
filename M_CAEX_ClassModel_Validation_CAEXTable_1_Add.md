@@ -3,7 +3,7 @@
 
 Overrides base method to add elements with the specified key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public void Add(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Add ( 
-	Key As String,
-	elements As ElementCollection(Of T)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Add(
 	String^ Key, 
 	ElementCollection<T>^ elements
-)
-```
-
-**J#**<br />
-``` J#
-public void Add(
-	String Key,
-	ElementCollection<T> elements
 )
 ```
 

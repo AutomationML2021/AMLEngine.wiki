@@ -3,7 +3,7 @@
 
 Creates a new internal link between the defined Classes and Interfaces if the Classes have a Common Class. The InternalLink is added as the first InternalLink if nothing else is explicit defined.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -20,19 +20,6 @@ public static InternalLinkType New_InternalLink(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function New_InternalLink ( 
-	AClass As SystemUnitClassType,
-	AInterface As InterfaceClassType,
-	BClass As SystemUnitClassType,
-	BInterface As InterfaceClassType,
-	name As String,
-	Optional asFirst As Boolean = true,
-	Optional linkParent As SystemUnitClassType = Nothing
-) As InternalLinkType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -44,19 +31,6 @@ static InternalLinkType^ New_InternalLink(
 	String^ name, 
 	bool asFirst = true, 
 	SystemUnitClassType^ linkParent = nullptr
-)
-```
-
-**J#**<br />
-``` J#
-public static InternalLinkType New_InternalLink(
-	SystemUnitClassType AClass,
-	InterfaceClassType AInterface,
-	SystemUnitClassType BClass,
-	InterfaceClassType BInterface,
-	String name,
-	boolean asFirst = true,
-	SystemUnitClassType linkParent = null
 )
 ```
 

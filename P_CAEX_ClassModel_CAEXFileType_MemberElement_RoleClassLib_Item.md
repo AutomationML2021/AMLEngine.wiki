@@ -3,7 +3,7 @@
 
 Gets the <a href="T_CAEX_ClassModel_RoleClassLibType">RoleClassLibType</a> with the specified i.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,29 +14,12 @@ public RoleClassLibType this[
 ] { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Default Property Item ( 
-	i As Integer
-) As RoleClassLibType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property RoleClassLibType^ default[int i] {
 	RoleClassLibType^ get (int i);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public RoleClassLibType get_Item(
-	int i
-)
-
 ```
 
 

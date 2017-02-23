@@ -3,7 +3,7 @@
 
 Gets the name of the relationship.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the name of the relationship.
 public string Name { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Name As String
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property String^ Name {
 	String^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_Name()
-
 ```
 
 

@@ -3,7 +3,7 @@
 
 Gets the AutomationMLBPRInterfaceClassLib containing all interface classes used to model external document references to the AMLDocument.
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static InterfaceClassLibType AutomationMLBPRInterfaceClassLib(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AutomationMLBPRInterfaceClassLib ( 
-	myCaexFile As CAEXFileType
-) As InterfaceClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static InterfaceClassLibType^ AutomationMLBPRInterfaceClassLib(
 	CAEXFileType^ myCaexFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InterfaceClassLibType AutomationMLBPRInterfaceClassLib(
-	CAEXFileType myCaexFile
 )
 ```
 

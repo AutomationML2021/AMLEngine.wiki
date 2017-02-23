@@ -3,20 +3,13 @@
 
 Gets or sets a value indicating whether this instance is a path table.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public bool IsPathTable { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property IsPathTable As Boolean
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property bool IsPathTable {
 	bool get ();
 	void set (bool value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public boolean get_IsPathTable()
-/** @property */
-public void set_IsPathTable(boolean value)
-
 ```
 
 

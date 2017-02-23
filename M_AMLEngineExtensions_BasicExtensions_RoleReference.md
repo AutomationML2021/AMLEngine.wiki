@@ -3,7 +3,7 @@
 
 returns the role reference if it is present in the RoleRequirements or the SupportedRoleClasses of the given internal element.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static IObjectWithRoleReference RoleReference(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function RoleReference ( 
-	IE As InternalElementType,
-	RefBaseRoleClassPath As String
-) As IObjectWithRoleReference
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static IObjectWithRoleReference^ RoleReference(
 	InternalElementType^ IE, 
 	String^ RefBaseRoleClassPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IObjectWithRoleReference RoleReference(
-	InternalElementType IE,
-	String RefBaseRoleClassPath
 )
 ```
 

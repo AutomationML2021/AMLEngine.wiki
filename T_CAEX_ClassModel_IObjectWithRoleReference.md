@@ -3,7 +3,7 @@
 
 Interface IObjectWithRoleReference is used to get a role reference from a SupportedRoleClass or a RoleRequirement
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Interface IObjectWithRoleReference is used to get a role reference from a Suppor
 public interface IObjectWithRoleReference
 ```
 
-**VB**<br />
-``` VB
-Public Interface IObjectWithRoleReference
-```
-
 **C++**<br />
 ``` C++
 public interface class IObjectWithRoleReference
-```
-
-**J#**<br />
-``` J#
-public interface IObjectWithRoleReference
 ```
 
 The IObjectWithRoleReference type exposes the following members.

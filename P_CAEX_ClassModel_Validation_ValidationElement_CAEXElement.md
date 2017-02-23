@@ -3,7 +3,7 @@
 
 Gets the CAEX wrapped Xml-Element.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the CAEX wrapped Xml-Element.
 public CAEXBasicObject CAEXElement { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property CAEXElement As CAEXBasicObject
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property CAEXBasicObject^ CAEXElement {
 	CAEXBasicObject^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public CAEXBasicObject get_CAEXElement()
-
 ```
 
 

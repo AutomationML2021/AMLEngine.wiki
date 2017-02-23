@@ -3,7 +3,7 @@
 
 Creates a CAEX_ClassModel object from an XmlNode when the correct target data type is provided.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,14 +16,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function CreateCAEXWrapper(Of T As CAEXBasicObject) ( 
-	node As XmlNode
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,11 +25,6 @@ where T : CAEXBasicObject
 static T CreateCAEXWrapper(
 	XmlNode^ node
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

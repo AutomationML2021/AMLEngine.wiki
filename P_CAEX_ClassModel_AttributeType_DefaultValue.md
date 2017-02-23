@@ -3,20 +3,13 @@
 
 Get and set the DefaultValue of this object. A new DefaultValue object is created when not present.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public string DefaultValue { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property DefaultValue As String
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property String^ DefaultValue {
 	String^ get ();
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_DefaultValue()
-/** @property */
-public void set_DefaultValue(String value)
-
 ```
 
 

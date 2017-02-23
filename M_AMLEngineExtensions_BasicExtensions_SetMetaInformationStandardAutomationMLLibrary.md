@@ -3,7 +3,7 @@
 
 This method labels this CAEX file as a standard AutomationML library coming from the AutomationML e.V. It removes all other meta information and should only be used from authorized persons in agreement with the AutomationML e.V.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static void SetMetaInformationStandardAutomationMLLibrary(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetMetaInformationStandardAutomationMLLibrary ( 
-	myCAEXFile As CAEXFileType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static void SetMetaInformationStandardAutomationMLLibrary(
 	CAEXFileType^ myCAEXFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetMetaInformationStandardAutomationMLLibrary(
-	CAEXFileType myCAEXFile
 )
 ```
 

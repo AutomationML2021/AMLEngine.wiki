@@ -6,7 +6,7 @@ This class provides methods to create and retrieve external data references as i
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.ExternalDataReference.ExternalDataReference<br />
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AML.ExternalDataReference.ExternalDataReference<b
 public static class ExternalDataReference
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class ExternalDataReference
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class ExternalDataReference abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class ExternalDataReference
 ```
 
 The ExternalDataReference type exposes the following members.

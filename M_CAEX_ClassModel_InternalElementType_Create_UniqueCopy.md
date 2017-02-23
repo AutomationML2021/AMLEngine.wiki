@@ -3,7 +3,7 @@
 
 Creates a copy of this InternalElement with a new GUID.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Creates a copy of this InternalElement with a new GUID.
 public InternalElementType Create_UniqueCopy()
 ```
 
-**VB**<br />
-``` VB
-Public Function Create_UniqueCopy As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType^ Create_UniqueCopy()
-```
-
-**J#**<br />
-``` J#
-public InternalElementType Create_UniqueCopy()
 ```
 
 

@@ -3,7 +3,7 @@
 
 Creating a new version element. An exception is thrown when a version element is already present. The sibling order according to the CAEX Schema is preserved in that way, that version nodes are always inserted after nodes of type DescriptionType
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Creating a new version element. An exception is thrown when a version element is
 public VersionType New_Version()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Version As VersionType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual VersionType^ New_Version() sealed
-```
-
-**J#**<br />
-``` J#
-public final VersionType New_Version()
 ```
 
 

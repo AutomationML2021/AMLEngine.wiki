@@ -3,7 +3,7 @@
 
 Get all library classes withing a given Library object or CAEX-Class Object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static void GetAllLibraryClasses(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub GetAllLibraryClasses ( 
-	obj As CAEXObject,
-	ClassesList As List(Of CAEXObject)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static void GetAllLibraryClasses(
 	CAEXObject^ obj, 
 	List<CAEXObject^>^ ClassesList
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void GetAllLibraryClasses(
-	CAEXObject obj,
-	List<CAEXObject> ClassesList
 )
 ```
 

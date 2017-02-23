@@ -3,7 +3,7 @@
 
 A new nominal type is added to this constraint.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ A new nominal type is added to this constraint.
 public NominalScaledTypeType New_NominalType()
 ```
 
-**VB**<br />
-``` VB
-Public Function New_NominalType As NominalScaledTypeType
-```
-
 **C++**<br />
 ``` C++
 public:
 NominalScaledTypeType^ New_NominalType()
-```
-
-**J#**<br />
-``` J#
-public NominalScaledTypeType New_NominalType()
 ```
 
 

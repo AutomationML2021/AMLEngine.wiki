@@ -3,7 +3,7 @@
 
 Performs a document wide fast search and returns a CAEXObject given by its ID. It is fast due to hash table support. If your CAEX file has changed, update the hash tables before using this function using updateCAEXObjectHashLists before.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static CAEXObject FindFastByPath(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FindFastByPath ( 
-	cObj As CAEXObject,
-	myCAEXFile As CAEXFileType,
-	Path As String
-) As CAEXObject
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static CAEXObject^ FindFastByPath(
 	CAEXObject^ cObj, 
 	CAEXFileType^ myCAEXFile, 
 	String^ Path
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CAEXObject FindFastByPath(
-	CAEXObject cObj,
-	CAEXFileType myCAEXFile,
-	String Path
 )
 ```
 

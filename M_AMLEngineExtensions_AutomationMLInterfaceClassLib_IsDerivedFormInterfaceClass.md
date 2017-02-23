@@ -3,7 +3,7 @@
 
 Determines whether the specified interface class has an inheritance relation from the interface class, uniquely identifyable by the given interface class path. The interface class path may contain an alias.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool IsDerivedFormInterfaceClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function IsDerivedFormInterfaceClass ( 
-	interfaceClass As InterfaceClassType,
-	interfaceClassPath As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool IsDerivedFormInterfaceClass(
 	InterfaceClassType^ interfaceClass, 
 	String^ interfaceClassPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean IsDerivedFormInterfaceClass(
-	InterfaceClassType interfaceClass,
-	String interfaceClassPath
 )
 ```
 

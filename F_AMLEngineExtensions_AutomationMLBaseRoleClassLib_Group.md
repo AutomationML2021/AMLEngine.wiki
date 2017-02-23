@@ -3,7 +3,7 @@
 
 The group role class path
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The group role class path
 public const string Group = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Group"
 ```
 
-**VB**<br />
-``` VB
-Public Const Group As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Group"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ Group = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Group"
-```
-
-**J#**<br />
-``` J#
-public static final String Group
 ```
 
 

@@ -3,7 +3,7 @@
 
 Checks, if a role reference is present in the RoleRequirements or the SupportedRoleClasses of the given internal element.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool HasRoleReference(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function HasRoleReference ( 
-	IE As InternalElementType,
-	RefBaseRoleClassPath As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool HasRoleReference(
 	InternalElementType^ IE, 
 	String^ RefBaseRoleClassPath
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean HasRoleReference(
-	InternalElementType IE,
-	String RefBaseRoleClassPath
 )
 ```
 

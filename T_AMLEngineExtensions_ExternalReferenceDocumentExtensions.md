@@ -6,7 +6,7 @@ Class ExternalReferenceDocumentExtensions contains specific extensions to determ
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.ExternalReferenceDocumentExtensions<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.ExternalReferenceDocumentExte
 public static class ExternalReferenceDocumentExtensions
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class ExternalReferenceDocumentExtensions
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class ExternalReferenceDocumentExtensions abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class ExternalReferenceDocumentExtensions
 ```
 
 

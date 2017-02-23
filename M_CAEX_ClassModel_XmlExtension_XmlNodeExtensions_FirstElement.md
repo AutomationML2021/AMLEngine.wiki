@@ -3,7 +3,7 @@
 
 Get the first child Element of the specified element with the specified node name.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_XmlExtension">CAEX_ClassModel.XmlExtension</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_XmlExtension">CAEX_ClassModel.XmlExtension</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static XmlNode FirstElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FirstElement ( 
-	element As XmlNode,
-	Name As String
-) As XmlNode
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static XmlNode^ FirstElement(
 	XmlNode^ element, 
 	String^ Name
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static XmlNode FirstElement(
-	XmlNode element,
-	String Name
 )
 ```
 

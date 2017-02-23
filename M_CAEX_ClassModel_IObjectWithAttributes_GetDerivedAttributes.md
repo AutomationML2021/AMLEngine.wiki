@@ -3,7 +3,7 @@
 
 Obtain a list of attributes that are derived from base classes. The List will also contain the elements own attributes, if it is specified (default). ///
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,24 +14,10 @@ List<AttributeType> GetDerivedAttributes(
 )
 ```
 
-**VB**<br />
-``` VB
-Function GetDerivedAttributes ( 
-	Optional includeOwn As Boolean = true
-) As List(Of AttributeType)
-```
-
 **C++**<br />
 ``` C++
 List<AttributeType^>^ GetDerivedAttributes(
 	bool includeOwn = true
-)
-```
-
-**J#**<br />
-``` J#
-List<AttributeType> GetDerivedAttributes(
-	boolean includeOwn = true
 )
 ```
 

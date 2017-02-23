@@ -6,7 +6,7 @@ Class MemberElement_RoleClass.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RoleFamilyType.MemberElement_RoleClass<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RoleFamilyType.MemberElement_Role
 public class MemberElement_RoleClass : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_RoleClass
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_RoleClass : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_RoleClass implements IEnumerable
 ```
 
 The RoleFamilyType.MemberElement_RoleClass type exposes the following members.

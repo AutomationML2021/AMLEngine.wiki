@@ -3,7 +3,7 @@
 
 Gets all parents in correct order from root parent element to obj excluding the element itself.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static List<InternalElementType> GetAllParentInternalElements(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAllParentInternalElements ( 
-	obj As CAEXObject
-) As List(Of InternalElementType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static List<InternalElementType^>^ GetAllParentInternalElements(
 	CAEXObject^ obj
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static List<InternalElementType> GetAllParentInternalElements(
-	CAEXObject obj
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Mapping of interface names of corresponding RoleClasses and SystemUnitClasses.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public InterfaceNameMappingType New_InterfaceNameMapping(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_InterfaceNameMapping ( 
-	systemUnitInterfaceName As String,
-	roleInterfaceName As String
-) As InterfaceNameMappingType
-```
-
 **C++**<br />
 ``` C++
 public:
 InterfaceNameMappingType^ New_InterfaceNameMapping(
 	String^ systemUnitInterfaceName, 
 	String^ roleInterfaceName
-)
-```
-
-**J#**<br />
-``` J#
-public InterfaceNameMappingType New_InterfaceNameMapping(
-	String systemUnitInterfaceName,
-	String roleInterfaceName
 )
 ```
 

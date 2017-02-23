@@ -3,7 +3,7 @@
 
 Record a split point for this object. Will be split off and written to file only by SaveSplitModelParts().
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static bool SetSplitPoint(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function SetSplitPoint ( 
-	IE As InternalElementType,
-	filePath As String,
-	alias As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static bool SetSplitPoint(
 	InternalElementType^ IE, 
 	String^ filePath, 
 	String^ alias
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean SetSplitPoint(
-	InternalElementType IE,
-	String filePath,
-	String alias
 )
 ```
 

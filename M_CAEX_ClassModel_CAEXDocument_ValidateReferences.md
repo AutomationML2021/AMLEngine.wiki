@@ -3,7 +3,7 @@
 
 Validates all references to CAEX-Objects via an ID-Attribute or a CAEX-Path. This Method will block, if any Update-Tasks are pending in the <a href="P_CAEX_ClassModel_CAEXDocument_Tables">Tables</a> Instance.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Validates all references to CAEX-Objects via an ID-Attribute or a CAEX-Path. Thi
 public IEnumerable<ValidationElement> ValidateReferences()
 ```
 
-**VB**<br />
-``` VB
-Public Function ValidateReferences As IEnumerable(Of ValidationElement)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<ValidationElement^>^ ValidateReferences()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<ValidationElement> ValidateReferences()
 ```
 
 

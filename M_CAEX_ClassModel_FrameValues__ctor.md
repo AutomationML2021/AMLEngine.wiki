@@ -3,7 +3,7 @@
 
 Creating a new FrameValues object with initially all values set to 0.0
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Creating a new FrameValues object with initially all values set to 0.0
 public FrameValues()
 ```
 
-**VB**<br />
-``` VB
-Public Sub New
-```
-
 **C++**<br />
 ``` C++
 public:
 FrameValues()
-```
-
-**J#**<br />
-``` J#
-public FrameValues()
 ```
 
 

@@ -3,7 +3,7 @@
 
 Gets the ExternalData RoleClass from the AMLDocument.
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static RoleFamilyType ExternalDataRoleClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function ExternalDataRoleClass ( 
-	myCaexFile As CAEXFileType
-) As RoleFamilyType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static RoleFamilyType^ ExternalDataRoleClass(
 	CAEXFileType^ myCaexFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static RoleFamilyType ExternalDataRoleClass(
-	CAEXFileType myCaexFile
 )
 ```
 

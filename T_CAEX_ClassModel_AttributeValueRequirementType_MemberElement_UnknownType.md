@@ -6,7 +6,7 @@ Class MemberElement_UnknownType.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeValueRequirementType.MemberElement_UnknownType<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeValueRequirementType.Mem
 public class MemberElement_UnknownType : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_UnknownType
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_UnknownType : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_UnknownType implements IEnumerable
 ```
 
 The AttributeValueRequirementType.MemberElement_UnknownType type exposes the following members.

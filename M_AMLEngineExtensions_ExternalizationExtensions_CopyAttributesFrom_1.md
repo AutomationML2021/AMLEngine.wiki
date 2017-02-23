@@ -3,7 +3,7 @@
 
 copies all attribute of a given InternalElement to the calling InternalElement including childs to another object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static void CopyAttributesFrom(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub CopyAttributesFrom ( 
-	newIE As InternalElementType,
-	oldIE As InternalElementType,
-	includingValues As Boolean
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static void CopyAttributesFrom(
 	InternalElementType^ newIE, 
 	InternalElementType^ oldIE, 
 	bool includingValues
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void CopyAttributesFrom(
-	InternalElementType newIE,
-	InternalElementType oldIE,
-	boolean includingValues
 )
 ```
 

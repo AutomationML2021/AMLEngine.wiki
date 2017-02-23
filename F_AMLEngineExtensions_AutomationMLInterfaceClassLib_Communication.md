@@ -3,7 +3,7 @@
 
 The communication interface class path (a Part 1 Interface)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The communication interface class path (a Part 1 Interface)
 public const string Communication = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/Communication"
 ```
 
-**VB**<br />
-``` VB
-Public Const Communication As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/Communication"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ Communication = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/Communication"
-```
-
-**J#**<br />
-``` J#
-public static final String Communication
 ```
 
 

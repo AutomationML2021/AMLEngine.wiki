@@ -3,7 +3,7 @@
 
 creates CAEX object out of an XML node
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static CAEXBasicObject CreateCAEXWrapper(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function CreateCAEXWrapper ( 
-	node As XmlNode
-) As CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static CAEXBasicObject^ CreateCAEXWrapper(
 	XmlNode^ node
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CAEXBasicObject CreateCAEXWrapper(
-	XmlNode node
 )
 ```
 

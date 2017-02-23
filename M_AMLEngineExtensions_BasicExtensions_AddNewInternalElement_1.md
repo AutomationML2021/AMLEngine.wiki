@@ -3,7 +3,7 @@
 
 Creates a new InternalElement and inserts it after the last InternalElement of the parent if the elementName is unique among the childs. The ChangeMode is set to the Value 'Create'
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static InternalElementType AddNewInternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AddNewInternalElement ( 
-	parentInternalElement As SystemUnitClassType,
-	elementName As String
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static InternalElementType^ AddNewInternalElement(
 	SystemUnitClassType^ parentInternalElement, 
 	String^ elementName
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InternalElementType AddNewInternalElement(
-	SystemUnitClassType parentInternalElement,
-	String elementName
 )
 ```
 

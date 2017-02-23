@@ -6,7 +6,7 @@ Class ValidationElement is a Tuple of an XmlElement and associated detailed Info
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Tuple(XmlElement, <a href="T_CAEX_ClassModel_Validation_ValidationKey">ValidationKey</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.Validation.ValidationElement<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;System.Tuple(XmlElement, <a href="T_CAEX_ClassMod
 public class ValidationElement : Tuple<XmlElement, ValidationKey>
 ```
 
-**VB**<br />
-``` VB
-Public Class ValidationElement
-	Inherits Tuple(Of XmlElement, ValidationKey)
-```
-
 **C++**<br />
 ``` C++
 public ref class ValidationElement : public Tuple<XmlElement^, ValidationKey^>
-```
-
-**J#**<br />
-``` J#
-public class ValidationElement extends Tuple<XmlElement, ValidationKey>
 ```
 
 The ValidationElement type exposes the following members.

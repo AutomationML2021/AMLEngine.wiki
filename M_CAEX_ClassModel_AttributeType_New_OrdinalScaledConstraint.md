@@ -3,7 +3,7 @@
 
 A new ordinal scaled constraint is added to this attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public OrdinalScaledTypeType New_OrdinalScaledConstraint(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_OrdinalScaledConstraint ( 
-	constraintName As String
-) As OrdinalScaledTypeType
-```
-
 **C++**<br />
 ``` C++
 public:
 OrdinalScaledTypeType^ New_OrdinalScaledConstraint(
 	String^ constraintName
-)
-```
-
-**J#**<br />
-``` J#
-public OrdinalScaledTypeType New_OrdinalScaledConstraint(
-	String constraintName
 )
 ```
 

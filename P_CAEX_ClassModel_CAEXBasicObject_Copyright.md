@@ -3,7 +3,7 @@
 
 Get the CopyrightType of this header object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Get the CopyrightType of this header object.
 public CopyrightType Copyright { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Copyright As CopyrightType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property CopyrightType^ Copyright {
 	CopyrightType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public CopyrightType get_Copyright()
-
 ```
 
 

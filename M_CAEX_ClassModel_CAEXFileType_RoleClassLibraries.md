@@ -3,7 +3,7 @@
 
 Enumeration Method for all RoleClass Libraries of the CAEXFile.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Enumeration Method for all RoleClass Libraries of the CAEXFile.
 public IEnumerable<RoleClassLibType> RoleClassLibraries()
 ```
 
-**VB**<br />
-``` VB
-Public Function RoleClassLibraries As IEnumerable(Of RoleClassLibType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<RoleClassLibType^>^ RoleClassLibraries()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<RoleClassLibType> RoleClassLibraries()
 ```
 
 

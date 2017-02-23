@@ -3,7 +3,7 @@
 
 returns all References which use the specified referenceAttribute and contain the specified alias in the referenced path value of this attribute
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public IEnumerable<ReferenceElement> ReferencesWithAlias(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function ReferencesWithAlias ( 
-	alias As String,
-	referenceAttribute As String
-) As IEnumerable(Of ReferenceElement)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<ReferenceElement^>^ ReferencesWithAlias(
 	String^ alias, 
 	String^ referenceAttribute
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<ReferenceElement> ReferencesWithAlias(
-	String alias,
-	String referenceAttribute
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Appends the provided document version information to the AutomationML document
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static bool AppendDocumentVersionInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AppendDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType,
-	versionInformation As DocumentVersionInformation,
-	<OutAttribute> ByRef error As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static bool AppendDocumentVersionInformation(
 	CAEXFileType^ myCAEXFile, 
 	DocumentVersionInformation^ versionInformation, 
 	[OutAttribute] String^% error
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean AppendDocumentVersionInformation(
-	CAEXFileType myCAEXFile,
-	DocumentVersionInformation versionInformation,
-	/** @attribute OutAttribute */ /** @ref */String error
 )
 ```
 

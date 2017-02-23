@@ -3,7 +3,7 @@
 
 this methods returns the meta information out of an existing AutomationML file for an AutomationML Object and a specific Writer-ID
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static IEnumerable<MetaObjectInformation> GetMetaObjectInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetMetaObjectInformation ( 
-	caexObject As CAEXObject,
-	writerID As String
-) As IEnumerable(Of MetaObjectInformation)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static IEnumerable<MetaObjectInformation^>^ GetMetaObjectInformation(
 	CAEXObject^ caexObject, 
 	String^ writerID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<MetaObjectInformation> GetMetaObjectInformation(
-	CAEXObject caexObject,
-	String writerID
 )
 ```
 

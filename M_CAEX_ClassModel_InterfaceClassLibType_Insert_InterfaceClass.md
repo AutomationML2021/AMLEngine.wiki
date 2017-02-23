@@ -3,7 +3,7 @@
 
 Appends the interface class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_InterfaceClass(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_InterfaceClass ( 
-	interfaceFamilyType As InterfaceFamilyType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_InterfaceClass(
 	InterfaceFamilyType^ interfaceFamilyType
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_InterfaceClass(
-	InterfaceFamilyType interfaceFamilyType
 )
 ```
 

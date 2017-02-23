@@ -3,7 +3,7 @@
 
 A new attribute is added to this object
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public AttributeType New_Attribute(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_Attribute ( 
-	attributeName As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual AttributeType^ New_Attribute(
 	String^ attributeName
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final AttributeType New_Attribute(
-	String attributeName
-)
 ```
 
 

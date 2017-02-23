@@ -3,7 +3,7 @@
 
 Merge an aml document with a set of other documents. Resolves mirror objects, imports libraries and cleans up the external references
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public static bool Merge(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function Merge ( 
-	rootDocPath As String,
-	amlFilePathsToMerge As IEnumerable(Of String),
-	ByRef MergeComments As List(Of String)
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ static bool Merge(
 	String^ rootDocPath, 
 	IEnumerable<String^>^ amlFilePathsToMerge, 
 	List<String^>^% MergeComments
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean Merge(
-	String rootDocPath,
-	IEnumerable<String> amlFilePathsToMerge,
-	/** @ref */List<String> MergeComments
 )
 ```
 

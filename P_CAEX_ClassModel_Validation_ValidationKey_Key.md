@@ -3,7 +3,7 @@
 
 Gets the key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the key.
 public string Key { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Key As String
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property String^ Key {
 	String^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_Key()
-
 ```
 
 

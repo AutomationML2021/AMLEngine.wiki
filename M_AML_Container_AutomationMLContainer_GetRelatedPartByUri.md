@@ -3,7 +3,7 @@
 
 Gets the related part by URI.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public PackagePart GetRelatedPartByUri(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetRelatedPartByUri ( 
-	part As PackagePart,
-	refUri As Uri,
-	relationShipType As AutomationMLContainer.RelationshipType
-) As PackagePart
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ PackagePart^ GetRelatedPartByUri(
 	PackagePart^ part, 
 	Uri^ refUri, 
 	AutomationMLContainer.RelationshipType^ relationShipType
-)
-```
-
-**J#**<br />
-``` J#
-public PackagePart GetRelatedPartByUri(
-	PackagePart part,
-	Uri refUri,
-	AutomationMLContainer.RelationshipType relationShipType
 )
 ```
 

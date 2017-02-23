@@ -3,7 +3,7 @@
 
 Gets the <a href="T_CAEX_ClassModel_SupportedRoleClassType">SupportedRoleClassType</a> with the specified i.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,29 +14,12 @@ public SupportedRoleClassType this[
 ] { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Default Property Item ( 
-	i As Integer
-) As SupportedRoleClassType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property SupportedRoleClassType^ default[int i] {
 	SupportedRoleClassType^ get (int i);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public SupportedRoleClassType get_Item(
-	int i
-)
-
 ```
 
 

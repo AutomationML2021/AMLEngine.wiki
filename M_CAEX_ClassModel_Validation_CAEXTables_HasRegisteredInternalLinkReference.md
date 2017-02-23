@@ -3,7 +3,7 @@
 
 Determines whether the specified externalInterface has registered InternalLink references.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool HasRegisteredInternalLinkReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function HasRegisteredInternalLinkReference ( 
-	externalInterface As InterfaceClassType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool HasRegisteredInternalLinkReference(
 	InterfaceClassType^ externalInterface
-)
-```
-
-**J#**<br />
-``` J#
-public boolean HasRegisteredInternalLinkReference(
-	InterfaceClassType externalInterface
 )
 ```
 

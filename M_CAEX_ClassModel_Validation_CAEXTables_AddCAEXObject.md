@@ -3,7 +3,7 @@
 
 Update the Tables with an added CAEXObject. The CAEX-Object is registered with its Key which is the Object-ID for the <a href="P_CAEX_ClassModel_Validation_CAEXTables_IDTable">IDTable</a> and the <a href="M_CAEX_ClassModel_CAEXFileType_CAEXPath">CAEXPath(CAEXBasicObject)</a> for the <a href="P_CAEX_ClassModel_Validation_CAEXTables_PathTable">PathTable</a>. If the asynchronous mode is selected, this Method is queued in the update execution queue. If the Task is completed, a <a href="E_CAEX_ClassModel_Validation_CAEXTables_TableUpdateEvent">TableUpdateEvent</a> is raised with UpdateAction set to <a href="T_CAEX_ClassModel_Validation_UpdateActionEnum">UpdateTaskCompleted</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public bool AddCAEXObject(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function AddCAEXObject ( 
-	caexObject As CAEXBasicObject,
-	Optional async As Boolean = true
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool AddCAEXObject(
 	CAEXBasicObject^ caexObject, 
 	bool async = true
-)
-```
-
-**J#**<br />
-``` J#
-public boolean AddCAEXObject(
-	CAEXBasicObject caexObject,
-	boolean async = true
 )
 ```
 

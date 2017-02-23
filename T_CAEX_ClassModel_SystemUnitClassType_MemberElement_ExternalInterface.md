@@ -6,7 +6,7 @@ Class MemberElement_ExternalInterface.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitClassType.MemberElement_ExternalInterface<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitClassType.MemberElement
 public class MemberElement_ExternalInterface : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_ExternalInterface
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_ExternalInterface : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_ExternalInterface implements IEnumerable
 ```
 
 The SystemUnitClassType.MemberElement_ExternalInterface type exposes the following members.

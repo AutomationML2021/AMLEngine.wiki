@@ -6,7 +6,7 @@ Class ElementCollection is a List of XmlElements or <a href="T_CAEX_ClassModel_V
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.Validation.ElementCollection(T)<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,23 +17,11 @@ public class ElementCollection<T> : IList<T>,
 
 ```
 
-**VB**<br />
-``` VB
-Public Class ElementCollection(Of T)
-	Implements IList(Of T), ICollection(Of T), 
-	IEnumerable(Of T), IEnumerable
-```
-
 **C++**<br />
 ``` C++
 generic<typename T>
 public ref class ElementCollection : IList<T>, 
 	ICollection<T>, IEnumerable<T>, IEnumerable
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

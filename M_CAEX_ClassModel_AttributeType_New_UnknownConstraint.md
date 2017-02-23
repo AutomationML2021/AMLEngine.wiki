@@ -3,7 +3,7 @@
 
 A new unknown constraint is added to this attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public UnknownTypeType New_UnknownConstraint(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_UnknownConstraint ( 
-	constraintName As String
-) As UnknownTypeType
-```
-
 **C++**<br />
 ``` C++
 public:
 UnknownTypeType^ New_UnknownConstraint(
 	String^ constraintName
-)
-```
-
-**J#**<br />
-``` J#
-public UnknownTypeType New_UnknownConstraint(
-	String constraintName
 )
 ```
 

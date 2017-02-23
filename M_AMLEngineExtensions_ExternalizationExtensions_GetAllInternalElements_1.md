@@ -3,7 +3,7 @@
 
 Returns an Enumerable of all internal elements in an Instance Hierarchy
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<InternalElementType> GetAllInternalElements(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAllInternalElements ( 
-	instanceHierarchy As InstanceHierarchyType
-) As IEnumerable(Of InternalElementType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<InternalElementType^>^ GetAllInternalElements(
 	InstanceHierarchyType^ instanceHierarchy
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<InternalElementType> GetAllInternalElements(
-	InstanceHierarchyType instanceHierarchy
 )
 ```
 

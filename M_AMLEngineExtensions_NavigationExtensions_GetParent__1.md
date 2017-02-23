@@ -3,7 +3,7 @@
 
 Enables every CAEXBasicObject to get its parent object as a CAEX_ClassModel class. You must specify the type of the CAEX_ClassModel type that you exspect.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,14 +16,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetParent(Of T As CAEXBasicObject) ( 
-	obj As CAEXBasicObject
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -33,11 +25,6 @@ where T : CAEXBasicObject
 static T GetParent(
 	CAEXBasicObject^ obj
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

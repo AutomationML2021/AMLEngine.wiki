@@ -3,7 +3,7 @@
 
 The property set role class path
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The property set role class path
 public const string PropertySet = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
 ```
 
-**VB**<br />
-``` VB
-Public Const PropertySet As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PropertySet = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/PropertySet"
-```
-
-**J#**<br />
-``` J#
-public static final String PropertySet
 ```
 
 

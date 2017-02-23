@@ -3,7 +3,7 @@
 
 The change mode
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The change mode
 public DescriptionType.MemberAttribute_ChangeMode ChangeMode
 ```
 
-**VB**<br />
-``` VB
-Public ChangeMode As DescriptionType.MemberAttribute_ChangeMode
-```
-
 **C++**<br />
 ``` C++
 public:
 DescriptionType.MemberAttribute_ChangeMode^ ChangeMode
-```
-
-**J#**<br />
-``` J#
-public DescriptionType.MemberAttribute_ChangeMode ChangeMode
 ```
 
 

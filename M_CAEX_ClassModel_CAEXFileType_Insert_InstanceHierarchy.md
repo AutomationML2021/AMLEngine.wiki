@@ -3,7 +3,7 @@
 
 Insert an existing InstanceHierarchy to this aml file as the Last InstanceHierarchy
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_InstanceHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_InstanceHierarchy ( 
-	instanceHierarchyNode As InstanceHierarchyType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_InstanceHierarchy(
 	InstanceHierarchyType^ instanceHierarchyNode
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_InstanceHierarchy(
-	InstanceHierarchyType instanceHierarchyNode
 )
 ```
 

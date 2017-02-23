@@ -3,7 +3,7 @@
 
 Test, if an InternalElements RoleRequirement ist directly supported from any SupportedRole of the SystemUnitClass
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool InternalElementDirectlyMappsToSystemUnitClass(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function InternalElementDirectlyMappsToSystemUnitClass ( 
-	internalElement As InternalElementType,
-	systemUnitClass As SystemUnitClassType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool InternalElementDirectlyMappsToSystemUnitClass(
 	InternalElementType^ internalElement, 
 	SystemUnitClassType^ systemUnitClass
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean InternalElementDirectlyMappsToSystemUnitClass(
-	InternalElementType internalElement,
-	SystemUnitClassType systemUnitClass
 )
 ```
 

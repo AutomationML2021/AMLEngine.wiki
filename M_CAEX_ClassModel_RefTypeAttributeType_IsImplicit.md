@@ -3,7 +3,7 @@
 
 Determines whether this is an 'implicit' RefType
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Determines whether this is an 'implicit' RefType
 public bool IsImplicit()
 ```
 
-**VB**<br />
-``` VB
-Public Function IsImplicit As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool IsImplicit()
-```
-
-**J#**<br />
-``` J#
-public boolean IsImplicit()
 ```
 
 

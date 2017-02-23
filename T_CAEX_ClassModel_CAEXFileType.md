@@ -8,7 +8,7 @@ Class CAEXFileType.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;TypeBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_CAEXBasicObject">CAEX_ClassModel.CAEXBasicObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.CAEXFileType<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,20 +17,9 @@ System.Object<br />&nbsp;&nbsp;TypeBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_
 public class CAEXFileType : CAEXBasicObject
 ```
 
-**VB**<br />
-``` VB
-Public Class CAEXFileType
-	Inherits CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public ref class CAEXFileType : public CAEXBasicObject
-```
-
-**J#**<br />
-``` J#
-public class CAEXFileType extends CAEXBasicObject
 ```
 
 The CAEXFileType type exposes the following members.
@@ -51,7 +40,7 @@ Get the description of this object. The returned object is null when no descript
 A list of all CAEX object instances in the whole CAEX-Document which have an ID, providing the pair "ID" and "CAEXObject". This was the basis for the fast search methods <a href="M_CAEX_ClassModel_CAEXFileType_FindFastByID">FindFastByID(String, Boolean)</a> until Version 2.1 of the AMLEngine. The update of this list is done calling the method <a href="M_CAEX_ClassModel_CAEXFileType_UpdateCAEXObjectHashListsFastWithoutValidation">UpdateCAEXObjectHashListsFastWithoutValidation()</a> this is not done automatically! 
 
 ## Remarks
-This IDHashList is not used for fast search methods anymore. The Fast Search is based on the new <a href="P_CAEX_ClassModel_Validation_CAEXTables_IDTable">IDTable</a> which contains the XMLElements and not the CAEXWrappers around the XmlElements. It is still possible to use this Property, it will be rebuild from the IDTable but creates additional overhead to build and store the CAEXWrappers around the XmlElements.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXFileType_NumberOfAllObjects">NumberOfAllObjects</a></td><td>
+This IDHashList is not used for fast search methods anymore. The Fast Search is based on the new <a href="P_CAEX_ClassModel_Validation_CAEXTables_IDTable">IDTable</a> which contains the XMLElements and not the CAEXWrappers around the XmlElements. It is still possible to use this Property, it will be rebuild from the IDTable but creates additional overhead to build and store the CAEXWrappers around the XmlElements.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXFileType_NumberOfAllObjects">NumberOfAllObjects</a></td><td>
 number of all checked objects</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXFileType_NumberOfAttributes">NumberOfAttributes</a></td><td>
 number of checked Attributes</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXFileType_NumberOfInterfaceClasses">NumberOfInterfaceClasses</a></td><td>
 number of checked InterfaceClasses</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXFileType_NumberOfInterfaceInstances">NumberOfInterfaceInstances</a></td><td>
@@ -95,7 +84,7 @@ Clones the node.
 Clones the node.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_ConsistencyCheck_ClassReference">ConsistencyCheck_ClassReference</a></td><td>
 Check if the given classPath is a valid path to an existent class in the AML file.
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CountElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants">Descendants(Type)</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants">Descendants(Type)</a></td><td>
 Gets all Descendants of this instance which are of the specified descendantType. This returns all subordinate Children and their Descendants.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants_1">Descendants(Type, Func(XmlNode, CAEXBasicObject))</a></td><td>
 Gets all Descendants of this instance which are of the specified descendantType. This returns all subordinate Children and their Descendants.
@@ -118,7 +107,7 @@ Gets the first ancestor of the specified type for this CaexObject
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_GetAllAttributes">GetAllAttributes</a></td><td>
 Retrieves all attributes and child attributes as a flat list.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_GetAllElementsWithInternalLinks">GetAllElementsWithInternalLinks</a></td><td>
 Getting a List of all Elements with InternalLinks of all InstanceHierarchies and SystemUnitClassLibraries in the CAEXFile. The List may contain InternalElements and SystemUnitClass elements.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_GetAllInternalElementsWithInternalLinks">GetAllInternalElementsWithInternalLinks</a></td><td>
-Getting a List of all InternalElements with InternalLinks of all InstanceHierarchies and SystemUnitClassLibraries in the CAEXFile.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementFirst</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementLast</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_GetFileNamePath">GetFileNamePath</a></td><td>
+Getting a List of all InternalElements with InternalLinks of all InstanceHierarchies and SystemUnitClassLibraries in the CAEXFile.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_GetFileNamePath">GetFileNamePath</a></td><td>
 Retrieves the file name including full path out of the CAEX document.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_getFullNodePath">getFullNodePath</a></td><td>
 Getting the full path from document root to the specified XmlNode. As name of an XmlNode is the value of the contained attribute "name" taken. Hierarchies are separated via the path separator (slash '/'). The name of the document root element CAEXFile is not contained in the path.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_GetHashCode">GetHashCode</a></td><td>
@@ -179,7 +168,7 @@ Creating a new version element. An exception is thrown when a version element is
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_PreorderTraversal">PreorderTraversal</a></td><td>
 Traversal method for a hierarchical tree, with identical childSelector for all tree nodes. The method uses a preorder algorithm without recursion for the deep traversal of the complete tree.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_RegisterCaexObjectsForNodeInsertedEvent">RegisterCaexObjectsForNodeInsertedEvent</a></td><td>
 Register an XMLNode Object for a NodeInserted Event in the CAEXFileTypes XMLDocument</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_RegisterCaexObjectsForNodeRemovedEvent">RegisterCaexObjectsForNodeRemovedEvent</a></td><td>
-Register an XMLNode Object for a NodeRemoved Event in the CAEXFileTypes XMLDocument</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
+Register an XMLNode Object for a NodeRemoved Event in the CAEXFileTypes XMLDocument</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
 Removing all header elements from this basic object
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXFileType_ReplaceObjectInHashList">ReplaceObjectInHashList</a></td><td> **Obsolete. **
 Replace the object in the hash-list, necessary if the object has got a new CAEXWrapper. 

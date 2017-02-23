@@ -3,7 +3,7 @@
 
 The comment
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The comment
 public RevisionType.MemberElement_Comment Comment
 ```
 
-**VB**<br />
-``` VB
-Public Comment As RevisionType.MemberElement_Comment
-```
-
 **C++**<br />
 ``` C++
 public:
 RevisionType.MemberElement_Comment^ Comment
-```
-
-**J#**<br />
-``` J#
-public RevisionType.MemberElement_Comment Comment
 ```
 
 

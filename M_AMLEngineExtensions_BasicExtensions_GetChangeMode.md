@@ -3,7 +3,7 @@
 
 Returns the change mode out of the given CAEXBasicObject.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static ChangeMode GetChangeMode(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetChangeMode ( 
-	obj As CAEXBasicObject
-) As ChangeMode
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static ChangeMode GetChangeMode(
 	CAEXBasicObject^ obj
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static ChangeMode GetChangeMode(
-	CAEXBasicObject obj
 )
 ```
 

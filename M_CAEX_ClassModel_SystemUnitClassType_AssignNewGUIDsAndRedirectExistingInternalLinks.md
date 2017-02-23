@@ -5,7 +5,7 @@
 
 Assigns the new GUIds and redirect existing internal links.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,28 +17,12 @@ public void AssignNewGUIDsAndRedirectExistingInternalLinks(
 )
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute>
-Public Sub AssignNewGUIDsAndRedirectExistingInternalLinks ( 
-	Optional includeSystemUnitClasses As Boolean = false
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ObsoleteAttribute]
 void AssignNewGUIDsAndRedirectExistingInternalLinks(
 	bool includeSystemUnitClasses = false
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute */
-public void AssignNewGUIDsAndRedirectExistingInternalLinks(
-	boolean includeSystemUnitClasses = false
 )
 ```
 

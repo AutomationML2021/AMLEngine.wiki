@@ -3,7 +3,7 @@
 
 Inserting a RoleRequirement to this InternalElement. An exception is thrown if a RoleRequirements is already existent.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_RoleRequirements(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_RoleRequirements ( 
-	roleRequirement As RoleRequirementsType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_RoleRequirements(
 	RoleRequirementsType^ roleRequirement
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_RoleRequirements(
-	RoleRequirementsType roleRequirement
 )
 ```
 

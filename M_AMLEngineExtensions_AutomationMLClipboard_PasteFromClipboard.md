@@ -3,7 +3,7 @@
 
 Pastes from clipboard creates a new CAEXObject from data, which is found in the clipboard, if the data format string is "CAEX" <a href="M_AMLEngineExtensions_AutomationMLClipboard_CopyToClipboard">CopyToClipboard(CAEXBasicObject)</a>. The caex object is created in it's own xml document. For insertion in a document structure, it has to be imported in the caex document first.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Pastes from clipboard creates a new CAEXObject from data, which is found in the 
 public static CAEXBasicObject PasteFromClipboard()
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function PasteFromClipboard As CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public:
 static CAEXBasicObject^ PasteFromClipboard()
-```
-
-**J#**<br />
-``` J#
-public static CAEXBasicObject PasteFromClipboard()
 ```
 
 

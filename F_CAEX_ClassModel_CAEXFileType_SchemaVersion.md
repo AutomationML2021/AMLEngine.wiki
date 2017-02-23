@@ -3,7 +3,7 @@
 
 The schema version
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The schema version
 public CAEXFileType.MemberAttribute_SchemaVersion SchemaVersion
 ```
 
-**VB**<br />
-``` VB
-Public SchemaVersion As CAEXFileType.MemberAttribute_SchemaVersion
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXFileType.MemberAttribute_SchemaVersion^ SchemaVersion
-```
-
-**J#**<br />
-``` J#
-public CAEXFileType.MemberAttribute_SchemaVersion SchemaVersion
 ```
 
 

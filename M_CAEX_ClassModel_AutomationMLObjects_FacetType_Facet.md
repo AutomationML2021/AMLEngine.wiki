@@ -3,7 +3,7 @@
 
 If the attribute is an attribute of a facet, the facet internal element is returned; otherwise `null` is returned.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static InternalElementType Facet(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function Facet ( 
-	facetAttribute As AttributeType
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static InternalElementType^ Facet(
 	AttributeType^ facetAttribute
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InternalElementType Facet(
-	AttributeType facetAttribute
 )
 ```
 

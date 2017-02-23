@@ -3,7 +3,7 @@
 
 Gets the role name of the given internal element.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static void GetRoleName(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub GetRoleName ( 
-	IE As InternalElementType,
-	<OutAttribute> ByRef RefBaseRoleClassPath As String,
-	<OutAttribute> ByRef RoleName As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static void GetRoleName(
 	InternalElementType^ IE, 
 	[OutAttribute] String^% RefBaseRoleClassPath, 
 	[OutAttribute] String^% RoleName
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void GetRoleName(
-	InternalElementType IE,
-	/** @attribute OutAttribute */ /** @ref */String RefBaseRoleClassPath,
-	/** @attribute OutAttribute */ /** @ref */String RoleName
 )
 ```
 

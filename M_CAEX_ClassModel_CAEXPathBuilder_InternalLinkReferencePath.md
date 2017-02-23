@@ -3,7 +3,7 @@
 
 Builds the reference Path for an Interface-Reference in an InternalLink
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public static string InternalLinkReferencePath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function InternalLinkReferencePath ( 
-	systemUnitClass As SystemUnitClassType,
-	interfaceClass As InterfaceClassType
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ InternalLinkReferencePath(
 	SystemUnitClassType^ systemUnitClass, 
 	InterfaceClassType^ interfaceClass
-)
-```
-
-**J#**<br />
-``` J#
-public static String InternalLinkReferencePath(
-	SystemUnitClassType systemUnitClass,
-	InterfaceClassType interfaceClass
 )
 ```
 

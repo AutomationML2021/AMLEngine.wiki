@@ -3,7 +3,7 @@
 
 Gets the underlying package of this instance.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the underlying package of this instance.
 public Package Package { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Package As Package
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property Package^ Package {
 	Package^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public Package get_Package()
-
 ```
 
 

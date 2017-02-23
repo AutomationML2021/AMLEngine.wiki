@@ -3,7 +3,7 @@
 
 Importing an InternalElement from another document context. Unlike method Insert_InternalElement(..) InternalElements that are coming from other files can be inserted.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static InternalElementType Import_InternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function Import_InternalElement ( 
-	ie As InternalElementType,
-	intElem As InternalElementType,
-	Optional asFirst As Boolean = true
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static InternalElementType^ Import_InternalElement(
 	InternalElementType^ ie, 
 	InternalElementType^ intElem, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InternalElementType Import_InternalElement(
-	InternalElementType ie,
-	InternalElementType intElem,
-	boolean asFirst = true
 )
 ```
 

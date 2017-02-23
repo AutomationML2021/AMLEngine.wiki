@@ -3,7 +3,7 @@
 
 Searches an object in the whole document that has the given Path. The search bases on XPath and is slow. For speed optimization, use FindFastByPath instead. If your CAEX file has changed, update the hash tables before using this function using updateCAEXObjectHashLists before.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,15 +17,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FindByXPath(Of T As CAEXBasicObject) ( 
-	caexFile As CAEXFileType,
-	path As String
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -36,11 +27,6 @@ static T FindByXPath(
 	CAEXFileType^ caexFile, 
 	String^ path
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

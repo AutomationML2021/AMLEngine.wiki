@@ -3,7 +3,7 @@
 
 Get the Additional Information XML-Node from the CAEXFile, which represents the Document Versions node.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static XmlNode DocumentVersionsHeader(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function DocumentVersionsHeader ( 
-	myCAEXFile As CAEXFileType
-) As XmlNode
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static XmlNode^ DocumentVersionsHeader(
 	CAEXFileType^ myCAEXFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static XmlNode DocumentVersionsHeader(
-	CAEXFileType myCAEXFile
 )
 ```
 

@@ -6,7 +6,7 @@ Class ObjectWithAttributes.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ObjectWithAttributes<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ObjectWithAttributes<br />
 public static class ObjectWithAttributes
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class ObjectWithAttributes
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class ObjectWithAttributes abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class ObjectWithAttributes
 ```
 
 The ObjectWithAttributes type exposes the following members.

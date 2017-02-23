@@ -6,7 +6,7 @@ ReferenceElement is a Tuple of an XmlElement and the Name of an Attributes, whic
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Tuple(XmlElement, String)<br />&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.Validation.ReferenceElement<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;System.Tuple(XmlElement, String)<br />&nbsp;&nbsp
 public class ReferenceElement : Tuple<XmlElement, string>
 ```
 
-**VB**<br />
-``` VB
-Public Class ReferenceElement
-	Inherits Tuple(Of XmlElement, String)
-```
-
 **C++**<br />
 ``` C++
 public ref class ReferenceElement : public Tuple<XmlElement^, String^>
-```
-
-**J#**<br />
-``` J#
-public class ReferenceElement extends Tuple<XmlElement, String>
 ```
 
 The ReferenceElement type exposes the following members.

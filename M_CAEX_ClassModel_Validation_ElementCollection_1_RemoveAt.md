@@ -3,7 +3,7 @@
 
 Removes the IList(T) item at the specified index.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public void RemoveAt(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub RemoveAt ( 
-	index As Integer
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual void RemoveAt(
 	int index
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final void RemoveAt(
-	int index
-)
 ```
 
 

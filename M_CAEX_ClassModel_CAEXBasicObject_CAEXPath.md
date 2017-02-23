@@ -3,7 +3,7 @@
 
 Get the path to this in the object tree. For all objects, it returns the XML full Node Path except for Interface instances, then it returns GUID:InterfaceName.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Get the path to this in the object tree. For all objects, it returns the XML ful
 public string CAEXPath()
 ```
 
-**VB**<br />
-``` VB
-Public Function CAEXPath As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ CAEXPath()
-```
-
-**J#**<br />
-``` J#
-public String CAEXPath()
 ```
 
 

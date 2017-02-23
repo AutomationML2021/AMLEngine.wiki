@@ -3,7 +3,7 @@
 
 Gets the languages, defined for the document element. If the given internal element is not a document element, the collection is empty.
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<string> GetLanguages(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetLanguages ( 
-	documentElement As InternalElementType
-) As IEnumerable(Of String)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<String^>^ GetLanguages(
 	InternalElementType^ documentElement
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<String> GetLanguages(
-	InternalElementType documentElement
 )
 ```
 

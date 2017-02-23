@@ -3,7 +3,7 @@
 
 The alias separator used after Alias
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The alias separator used after Alias
 public const char AliasSeparator = '@'
 ```
 
-**VB**<br />
-``` VB
-Public Const AliasSeparator As Char = "@"C
-```
-
 **C++**<br />
 ``` C++
 public:
 literal wchar_t AliasSeparator = '@'
-```
-
-**J#**<br />
-``` J#
-public static final char AliasSeparator
 ```
 
 

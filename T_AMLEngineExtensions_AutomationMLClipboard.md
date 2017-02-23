@@ -6,7 +6,7 @@ Class AutomationMLClipboard provides Method to copy and paste caex nodes. With t
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.AutomationMLClipboard<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.AutomationMLClipboard<br />
 public static class AutomationMLClipboard
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class AutomationMLClipboard
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class AutomationMLClipboard abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class AutomationMLClipboard
 ```
 
 The AutomationMLClipboard type exposes the following members.

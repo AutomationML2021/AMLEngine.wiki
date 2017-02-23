@@ -6,7 +6,7 @@ obsolete
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ChangeModeStates<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.ChangeModeStates<br />
 public abstract class ChangeModeStates
 ```
 
-**VB**<br />
-``` VB
-Public MustInherit Class ChangeModeStates
-```
-
 **C++**<br />
 ``` C++
 public ref class ChangeModeStates abstract
-```
-
-**J#**<br />
-``` J#
-public abstract class ChangeModeStates
 ```
 
 The ChangeModeStates type exposes the following members.

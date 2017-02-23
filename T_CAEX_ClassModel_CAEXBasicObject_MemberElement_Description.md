@@ -6,7 +6,7 @@ Class MemberElement_Description.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXBasicObject.MemberElement_Description<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXBasicObject.MemberElement_Des
 public class MemberElement_Description : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_Description
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_Description : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_Description implements IEnumerable
 ```
 
 The CAEXBasicObject.MemberElement_Description type exposes the following members.

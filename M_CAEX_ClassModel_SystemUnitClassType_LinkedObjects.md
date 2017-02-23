@@ -3,7 +3,7 @@
 
 Getting an Enumerable of LinkedObjects object of this SystemUnitClass containing references to the concrete referenced InternalElements via an InternalLink.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Getting an Enumerable of LinkedObjects object of this SystemUnitClass containing
 public IEnumerable<LinkedObjects> LinkedObjects()
 ```
 
-**VB**<br />
-``` VB
-Public Function LinkedObjects As IEnumerable(Of LinkedObjects)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<LinkedObjects^>^ LinkedObjects()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<LinkedObjects> LinkedObjects()
 ```
 
 

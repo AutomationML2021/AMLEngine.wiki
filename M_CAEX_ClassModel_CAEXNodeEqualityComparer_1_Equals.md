@@ -3,7 +3,7 @@
 
 Determines, if objects are equal
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,14 +15,6 @@ public bool Equals(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Equals ( 
-	x As T,
-	y As T
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -30,14 +22,6 @@ virtual bool Equals(
 	T x, 
 	T y
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final boolean Equals(
-	T x,
-	T y
-)
 ```
 
 

@@ -3,7 +3,7 @@
 
 Test, if an InternalElements RoleRequirement is supported from any SupportedRole of the SystemUnitClass and the SupportedRole is an Ancestor of the Required Role. The returned result is the Ancestor Generation of the Supported Role (-1=no Ancestor, 0=Identical, 1=Parent, 2=GrandParent, ...)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static int InternalElementMappsToSystemUnitClassWithAncestorRole(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function InternalElementMappsToSystemUnitClassWithAncestorRole ( 
-	internalElement As InternalElementType,
-	systemUnitClass As SystemUnitClassType,
-	<OutAttribute> ByRef supportedRole As SupportedRoleClassType
-) As Integer
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static int InternalElementMappsToSystemUnitClassWithAncestorRole(
 	InternalElementType^ internalElement, 
 	SystemUnitClassType^ systemUnitClass, 
 	[OutAttribute] SupportedRoleClassType^% supportedRole
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static int InternalElementMappsToSystemUnitClassWithAncestorRole(
-	InternalElementType internalElement,
-	SystemUnitClassType systemUnitClass,
-	/** @attribute OutAttribute */ /** @ref */SupportedRoleClassType supportedRole
 )
 ```
 

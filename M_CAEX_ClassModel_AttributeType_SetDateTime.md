@@ -3,7 +3,7 @@
 
 Sets the specified dateTime value as the attribute value. The AttributeDataType is set to xs:dateTime
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,27 +15,11 @@ public void SetDateTime(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub SetDateTime ( 
-	value As DateTime,
-	mode As XmlDateTimeSerializationMode
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void SetDateTime(
 	DateTime value, 
-	XmlDateTimeSerializationMode mode
-)
-```
-
-**J#**<br />
-``` J#
-public void SetDateTime(
-	DateTime value,
 	XmlDateTimeSerializationMode mode
 )
 ```

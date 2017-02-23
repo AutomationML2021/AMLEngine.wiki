@@ -6,7 +6,7 @@ Class MemberAttribute_RefBaseRoleClassPath.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.RoleRequirementsType.MemberAttrib
 public class MemberAttribute_RefBaseRoleClassPath
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_RefBaseRoleClassPath
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_RefBaseRoleClassPath
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_RefBaseRoleClassPath
 ```
 
 The RoleRequirementsType.MemberAttribute_RefBaseRoleClassPath type exposes the following members.

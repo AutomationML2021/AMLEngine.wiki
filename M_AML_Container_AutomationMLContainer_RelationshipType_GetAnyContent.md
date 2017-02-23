@@ -3,7 +3,7 @@
 
 Creates a RelationshipType for any content. If no mime type is defined, the relationship type <a href="F_AML_Container_AutomationMLContainer_RelationshipType_AnyContent">AnyContent</a> is used.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static AutomationMLContainer.RelationshipType GetAnyContent(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function GetAnyContent ( 
-	Optional mimeType As String = Nothing
-) As AutomationMLContainer.RelationshipType
-```
-
 **C++**<br />
 ``` C++
 public:
 static AutomationMLContainer.RelationshipType^ GetAnyContent(
 	String^ mimeType = nullptr
-)
-```
-
-**J#**<br />
-``` J#
-public static AutomationMLContainer.RelationshipType GetAnyContent(
-	String mimeType = null
 )
 ```
 

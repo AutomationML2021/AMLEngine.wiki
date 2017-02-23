@@ -3,7 +3,7 @@
 
 Gets the reference base class path.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the reference base class path.
 public MemberAttribute_RefBaseClassPath GetRefBaseClassPath { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property GetRefBaseClassPath As MemberAttribute_RefBaseClassPath
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual property MemberAttribute_RefBaseClassPath^ GetRefBaseClassPath {
 	MemberAttribute_RefBaseClassPath^ get () sealed;
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public final MemberAttribute_RefBaseClassPath get_GetRefBaseClassPath()
-
 ```
 
 

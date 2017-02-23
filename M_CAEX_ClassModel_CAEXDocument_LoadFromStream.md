@@ -3,7 +3,7 @@
 
 A CAEX_ClassModel is loaded from an Input-Stream with UTF8-Encoding
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static CAEXDocument LoadFromStream(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function LoadFromStream ( 
-	inStream As Stream
-) As CAEXDocument
-```
-
 **C++**<br />
 ``` C++
 public:
 static CAEXDocument^ LoadFromStream(
 	Stream^ inStream
-)
-```
-
-**J#**<br />
-``` J#
-public static CAEXDocument LoadFromStream(
-	Stream inStream
 )
 ```
 

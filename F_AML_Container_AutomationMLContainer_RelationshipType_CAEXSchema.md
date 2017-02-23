@@ -3,7 +3,7 @@
 
 relationship type for package to part relation to the caex schema part.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ relationship type for package to part relation to the caex schema part.
 public static readonly AutomationMLContainer.RelationshipType CAEXSchema
 ```
 
-**VB**<br />
-``` VB
-Public Shared ReadOnly CAEXSchema As AutomationMLContainer.RelationshipType
-```
-
 **C++**<br />
 ``` C++
 public:
 static initonly AutomationMLContainer.RelationshipType^ CAEXSchema
-```
-
-**J#**<br />
-``` J#
-public static final AutomationMLContainer.RelationshipType CAEXSchema
 ```
 
 

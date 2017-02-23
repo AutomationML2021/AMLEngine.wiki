@@ -6,7 +6,7 @@ Class MemberElement_Revision.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXBasicObject.MemberElement_Revision<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXBasicObject.MemberElement_Rev
 public class MemberElement_Revision : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_Revision
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_Revision : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_Revision implements IEnumerable
 ```
 
 The CAEXBasicObject.MemberElement_Revision type exposes the following members.

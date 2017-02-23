@@ -3,7 +3,7 @@
 
 Creating a new FrameValues object with the given frame values
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -19,18 +19,6 @@ public FrameValues(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	x As Double,
-	y As Double,
-	z As Double,
-	rx As Double,
-	ry As Double,
-	rz As Double
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -40,18 +28,6 @@ FrameValues(
 	double z, 
 	double rx, 
 	double ry, 
-	double rz
-)
-```
-
-**J#**<br />
-``` J#
-public FrameValues(
-	double x,
-	double y,
-	double z,
-	double rx,
-	double ry,
 	double rz
 )
 ```

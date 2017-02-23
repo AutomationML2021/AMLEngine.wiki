@@ -3,7 +3,7 @@
 
 Creates a new Revision object including dataTime and AuthorName
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static RevisionType New_Revision(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function New_Revision ( 
-	obj As CAEXBasicObject,
-	dateTime As DateTime,
-	authorName As String,
-	Optional asFirst As Boolean = true
-) As RevisionType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static RevisionType^ New_Revision(
 	DateTime dateTime, 
 	String^ authorName, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static RevisionType New_Revision(
-	CAEXBasicObject obj,
-	DateTime dateTime,
-	String authorName,
-	boolean asFirst = true
 )
 ```
 

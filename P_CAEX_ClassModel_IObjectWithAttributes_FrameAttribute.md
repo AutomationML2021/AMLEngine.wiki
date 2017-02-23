@@ -3,7 +3,7 @@
 
 Gets the Frame attribute
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,24 +12,11 @@ Gets the Frame attribute
 FrameAttributeType FrameAttribute { get; }
 ```
 
-**VB**<br />
-``` VB
-ReadOnly Property FrameAttribute As FrameAttributeType
-	Get
-```
-
 **C++**<br />
 ``` C++
 property FrameAttributeType^ FrameAttribute {
 	FrameAttributeType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-FrameAttributeType get_FrameAttribute()
-
 ```
 
 

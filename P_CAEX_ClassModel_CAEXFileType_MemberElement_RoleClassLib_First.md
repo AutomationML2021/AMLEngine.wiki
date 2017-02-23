@@ -3,7 +3,7 @@
 
 Gets the first.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the first.
 public RoleClassLibType First { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property First As RoleClassLibType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property RoleClassLibType^ First {
 	RoleClassLibType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public RoleClassLibType get_First()
-
 ```
 
 

@@ -3,7 +3,7 @@
 
 Determines whether the ICollection(T) contains a specific value.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public bool Contains(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Contains ( 
-	item As T
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual bool Contains(
 	T item
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final boolean Contains(
-	T item
-)
 ```
 
 

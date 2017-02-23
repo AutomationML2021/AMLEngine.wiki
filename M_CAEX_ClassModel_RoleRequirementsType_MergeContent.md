@@ -3,7 +3,7 @@
 
 Merging the content of this RoleRequirement class with the given RoleRequirement class by copying all attributes and external interfaces.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public RoleRequirementsType MergeContent(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function MergeContent ( 
-	roleRequirementToMergeContentWith As RoleRequirementsType
-) As RoleRequirementsType
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleRequirementsType^ MergeContent(
 	RoleRequirementsType^ roleRequirementToMergeContentWith
-)
-```
-
-**J#**<br />
-``` J#
-public RoleRequirementsType MergeContent(
-	RoleRequirementsType roleRequirementToMergeContentWith
 )
 ```
 

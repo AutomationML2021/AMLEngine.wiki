@@ -3,20 +3,13 @@
 
 Gets or sets the compression mode which is Normal by default.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public CompressionOption CompressionMode { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property CompressionMode As CompressionOption
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property CompressionOption CompressionMode {
 	CompressionOption get ();
 	void set (CompressionOption value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public CompressionOption get_CompressionMode()
-/** @property */
-public void set_CompressionMode(CompressionOption value)
-
 ```
 
 

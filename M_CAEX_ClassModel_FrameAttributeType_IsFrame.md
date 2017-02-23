@@ -3,7 +3,7 @@
 
 Determines whether the specified node models an AutomationML Frame-Attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static bool IsFrame(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function IsFrame ( 
-	node As XmlNode
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 static bool IsFrame(
 	XmlNode^ node
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean IsFrame(
-	XmlNode node
 )
 ```
 

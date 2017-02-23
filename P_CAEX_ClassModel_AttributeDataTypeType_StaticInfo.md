@@ -3,7 +3,7 @@
 
 Gets the static information.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the static information.
 public static SimpleType StaticInfo { get; }
 ```
 
-**VB**<br />
-``` VB
-Public Shared ReadOnly Property StaticInfo As SimpleType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 static property SimpleType^ StaticInfo {
 	SimpleType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public static SimpleType get_StaticInfo()
-
 ```
 
 

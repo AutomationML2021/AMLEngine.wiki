@@ -6,7 +6,7 @@ AutomationML_StandardRoleClasses of part 1
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AutomationML_StandardRoleClass<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AutomationML_StandardRoleClass<br
 public static class AutomationML_StandardRoleClass
 ```
 
-**VB**<br />
-``` VB
-Public NotInheritable Class AutomationML_StandardRoleClass
-```
-
 **C++**<br />
 ``` C++
 public ref class AutomationML_StandardRoleClass abstract sealed
-```
-
-**J#**<br />
-``` J#
-public final class AutomationML_StandardRoleClass
 ```
 
 The AutomationML_StandardRoleClass type exposes the following members.

@@ -3,7 +3,7 @@
 
 Get the original parent interfaces which are already assigned with the facet
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<InterfaceClassType> AssignedParentInterfaces(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AssignedParentInterfaces ( 
-	facet As InternalElementType
-) As IEnumerable(Of InterfaceClassType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<InterfaceClassType^>^ AssignedParentInterfaces(
 	InternalElementType^ facet
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<InterfaceClassType> AssignedParentInterfaces(
-	InternalElementType facet
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Determines, if the specified Object and the current Object are equal.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public override bool Equals(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overrides Function Equals ( 
-	obj As Object
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual bool Equals(
 	Object^ obj
 ) override
-```
-
-**J#**<br />
-``` J#
-public boolean Equals(
-	Object obj
-)
 ```
 
 

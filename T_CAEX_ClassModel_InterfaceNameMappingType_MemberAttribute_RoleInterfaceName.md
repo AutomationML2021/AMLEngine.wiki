@@ -6,7 +6,7 @@ Class MemberAttribute_RoleInterfaceName.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.InterfaceNameMappingType.MemberAttribute_RoleInterfaceName<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.InterfaceNameMappingType.MemberAt
 public class MemberAttribute_RoleInterfaceName
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_RoleInterfaceName
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_RoleInterfaceName
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_RoleInterfaceName
 ```
 
 The InterfaceNameMappingType.MemberAttribute_RoleInterfaceName type exposes the following members.

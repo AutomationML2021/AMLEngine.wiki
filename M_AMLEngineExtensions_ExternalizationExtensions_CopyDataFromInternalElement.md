@@ -3,7 +3,7 @@
 
 This function copies all attributes, the role class reference, SUC class reference and description from the sourc InternalElement of a given InternalElement to the calling InternalElement
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static void CopyDataFromInternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub CopyDataFromInternalElement ( 
-	newIE As InternalElementType,
-	oldIE As InternalElementType,
-	includingValues As Boolean,
-	includingID As Boolean
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static void CopyDataFromInternalElement(
 	InternalElementType^ oldIE, 
 	bool includingValues, 
 	bool includingID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void CopyDataFromInternalElement(
-	InternalElementType newIE,
-	InternalElementType oldIE,
-	boolean includingValues,
-	boolean includingID
 )
 ```
 

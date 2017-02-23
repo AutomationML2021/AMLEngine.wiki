@@ -3,7 +3,7 @@
 
 gets the RefURIAttribute if existent.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static RefURIAttributeType getRefURIAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function getRefURIAttribute ( 
-	objectWithAttributes As IObjectWithAttributes
-) As RefURIAttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
 static RefURIAttributeType^ getRefURIAttribute(
 	IObjectWithAttributes^ objectWithAttributes
-)
-```
-
-**J#**<br />
-``` J#
-public static RefURIAttributeType getRefURIAttribute(
-	IObjectWithAttributes objectWithAttributes
 )
 ```
 

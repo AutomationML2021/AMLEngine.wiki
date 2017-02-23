@@ -3,7 +3,7 @@
 
 Sets the RevisionDate of the current Revision object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,30 +15,12 @@ public static void SetRevisionDate(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetRevisionDate ( 
-	revision As RevisionType,
-	revDate As DateTime
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static void SetRevisionDate(
 	RevisionType^ revision, 
-	DateTime revDate
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetRevisionDate(
-	RevisionType revision,
 	DateTime revDate
 )
 ```

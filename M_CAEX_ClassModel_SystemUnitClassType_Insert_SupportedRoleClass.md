@@ -3,7 +3,7 @@
 
 Inserts the SupportedRoleClass as the first SupportedRoleClass if nothing else if explicit defined.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public void Insert_SupportedRoleClass(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_SupportedRoleClass ( 
-	supportedRoleClassElement As SupportedRoleClassType,
-	Optional asFirst As Boolean = true
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_SupportedRoleClass(
 	SupportedRoleClassType^ supportedRoleClassElement, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_SupportedRoleClass(
-	SupportedRoleClassType supportedRoleClassElement,
-	boolean asFirst = true
 )
 ```
 

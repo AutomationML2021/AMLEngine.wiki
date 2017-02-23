@@ -3,7 +3,7 @@
 
 The Name of the Type of the CAEX-Element 'MappingObject'. The CAEX-Wrapper is <a href="T_CAEX_ClassModel_MappingType">MappingType</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the Type of the CAEX-Element 'MappingObject'. The CAEX-Wrapper is <a
 public const string MAPPINGTYPE_STRING = "MappingType"
 ```
 
-**VB**<br />
-``` VB
-Public Const MAPPINGTYPE_STRING As String = "MappingType"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ MAPPINGTYPE_STRING = "MappingType"
-```
-
-**J#**<br />
-``` J#
-public static final String MAPPINGTYPE_STRING
 ```
 
 

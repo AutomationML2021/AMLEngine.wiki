@@ -3,20 +3,13 @@
 
 time stamp of the AutomationML export
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public string LastWritingDateTime { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property LastWritingDateTime As String
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property String^ LastWritingDateTime {
 	String^ get ();
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_LastWritingDateTime()
-/** @property */
-public void set_LastWritingDateTime(String value)
-
 ```
 
 

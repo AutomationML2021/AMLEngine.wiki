@@ -3,7 +3,7 @@
 
 Adds a document element to the defined internalElement. A Document Element is semanticaly described with an attached role defined withe the base role class <a href="F_AML_ExternalDataReference_ExternalDataReference_ExternalDataRoleClassPath">ExternalDataRoleClassPath</a> or a derived role class. If no roleclass path is given as a parameter the default is used. If the specified role class path can not be identified as a dreived role from the <a href="F_AML_ExternalDataReference_ExternalDataReference_ExternalDataRoleClassPath">ExternalDataRoleClassPath</a> no document element is added (returns null).
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static InternalElementType AddDocumentElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AddDocumentElement ( 
-	internalElement As SystemUnitClassType,
-	name As String,
-	Optional externalDataRoleClassPath As String = "AutomationMLBPRRoleClassLib/ExternalData"
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static InternalElementType^ AddDocumentElement(
 	SystemUnitClassType^ internalElement, 
 	String^ name, 
 	String^ externalDataRoleClassPath = L"AutomationMLBPRRoleClassLib/ExternalData"
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InternalElementType AddDocumentElement(
-	SystemUnitClassType internalElement,
-	String name,
-	String externalDataRoleClassPath = "AutomationMLBPRRoleClassLib/ExternalData"
 )
 ```
 

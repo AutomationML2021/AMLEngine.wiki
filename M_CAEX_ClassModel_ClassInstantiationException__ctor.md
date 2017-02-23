@@ -3,7 +3,7 @@
 
 Standard constructor
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Standard constructor
 public ClassInstantiationException()
 ```
 
-**VB**<br />
-``` VB
-Public Sub New
-```
-
 **C++**<br />
 ``` C++
 public:
 ClassInstantiationException()
-```
-
-**J#**<br />
-``` J#
-public ClassInstantiationException()
 ```
 
 

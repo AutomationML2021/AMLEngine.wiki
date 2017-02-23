@@ -3,7 +3,7 @@
 
 Get All Child InterfaceClasses in the InterfaceClass Library.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Get All Child InterfaceClasses in the InterfaceClass Library.
 public IEnumerable<InterfaceFamilyType> InterfaceClassChildren()
 ```
 
-**VB**<br />
-``` VB
-Public Function InterfaceClassChildren As IEnumerable(Of InterfaceFamilyType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<InterfaceFamilyType^>^ InterfaceClassChildren()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<InterfaceFamilyType> InterfaceClassChildren()
 ```
 
 

@@ -3,7 +3,7 @@
 
 Gibt einen Enumerator zurück, der eine Auflistung durchläuft.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,21 +12,10 @@ Gibt einen Enumerator zurück, der eine Auflistung durchläuft.
 IEnumeratorIEnumerable.GetEnumerator()
 ```
 
-**VB**<br />
-``` VB
-Private Function GetEnumerator As IEnumerator
-	Implements IEnumerable.GetEnumerator
-```
-
 **C++**<br />
 ``` C++
 private:
 virtual IEnumerator^ GetEnumerator() sealed = IEnumerable::GetEnumerator
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

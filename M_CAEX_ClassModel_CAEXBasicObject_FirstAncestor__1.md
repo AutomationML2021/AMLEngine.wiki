@@ -3,7 +3,7 @@
 
 Gets the first ancestor of the specified type for this CaexObject
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,22 +14,12 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-Public Function FirstAncestor(Of T As CAEXBasicObject) As T
-```
-
 **C++**<br />
 ``` C++
 public:
 generic<typename T>
 where T : CAEXBasicObject
 T FirstAncestor()
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

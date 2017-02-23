@@ -3,7 +3,7 @@
 
 Adds an item to the ICollection(T).
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public void Add(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Add ( 
-	item As T
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual void Add(
 	T item
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final void Add(
-	T item
-)
 ```
 
 

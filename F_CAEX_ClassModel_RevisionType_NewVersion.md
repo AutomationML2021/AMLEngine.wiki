@@ -3,7 +3,7 @@
 
 The new version
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The new version
 public RevisionType.MemberElement_NewVersion NewVersion
 ```
 
-**VB**<br />
-``` VB
-Public NewVersion As RevisionType.MemberElement_NewVersion
-```
-
 **C++**<br />
 ``` C++
 public:
 RevisionType.MemberElement_NewVersion^ NewVersion
-```
-
-**J#**<br />
-``` J#
-public RevisionType.MemberElement_NewVersion NewVersion
 ```
 
 

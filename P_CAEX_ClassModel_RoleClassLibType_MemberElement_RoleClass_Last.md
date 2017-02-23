@@ -3,7 +3,7 @@
 
 Gets the last.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the last.
 public RoleFamilyType Last { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Last As RoleFamilyType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property RoleFamilyType^ Last {
 	RoleFamilyType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public RoleFamilyType get_Last()
-
 ```
 
 

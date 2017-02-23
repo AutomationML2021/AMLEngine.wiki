@@ -8,7 +8,7 @@ Class InternalElementType.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;TypeBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_CAEXBasicObject">CAEX_ClassModel.CAEXBasicObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_CAEXObject">CAEX_ClassModel.CAEXObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_SystemUnitClassType">CAEX_ClassModel.SystemUnitClassType</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.InternalElementType<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,20 +17,9 @@ System.Object<br />&nbsp;&nbsp;TypeBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_
 public class InternalElementType : SystemUnitClassType
 ```
 
-**VB**<br />
-``` VB
-Public Class InternalElementType
-	Inherits SystemUnitClassType
-```
-
 **C++**<br />
 ``` C++
 public ref class InternalElementType : public SystemUnitClassType
-```
-
-**J#**<br />
-``` J#
-public class InternalElementType extends SystemUnitClassType
 ```
 
 The InternalElementType type exposes the following members.
@@ -52,7 +41,7 @@ Get and set the Frame attribute
 Gets a value indicating whether this instance is a Facet-Object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InternalElementType_IsGroup">IsGroup</a></td><td>
 Gets a value indicating whether this instance is a Group-Object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InternalElementType_IsMirror">IsMirror</a></td><td>
 Gets a value indicating whether this instance is a Mirror-Object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InternalElementType_IsPort">IsPort</a></td><td>
-Gets a value indicating whether this instance is a Port-Object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_SystemUnitClassType_RefURIAttribute">RefURIAttribute</a></td><td>
+Gets a value indicating whether this instance is a Port-Object.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_SystemUnitClassType_RefURIAttribute">RefURIAttribute</a></td><td>
 Gets and sets the GeometryReference defined for this object.
  (Inherited from <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CAEX_ClassModel_InternalElementType_StaticInfo">StaticInfo</a></td><td>
 Gets the static information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_CAEXBasicObject_Version">Version</a></td><td>
@@ -90,9 +79,9 @@ Clones the node.
 Clones the node.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_ConsistencyCheck_ClassReference">ConsistencyCheck_ClassReference</a></td><td>
 Check if the given classPath is a valid path to an existent class in the AML file.
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CountElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_Create_UniqueCopy">Create_UniqueCopy()</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_Create_UniqueCopy">Create_UniqueCopy()</a></td><td>
 Creates a copy of this InternalElement with a new GUID.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_Create_UniqueCopy_1">Create_UniqueCopy(Boolean)</a></td><td>
-Creates a copy with a unique ID.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_CreateSystemUnitClass">CreateSystemUnitClass</a></td><td>
+Creates a copy with a unique ID.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_CreateSystemUnitClass">CreateSystemUnitClass</a></td><td>
 Creates a SystemUnitClass from an InternalElement. Some Elements, which may exist in the InternalElement and can't exist in a SystemUnitClass will not be imported to the new SystemUnitClass, these are the RoleRequirements, a RefBaseSystemUnitPath Attribute and all Mapping Objects.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants">Descendants(Type)</a></td><td>
 Gets all Descendants of this instance which are of the specified descendantType. This returns all subordinate Children and their Descendants.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants_1">Descendants(Type, Func(XmlNode, CAEXBasicObject))</a></td><td>
@@ -111,7 +100,7 @@ Searches for an ExternalInterface in this InternalElement
 Resolve a reference to an InternalElement and return the referenced element if found. Use FindFastByID for speed optimizations.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_FirstAncestor__1">FirstAncestor(T)</a></td><td>
 Gets the first ancestor of the specified type for this CaexObject
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetAttribute(MemberInfo)</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_SystemUnitClassType_GetAttribute">GetAttribute(String)</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_SystemUnitClassType_GetAttribute">GetAttribute</a></td><td>
 Gets the attribute with the specified name.
  (Inherited from <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_SystemUnitClassType_getAttributeField">getAttributeField</a></td><td>
 Get the whole attribute field containing a collection of all attributes of this object.
@@ -119,7 +108,7 @@ Get the whole attribute field containing a collection of all attributes of this 
 Obtain a list of attributes that are derived from base classes. The List will also contain the elements own attributes.
  (Overrides <a href="M_CAEX_ClassModel_SystemUnitClassType_GetDerivedAttributes">SystemUnitClassType.GetDerivedAttributes(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_GetDerivedInterfaces">GetDerivedInterfaces</a></td><td>
 Obtain a list of interfaces that are derived from base classes. The List will also contain the elements own attributes.
- (Overrides <a href="M_CAEX_ClassModel_SystemUnitClassType_GetDerivedInterfaces">SystemUnitClassType.GetDerivedInterfaces(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementFirst</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementLast</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_SystemUnitClassType_GetExternalInterfaces">GetExternalInterfaces</a></td><td>
+ (Overrides <a href="M_CAEX_ClassModel_SystemUnitClassType_GetDerivedInterfaces">SystemUnitClassType.GetDerivedInterfaces(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_SystemUnitClassType_GetExternalInterfaces">GetExternalInterfaces</a></td><td>
 Gets the external interfaces.
  (Inherited from <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_getFullNodePath">getFullNodePath</a></td><td>
 Getting the full path from document root to the specified XmlNode. As name of an XmlNode is the value of the contained attribute "name" taken. Hierarchies are separated via the path separator (slash '/'). The name of the document root element CAEXFile is not contained in the path.
@@ -195,7 +184,7 @@ New_s the role requirements.</td></tr><tr><td>![Public method](media/pubmethod.g
 Inserts a new SupportedRoleClass as the first SupportedRoleClass if nothing else if explicit defined.
  (Inherited from <a href="T_CAEX_ClassModel_SystemUnitClassType">SystemUnitClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_New_Version">New_Version</a></td><td>
 Creating a new version element. An exception is thrown when a version element is already present. The sibling order according to the CAEX Schema is preserved in that way, that version nodes are always inserted after nodes of type DescriptionType
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
 Removing all header elements from this basic object
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_ResolveExternalInterfaceReferences">ResolveExternalInterfaceReferences</a></td><td>
 Creating an instance of contained externalInterfaces that have a reference to a base class. There is no need to recursive call this method, because interface are not allowed to contain sub-interfaces ToDO Changed with CAEX3.0</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InternalElementType_ResolveInternalElementReferences">ResolveInternalElementReferences</a></td><td>

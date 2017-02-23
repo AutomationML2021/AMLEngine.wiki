@@ -3,7 +3,7 @@
 
 Non Recursive Function for Postorder Traversal of an Element Tree
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,15 +17,6 @@ where TSource : CAEXObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function PostorderTraversal(Of TSource As CAEXObject) ( 
-	source As IEnumerable(Of TSource),
-	childSelector As Func(Of TSource, IEnumerable(Of TSource))
-) As IEnumerable(Of TSource)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -36,11 +27,6 @@ static IEnumerable<TSource>^ PostorderTraversal(
 	IEnumerable<TSource>^ source, 
 	Func<TSource, IEnumerable<TSource>^>^ childSelector
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

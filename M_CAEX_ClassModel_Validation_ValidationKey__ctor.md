@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_Validation_ValidationKey">ValidationKey</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,27 +15,11 @@ public ValidationKey(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	Key As String,
-	ValidationType As ValidationTypeEnum
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 ValidationKey(
 	String^ Key, 
-	ValidationTypeEnum ValidationType
-)
-```
-
-**J#**<br />
-``` J#
-public ValidationKey(
-	String Key,
 	ValidationTypeEnum ValidationType
 )
 ```

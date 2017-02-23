@@ -3,7 +3,7 @@
 
 Resolve a reference to an InternalElement and return the referenced element if found. Use FindFastByID for speed optimizations.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public virtual InternalElementType findInternalElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overridable Function findInternalElement ( 
-	referenceGUID As String
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual InternalElementType^ findInternalElement(
 	String^ referenceGUID
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType findInternalElement(
-	String referenceGUID
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Append a SystemUnitClassLib to this aml file as the Last SystemUnitClassLib
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_SystemUnitClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_SystemUnitClassLibHierarchy ( 
-	systemUnitClassLib As SystemUnitClassLibType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_SystemUnitClassLibHierarchy(
 	SystemUnitClassLibType^ systemUnitClassLib
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_SystemUnitClassLibHierarchy(
-	SystemUnitClassLibType systemUnitClassLib
 )
 ```
 

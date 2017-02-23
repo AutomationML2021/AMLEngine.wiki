@@ -3,20 +3,13 @@
 
 Gets or sets the value.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public string Value { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property Value As String
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property String^ Value {
 	String^ get ();
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_Value()
-/** @property */
-public void set_Value(String value)
-
 ```
 
 

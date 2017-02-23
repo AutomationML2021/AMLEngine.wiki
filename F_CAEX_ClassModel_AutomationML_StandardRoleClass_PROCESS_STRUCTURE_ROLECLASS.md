@@ -3,7 +3,7 @@
 
 The process structure
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The process structure
 public const string PROCESS_STRUCTURE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
 ```
 
-**VB**<br />
-``` VB
-Public Const PROCESS_STRUCTURE_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PROCESS_STRUCTURE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
-```
-
-**J#**<br />
-``` J#
-public static final String PROCESS_STRUCTURE_ROLECLASS
 ```
 
 

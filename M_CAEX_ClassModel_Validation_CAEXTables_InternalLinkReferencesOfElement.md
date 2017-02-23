@@ -3,7 +3,7 @@
 
 Get all InternalLinks that reference the specified InternalElement or SystemUnitClass. The Method will block, if any update tasks are pending.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<InternalLinkType> InternalLinkReferencesOfElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function InternalLinkReferencesOfElement ( 
-	systemUnitClass As SystemUnitClassType
-) As IEnumerable(Of InternalLinkType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<InternalLinkType^>^ InternalLinkReferencesOfElement(
 	SystemUnitClassType^ systemUnitClass
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<InternalLinkType> InternalLinkReferencesOfElement(
-	SystemUnitClassType systemUnitClass
 )
 ```
 

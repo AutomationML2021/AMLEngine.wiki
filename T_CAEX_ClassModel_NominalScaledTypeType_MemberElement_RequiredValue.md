@@ -6,7 +6,7 @@ Class MemberElement_RequiredValue.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.NominalScaledTypeType.MemberElement_RequiredValue<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.NominalScaledTypeType.MemberEleme
 public class MemberElement_RequiredValue : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_RequiredValue
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_RequiredValue : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_RequiredValue implements IEnumerable
 ```
 
 The NominalScaledTypeType.MemberElement_RequiredValue type exposes the following members.
@@ -45,7 +34,7 @@ Gets the count.</td></tr><tr><td>![Public property](media/pubproperty.gif "Publi
 Gets a value indicating whether this NominalScaledTypeType.MemberElement_RequiredValue is exists.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_NominalScaledTypeType_MemberElement_RequiredValue_First">First</a></td><td>
 Gets the first.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_NominalScaledTypeType_MemberElement_RequiredValue_Info">Info</a></td><td>
 Gets the information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_NominalScaledTypeType_MemberElement_RequiredValue_Item">Item</a></td><td>
-Gets the <a href="T_CAEX_ClassModel_xs_anyType">anyType</a> with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_NominalScaledTypeType_MemberElement_RequiredValue_Last">Last</a></td><td>
+Gets the anyType with the specified i.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_NominalScaledTypeType_MemberElement_RequiredValue_Last">Last</a></td><td>
 Gets the last.</td></tr></table>&nbsp;
 <a href="#nominalscaledtypetype.memberelement_requiredvalue-class">Back to Top</a>
 

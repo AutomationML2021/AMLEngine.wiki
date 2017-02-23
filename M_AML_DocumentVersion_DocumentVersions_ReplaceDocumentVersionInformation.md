@@ -3,7 +3,7 @@
 
 This function replaces any existing DocumentVersion information corresponding to the identical oldDocumentID with the provided new DocumentVersion information.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static bool ReplaceDocumentVersionInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function ReplaceDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType,
-	oldDocumentID As String,
-	newDocumentVersionInformation As DocumentVersionInformation,
-	<OutAttribute> ByRef error As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static bool ReplaceDocumentVersionInformation(
 	String^ oldDocumentID, 
 	DocumentVersionInformation^ newDocumentVersionInformation, 
 	[OutAttribute] String^% error
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean ReplaceDocumentVersionInformation(
-	CAEXFileType myCAEXFile,
-	String oldDocumentID,
-	DocumentVersionInformation newDocumentVersionInformation,
-	/** @attribute OutAttribute */ /** @ref */String error
 )
 ```
 

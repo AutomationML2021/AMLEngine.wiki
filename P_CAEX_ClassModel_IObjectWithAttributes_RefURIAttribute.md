@@ -3,7 +3,7 @@
 
 Gets the REFURI attribute
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,24 +12,11 @@ Gets the REFURI attribute
 RefURIAttributeType RefURIAttribute { get; }
 ```
 
-**VB**<br />
-``` VB
-ReadOnly Property RefURIAttribute As RefURIAttributeType
-	Get
-```
-
 **C++**<br />
 ``` C++
 property RefURIAttributeType^ RefURIAttribute {
 	RefURIAttributeType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-RefURIAttributeType get_RefURIAttribute()
-
 ```
 
 

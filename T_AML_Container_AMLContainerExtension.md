@@ -6,7 +6,7 @@ Class AMLContainerExtension provides utilities to create an AutomationML Contain
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.Container.AMLContainerExtension<br />
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,22 +15,10 @@ System.Object<br />&nbsp;&nbsp;AML.Container.AMLContainerExtension<br />
 public static class AMLContainerExtension
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public NotInheritable Class AMLContainerExtension
-```
-
 **C++**<br />
 ``` C++
 [ExtensionAttribute]
 public ref class AMLContainerExtension abstract sealed
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public final class AMLContainerExtension
 ```
 
 The AMLContainerExtension type exposes the following members.

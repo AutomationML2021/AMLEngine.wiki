@@ -6,7 +6,7 @@ Class RelationshipType describes the distinguished package part relationship typ
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.Container.AutomationMLContainer.RelationshipType<br />
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;AML.Container.AutomationMLContainer.RelationshipT
 public sealed class RelationshipType
 ```
 
-**VB**<br />
-``` VB
-Public NotInheritable Class RelationshipType
-```
-
 **C++**<br />
 ``` C++
 public ref class RelationshipType sealed
-```
-
-**J#**<br />
-``` J#
-public final class RelationshipType
 ```
 
 The AutomationMLContainer.RelationshipType type exposes the following members.

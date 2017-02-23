@@ -3,7 +3,7 @@
 
 The resource structure
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The resource structure
 public const string RESOURCE_STRUCTURE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ResourceStructure"
 ```
 
-**VB**<br />
-``` VB
-Public Const RESOURCE_STRUCTURE_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ResourceStructure"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ RESOURCE_STRUCTURE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ResourceStructure"
-```
-
-**J#**<br />
-``` J#
-public static final String RESOURCE_STRUCTURE_ROLECLASS
 ```
 
 

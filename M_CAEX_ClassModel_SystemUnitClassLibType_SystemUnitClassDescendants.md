@@ -3,7 +3,7 @@
 
 Gets all descendant <a href="T_CAEX_ClassModel_SystemUnitFamilyType">SystemUnitFamilyType</a> Objects of this SystemUnitClass Library.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Gets all descendant <a href="T_CAEX_ClassModel_SystemUnitFamilyType">SystemUnitF
 public IEnumerable<SystemUnitFamilyType> SystemUnitClassDescendants()
 ```
 
-**VB**<br />
-``` VB
-Public Function SystemUnitClassDescendants As IEnumerable(Of SystemUnitFamilyType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<SystemUnitFamilyType^>^ SystemUnitClassDescendants()
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<SystemUnitFamilyType> SystemUnitClassDescendants()
 ```
 
 

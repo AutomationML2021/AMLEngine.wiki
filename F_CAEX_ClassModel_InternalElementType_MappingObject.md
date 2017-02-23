@@ -3,7 +3,7 @@
 
 The mapping object
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The mapping object
 public InternalElementType.MemberElement_MappingObject MappingObject
 ```
 
-**VB**<br />
-``` VB
-Public MappingObject As InternalElementType.MemberElement_MappingObject
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType.MemberElement_MappingObject^ MappingObject
-```
-
-**J#**<br />
-``` J#
-public InternalElementType.MemberElement_MappingObject MappingObject
 ```
 
 

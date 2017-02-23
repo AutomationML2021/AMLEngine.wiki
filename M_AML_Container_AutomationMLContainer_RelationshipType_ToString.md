@@ -3,7 +3,7 @@
 
 Returns the <a href="P_AML_Container_AutomationMLContainer_RelationshipType_Name">Name</a> as the string representation of this instance.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Returns the <a href="P_AML_Container_AutomationMLContainer_RelationshipType_Name
 public override string ToString()
 ```
 
-**VB**<br />
-``` VB
-Public Overrides Function ToString As String
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual String^ ToString() override
-```
-
-**J#**<br />
-``` J#
-public String ToString()
 ```
 
 

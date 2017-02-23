@@ -3,7 +3,7 @@
 
 The process structure role class path
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The process structure role class path
 public const string ProcessStructure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
 ```
 
-**VB**<br />
-``` VB
-Public Const ProcessStructure As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ProcessStructure = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProcessStructure"
-```
-
-**J#**<br />
-``` J#
-public static final String ProcessStructure
 ```
 
 

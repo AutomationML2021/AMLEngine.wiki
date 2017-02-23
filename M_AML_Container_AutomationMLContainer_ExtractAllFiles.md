@@ -3,7 +3,7 @@
 
 Extracts all parts in the package to the specified directory
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void ExtractAllFiles(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub ExtractAllFiles ( 
-	path As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void ExtractAllFiles(
 	String^ path
-)
-```
-
-**J#**<br />
-``` J#
-public void ExtractAllFiles(
-	String path
 )
 ```
 

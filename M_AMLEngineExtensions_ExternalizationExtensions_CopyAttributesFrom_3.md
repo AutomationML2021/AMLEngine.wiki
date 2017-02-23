@@ -3,7 +3,7 @@
 
 copies all attribute including nested attributes of a given SystemUnitClass to the calling SystemUnitClass to another object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static void CopyAttributesFrom(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub CopyAttributesFrom ( 
-	newSUC As SystemUnitClassType,
-	oldSUC As SystemUnitClassType,
-	includingValues As Boolean
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static void CopyAttributesFrom(
 	SystemUnitClassType^ newSUC, 
 	SystemUnitClassType^ oldSUC, 
 	bool includingValues
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void CopyAttributesFrom(
-	SystemUnitClassType newSUC,
-	SystemUnitClassType oldSUC,
-	boolean includingValues
 )
 ```
 

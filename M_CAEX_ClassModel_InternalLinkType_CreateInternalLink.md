@@ -3,7 +3,7 @@
 
 Creates ExternalInterfaces and connects the newly created interfaces with an internal link. Only the SystemUnitClass-Elements which are parent to the ExternalInterfaces are required as arguments, all others are optional.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -21,20 +21,6 @@ public static InternalLinkType CreateInternalLink(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function CreateInternalLink ( 
-	ElementForExternalInterfaceASide As SystemUnitClassType,
-	ElementForExternalInterfaceBSide As SystemUnitClassType,
-	Optional linkParent As SystemUnitClassType = Nothing,
-	Optional InterfaceClassForExternalInterfaceASide As InterfaceFamilyType = Nothing,
-	Optional InterfaceClassForExternalInterfaceBSide As InterfaceFamilyType = Nothing,
-	Optional NameForExternalInterfaceASide As String = "",
-	Optional NameForExternalInterfaceBSide As String = "",
-	Optional NameForInternalLink As String = ""
-) As InternalLinkType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -47,20 +33,6 @@ static InternalLinkType^ CreateInternalLink(
 	String^ NameForExternalInterfaceASide = L"", 
 	String^ NameForExternalInterfaceBSide = L"", 
 	String^ NameForInternalLink = L""
-)
-```
-
-**J#**<br />
-``` J#
-public static InternalLinkType CreateInternalLink(
-	SystemUnitClassType ElementForExternalInterfaceASide,
-	SystemUnitClassType ElementForExternalInterfaceBSide,
-	SystemUnitClassType linkParent = null,
-	InterfaceFamilyType InterfaceClassForExternalInterfaceASide = null,
-	InterfaceFamilyType InterfaceClassForExternalInterfaceBSide = null,
-	String NameForExternalInterfaceASide = "",
-	String NameForExternalInterfaceBSide = "",
-	String NameForInternalLink = ""
 )
 ```
 

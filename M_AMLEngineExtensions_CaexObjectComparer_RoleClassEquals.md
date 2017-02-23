@@ -3,7 +3,7 @@
 
 Compare the CAEXPath(), the Attribute- and Interface-Definitions of two RoleClass Objects
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static CaexObjectComparerResult RoleClassEquals(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function RoleClassEquals ( 
-	roleClass As RoleFamilyType,
-	compareWith As RoleFamilyType,
-	UseDictionary As Boolean
-) As CaexObjectComparerResult
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static CaexObjectComparerResult RoleClassEquals(
 	RoleFamilyType^ roleClass, 
 	RoleFamilyType^ compareWith, 
 	bool UseDictionary
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CaexObjectComparerResult RoleClassEquals(
-	RoleFamilyType roleClass,
-	RoleFamilyType compareWith,
-	boolean UseDictionary
 )
 ```
 

@@ -3,7 +3,7 @@
 
 The class path for the ExternalData role class
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The class path for the ExternalData role class
 public const string ExternalDataRoleClassPath = "AutomationMLBPRRoleClassLib/ExternalData"
 ```
 
-**VB**<br />
-``` VB
-Public Const ExternalDataRoleClassPath As String = "AutomationMLBPRRoleClassLib/ExternalData"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ExternalDataRoleClassPath = "AutomationMLBPRRoleClassLib/ExternalData"
-```
-
-**J#**<br />
-``` J#
-public static final String ExternalDataRoleClassPath
 ```
 
 

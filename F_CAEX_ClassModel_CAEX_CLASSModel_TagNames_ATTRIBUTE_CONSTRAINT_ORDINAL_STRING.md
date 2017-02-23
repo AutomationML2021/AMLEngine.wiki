@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'OrdinalScaledType'. CAEX-Wrapper is <a href="T_CAEX_ClassModel_OrdinalScaledTypeType">OrdinalScaledTypeType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'OrdinalScaledType'. CAEX-Wrapper is <a href="T_CAE
 public const string ATTRIBUTE_CONSTRAINT_ORDINAL_STRING = "OrdinalScaledType"
 ```
 
-**VB**<br />
-``` VB
-Public Const ATTRIBUTE_CONSTRAINT_ORDINAL_STRING As String = "OrdinalScaledType"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ATTRIBUTE_CONSTRAINT_ORDINAL_STRING = "OrdinalScaledType"
-```
-
-**J#**<br />
-``` J#
-public static final String ATTRIBUTE_CONSTRAINT_ORDINAL_STRING
 ```
 
 

@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Attribute 'Path'. This is defined in <a href="T_CAEX_ClassModel_ExternalReferenceType">ExternalReferenceType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Attribute 'Path'. This is defined in <a href="T_CAEX_ClassM
 public const string PATH_ATTRIBUTE = "Path"
 ```
 
-**VB**<br />
-``` VB
-Public Const PATH_ATTRIBUTE As String = "Path"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PATH_ATTRIBUTE = "Path"
-```
-
-**J#**<br />
-``` J#
-public static final String PATH_ATTRIBUTE
 ```
 
 

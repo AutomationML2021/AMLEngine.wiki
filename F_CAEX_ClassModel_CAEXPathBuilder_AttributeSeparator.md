@@ -3,7 +3,7 @@
 
 The attribute separator used before attribute hierarchies
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The attribute separator used before attribute hierarchies
 public const char AttributeSeparator = '.'
 ```
 
-**VB**<br />
-``` VB
-Public Const AttributeSeparator As Char = "."C
-```
-
 **C++**<br />
 ``` C++
 public:
 literal wchar_t AttributeSeparator = '.'
-```
-
-**J#**<br />
-``` J#
-public static final char AttributeSeparator
 ```
 
 

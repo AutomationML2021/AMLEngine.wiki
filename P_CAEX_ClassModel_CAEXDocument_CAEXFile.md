@@ -3,20 +3,13 @@
 
 This is the root element of a CAEX file.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public CAEXFileType CAEXFile { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property CAEXFile As CAEXFileType
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property CAEXFileType^ CAEXFile {
 	CAEXFileType^ get ();
 	void set (CAEXFileType^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public CAEXFileType get_CAEXFile()
-/** @property */
-public void set_CAEXFile(CAEXFileType value)
-
 ```
 
 

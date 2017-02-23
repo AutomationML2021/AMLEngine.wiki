@@ -3,7 +3,7 @@
 
 Importing an InterfaceClassLibHierarchy from another document context. Unlike <a href="M_CAEX_ClassModel_CAEXFileType_Insert_InterfaceClassLibHierarchy">Insert_InterfaceClassLibHierarchy(InterfaceClassLibType)</a> InterfaceClassLibHierarchy's that are coming from other files can be inserted.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public InterfaceClassLibType Import_InterfaceClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Import_InterfaceClassLibHierarchy ( 
-	interfaceClassLib As InterfaceClassLibType
-) As InterfaceClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 InterfaceClassLibType^ Import_InterfaceClassLibHierarchy(
 	InterfaceClassLibType^ interfaceClassLib
-)
-```
-
-**J#**<br />
-``` J#
-public InterfaceClassLibType Import_InterfaceClassLibHierarchy(
-	InterfaceClassLibType interfaceClassLib
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Finds an attribute with a given name.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static AttributeType GetAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAttribute ( 
-	attrList As MemberElement_Attribute,
-	attName As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static AttributeType^ GetAttribute(
 	MemberElement_Attribute^ attrList, 
 	String^ attName
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AttributeType GetAttribute(
-	MemberElement_Attribute attrList,
-	String attName
 )
 ```
 

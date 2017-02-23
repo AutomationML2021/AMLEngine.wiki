@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_AML_Container_AutomationMLContainer">AutomationMLContainer</a> class using the specified stream resource.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,30 +16,12 @@ public AutomationMLContainer(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	packageStream As Stream,
-	packageMode As FileMode,
-	packageAccess As FileAccess
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 AutomationMLContainer(
 	Stream^ packageStream, 
 	FileMode packageMode, 
-	FileAccess packageAccess
-)
-```
-
-**J#**<br />
-``` J#
-public AutomationMLContainer(
-	Stream packageStream,
-	FileMode packageMode,
 	FileAccess packageAccess
 )
 ```

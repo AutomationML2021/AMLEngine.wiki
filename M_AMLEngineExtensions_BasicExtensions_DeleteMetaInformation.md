@@ -3,7 +3,7 @@
 
 This function deletes any existing meta information corresponding to the writerID.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static bool DeleteMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function DeleteMetaInformation ( 
-	myCAEXFile As CAEXFileType,
-	writerID As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static bool DeleteMetaInformation(
 	CAEXFileType^ myCAEXFile, 
 	String^ writerID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean DeleteMetaInformation(
-	CAEXFileType myCAEXFile,
-	String writerID
 )
 ```
 

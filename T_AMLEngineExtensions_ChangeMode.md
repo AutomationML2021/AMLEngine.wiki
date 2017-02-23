@@ -3,7 +3,7 @@
 
 Enumeration of the ChangeMode
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Enumeration of the ChangeMode
 public enum ChangeMode
 ```
 
-**VB**<br />
-``` VB
-Public Enumeration ChangeMode
-```
-
 **C++**<br />
 ``` C++
 public enum class ChangeMode
-```
-
-**J#**<br />
-``` J#
-public enum ChangeMode
 ```
 
 

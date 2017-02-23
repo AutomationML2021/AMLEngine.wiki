@@ -3,7 +3,7 @@
 
 Iterating through all InternalElements starting with the given InternalElement and collecting all InternalLinks
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public static void IterateInternalElementsForLinks(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Sub IterateInternalElementsForLinks ( 
-	internalElement As InternalElementType,
-	internalElementsList As List(Of InternalElementType)
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 static void IterateInternalElementsForLinks(
 	InternalElementType^ internalElement, 
 	List<InternalElementType^>^ internalElementsList
-)
-```
-
-**J#**<br />
-``` J#
-public static void IterateInternalElementsForLinks(
-	InternalElementType internalElement,
-	List<InternalElementType> internalElementsList
 )
 ```
 

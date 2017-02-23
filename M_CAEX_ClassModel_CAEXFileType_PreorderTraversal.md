@@ -3,7 +3,7 @@
 
 Traversal method for a hierarchical tree, with identical childSelector for all tree nodes. The method uses a preorder algorithm without recursion for the deep traversal of the complete tree.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public IEnumerable PreorderTraversal(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function PreorderTraversal ( 
-	source As IEnumerator,
-	childSelector As Func(Of Object, IEnumerator)
-) As IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable^ PreorderTraversal(
 	IEnumerator^ source, 
 	Func<Object^, IEnumerator^>^ childSelector
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable PreorderTraversal(
-	IEnumerator source,
-	Func<Object, IEnumerator> childSelector
 )
 ```
 

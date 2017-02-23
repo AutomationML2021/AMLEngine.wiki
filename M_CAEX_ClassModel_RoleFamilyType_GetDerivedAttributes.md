@@ -3,7 +3,7 @@
 
 Obtain a list of attributes that are derived from base classes. The List will also contain the elements own attributes.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,13 +14,6 @@ public override List<AttributeType> GetDerivedAttributes(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Overrides Function GetDerivedAttributes ( 
-	Optional includeOwn As Boolean = true
-) As List(Of AttributeType)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -29,16 +22,9 @@ virtual List<AttributeType^>^ GetDerivedAttributes(
 ) override
 ```
 
-**J#**<br />
-``` J#
-public List<AttributeType> GetDerivedAttributes(
-	boolean includeOwn = true
-)
-```
-
 
 #### Parameters
-&nbsp;<dl><dt>includeOwn (Optional)</dt><dd>Type: System.Boolean<br />\[Missing <param name="includeOwn"/> documentation for "M:CAEX_ClassModel.RoleFamilyType.GetDerivedAttributes(System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>includeOwn (Optional)</dt><dd>Type: System.Boolean<br /></dd></dl>
 
 #### Return Value
 Type: List(<a href="T_CAEX_ClassModel_AttributeType">AttributeType</a>)<br />List<AttributeType>.

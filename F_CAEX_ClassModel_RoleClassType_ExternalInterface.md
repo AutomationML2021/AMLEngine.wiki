@@ -3,7 +3,7 @@
 
 The external interface
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The external interface
 public RoleClassType.MemberElement_ExternalInterface ExternalInterface
 ```
 
-**VB**<br />
-``` VB
-Public ExternalInterface As RoleClassType.MemberElement_ExternalInterface
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleClassType.MemberElement_ExternalInterface^ ExternalInterface
-```
-
-**J#**<br />
-``` J#
-public RoleClassType.MemberElement_ExternalInterface ExternalInterface
 ```
 
 

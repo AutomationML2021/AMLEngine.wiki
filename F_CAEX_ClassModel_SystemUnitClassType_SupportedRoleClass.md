@@ -3,7 +3,7 @@
 
 The supported role class
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The supported role class
 public SystemUnitClassType.MemberElement_SupportedRoleClass SupportedRoleClass
 ```
 
-**VB**<br />
-``` VB
-Public SupportedRoleClass As SystemUnitClassType.MemberElement_SupportedRoleClass
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitClassType.MemberElement_SupportedRoleClass^ SupportedRoleClass
-```
-
-**J#**<br />
-``` J#
-public SystemUnitClassType.MemberElement_SupportedRoleClass SupportedRoleClass
 ```
 
 

@@ -3,7 +3,7 @@
 
 Generic method to insert an element of type TypeBase in this object. This method could be declared as abstract, but then all inherited classes have to implement this method but not all inherited classes use this method.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public bool Insert_TypeBaseElement(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Insert_TypeBaseElement ( 
-	elementToInsert As TypeBase,
-	Optional asFirst As Boolean = true
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool Insert_TypeBaseElement(
 	TypeBase^ elementToInsert, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public boolean Insert_TypeBaseElement(
-	TypeBase elementToInsert,
-	boolean asFirst = true
 )
 ```
 

@@ -3,7 +3,7 @@
 
 this function sets the meta information to store tool specific object-IDs
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static void SetMetaObjectInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetMetaObjectInformation ( 
-	caexObject As CAEXObject,
-	writerID As String,
-	writerProjectID As String,
-	writerObjectID As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static void SetMetaObjectInformation(
 	String^ writerID, 
 	String^ writerProjectID, 
 	String^ writerObjectID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetMetaObjectInformation(
-	CAEXObject caexObject,
-	String writerID,
-	String writerProjectID,
-	String writerObjectID
 )
 ```
 

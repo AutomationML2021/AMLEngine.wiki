@@ -3,7 +3,7 @@
 
 Enum ValidationTypeEnum
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,19 +12,9 @@ Enum ValidationTypeEnum
 public enum ValidationTypeEnum
 ```
 
-**VB**<br />
-``` VB
-Public Enumeration ValidationTypeEnum
-```
-
 **C++**<br />
 ``` C++
 public enum class ValidationTypeEnum
-```
-
-**J#**<br />
-``` J#
-public enum ValidationTypeEnum
 ```
 
 

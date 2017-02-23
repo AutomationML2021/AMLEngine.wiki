@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_AMLEngineExtensions_MetaObjectInformation">MetaObjectInformation</a> class
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Initializes a new instance of the <a href="T_AMLEngineExtensions_MetaObjectInfor
 public MetaObjectInformation()
 ```
 
-**VB**<br />
-``` VB
-Public Sub New
-```
-
 **C++**<br />
 ``` C++
 public:
 MetaObjectInformation()
-```
-
-**J#**<br />
-``` J#
-public MetaObjectInformation()
 ```
 
 

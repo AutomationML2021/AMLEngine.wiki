@@ -3,7 +3,7 @@
 
 Check if this instance exists.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Check if this instance exists.
 public bool Exists()
 ```
 
-**VB**<br />
-``` VB
-Public Function Exists As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool Exists()
-```
-
-**J#**<br />
-``` J#
-public boolean Exists()
 ```
 
 

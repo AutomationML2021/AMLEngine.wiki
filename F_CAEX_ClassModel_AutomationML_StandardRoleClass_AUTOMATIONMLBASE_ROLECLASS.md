@@ -3,7 +3,7 @@
 
 The AutomationML base role
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The AutomationML base role
 public const string AUTOMATIONMLBASE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole"
 ```
 
-**VB**<br />
-``` VB
-Public Const AUTOMATIONMLBASE_ROLECLASS As String = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ AUTOMATIONMLBASE_ROLECLASS = "AutomationMLBaseRoleClassLib/AutomationMLBaseRole"
-```
-
-**J#**<br />
-``` J#
-public static final String AUTOMATIONMLBASE_ROLECLASS
 ```
 
 

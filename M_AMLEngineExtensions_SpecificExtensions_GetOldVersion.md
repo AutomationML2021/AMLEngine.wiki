@@ -3,7 +3,7 @@
 
 returns the OldVersion of the current Revision object
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static string GetOldVersion(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetOldVersion ( 
-	revision As RevisionType
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static String^ GetOldVersion(
 	RevisionType^ revision
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static String GetOldVersion(
-	RevisionType revision
 )
 ```
 

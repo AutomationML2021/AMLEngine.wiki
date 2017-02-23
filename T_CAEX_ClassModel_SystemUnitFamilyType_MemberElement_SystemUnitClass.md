@@ -6,7 +6,7 @@ Class MemberElement_SystemUnitClass.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitFamilyType.MemberElement_SystemUnitClass<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.SystemUnitFamilyType.MemberElemen
 public class MemberElement_SystemUnitClass : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_SystemUnitClass
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_SystemUnitClass : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_SystemUnitClass implements IEnumerable
 ```
 
 The SystemUnitFamilyType.MemberElement_SystemUnitClass type exposes the following members.

@@ -3,7 +3,7 @@
 
 This function sets the meta information required from AutomationML standard. If meta information about the same writerID already exists, this meta information is replaced. These information comprise source information about the AutomationML file.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -23,23 +23,6 @@ public static void SetMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Sub SetMetaInformation ( 
-	myCAEXFile As CAEXFileType,
-	writerName As String,
-	writerID As String,
-	writerVendor As String,
-	writerVendorURL As String,
-	writerVersion As String,
-	writerRelease As String,
-	LastWritingDateTime As String,
-	writerProjectTitle As String,
-	writerProjectID As String
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -55,23 +38,6 @@ static void SetMetaInformation(
 	String^ LastWritingDateTime, 
 	String^ writerProjectTitle, 
 	String^ writerProjectID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static void SetMetaInformation(
-	CAEXFileType myCAEXFile,
-	String writerName,
-	String writerID,
-	String writerVendor,
-	String writerVendorURL,
-	String writerVersion,
-	String writerRelease,
-	String LastWritingDateTime,
-	String writerProjectTitle,
-	String writerProjectID
 )
 ```
 

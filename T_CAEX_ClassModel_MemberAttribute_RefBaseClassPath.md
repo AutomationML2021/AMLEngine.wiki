@@ -6,7 +6,7 @@ Class MemberAttribute_RefBaseClassPath.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.MemberAttribute_RefBaseClassPath<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.MemberAttribute_RefBaseClassPath<
 public class MemberAttribute_RefBaseClassPath
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_RefBaseClassPath
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_RefBaseClassPath
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_RefBaseClassPath
 ```
 
 The MemberAttribute_RefBaseClassPath type exposes the following members.

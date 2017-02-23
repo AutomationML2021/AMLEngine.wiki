@@ -6,7 +6,7 @@ Class MemberAttribute_AttributeDataType.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberAttribute_AttributeDataType<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeType.MemberAttribute_Att
 public class MemberAttribute_AttributeDataType
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_AttributeDataType
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_AttributeDataType
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_AttributeDataType
 ```
 
 The AttributeType.MemberAttribute_AttributeDataType type exposes the following members.

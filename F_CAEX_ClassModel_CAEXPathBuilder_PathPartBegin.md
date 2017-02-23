@@ -3,7 +3,7 @@
 
 The begin of a path part, used if the object name contains a Path Separator
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The begin of a path part, used if the object name contains a Path Separator
 public const string PathPartBegin = "["
 ```
 
-**VB**<br />
-``` VB
-Public Const PathPartBegin As String = "["
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ PathPartBegin = "["
-```
-
-**J#**<br />
-``` J#
-public static final String PathPartBegin
 ```
 
 

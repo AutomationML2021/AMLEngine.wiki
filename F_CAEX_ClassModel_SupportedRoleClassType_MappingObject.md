@@ -3,7 +3,7 @@
 
 The mapping object
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The mapping object
 public SupportedRoleClassType.MemberElement_MappingObject MappingObject
 ```
 
-**VB**<br />
-``` VB
-Public MappingObject As SupportedRoleClassType.MemberElement_MappingObject
-```
-
 **C++**<br />
 ``` C++
 public:
 SupportedRoleClassType.MemberElement_MappingObject^ MappingObject
-```
-
-**J#**<br />
-``` J#
-public SupportedRoleClassType.MemberElement_MappingObject MappingObject
 ```
 
 

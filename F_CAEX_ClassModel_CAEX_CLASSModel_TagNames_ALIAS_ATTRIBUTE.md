@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Attribute 'Alias'. This is a Property in the CAEX-Wrapper <a href="T_CAEX_ClassModel_ExternalReferenceType">ExternalReferenceType</a>
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Attribute 'Alias'. This is a Property in the CAEX-Wrapper <
 public const string ALIAS_ATTRIBUTE = "Alias"
 ```
 
-**VB**<br />
-``` VB
-Public Const ALIAS_ATTRIBUTE As String = "Alias"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ALIAS_ATTRIBUTE = "Alias"
-```
-
-**J#**<br />
-``` J#
-public static final String ALIAS_ATTRIBUTE
 ```
 
 

@@ -3,7 +3,7 @@
 
 An attribute type does not have any class references and therefore no derived attributes. If includeOwn is set to false, the returned list will always be the empty list.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public List<AttributeType> GetDerivedAttributes(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetDerivedAttributes ( 
-	Optional includeOwn As Boolean = false
-) As List(Of AttributeType)
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual List<AttributeType^>^ GetDerivedAttributes(
 	bool includeOwn = false
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final List<AttributeType> GetDerivedAttributes(
-	boolean includeOwn = false
-)
 ```
 
 

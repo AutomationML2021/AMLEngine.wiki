@@ -3,7 +3,7 @@
 
 Validates a class reference. It is checked, if the referenced class exists and if the new reference is without cycles
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public static bool ValidateClassReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function ValidateClassReference ( 
-	classReference As String,
-	element As XmlElement,
-	<OutAttribute> ByRef message As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ static bool ValidateClassReference(
 	String^ classReference, 
 	XmlElement^ element, 
 	[OutAttribute] String^% message
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean ValidateClassReference(
-	String classReference,
-	XmlElement element,
-	/** @attribute OutAttribute */ /** @ref */String message
 )
 ```
 

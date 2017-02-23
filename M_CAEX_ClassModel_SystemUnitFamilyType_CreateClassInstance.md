@@ -3,7 +3,7 @@
 
 Creates an instance of this class and returns the instance as a new InternalElement.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Creates an instance of this class and returns the instance as a new InternalElem
 public TypeBase CreateClassInstance()
 ```
 
-**VB**<br />
-``` VB
-Public Function CreateClassInstance As TypeBase
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual TypeBase^ CreateClassInstance() sealed
-```
-
-**J#**<br />
-``` J#
-public final TypeBase CreateClassInstance()
 ```
 
 

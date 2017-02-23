@@ -3,7 +3,7 @@
 
 Determines whether the specified AutomationML class path is
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public static bool IsObjectReferenceWithAlias(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function IsObjectReferenceWithAlias ( 
-	ClassReference As String,
-	AutomationMLClassPath As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 static bool IsObjectReferenceWithAlias(
 	String^ ClassReference, 
 	String^ AutomationMLClassPath
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean IsObjectReferenceWithAlias(
-	String ClassReference,
-	String AutomationMLClassPath
 )
 ```
 

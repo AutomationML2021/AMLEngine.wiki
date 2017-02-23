@@ -3,7 +3,7 @@
 
 The additional information
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The additional information
 public CAEXBasicObject.MemberElement_AdditionalInformation AdditionalInformation
 ```
 
-**VB**<br />
-``` VB
-Public AdditionalInformation As CAEXBasicObject.MemberElement_AdditionalInformation
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXBasicObject.MemberElement_AdditionalInformation^ AdditionalInformation
-```
-
-**J#**<br />
-``` J#
-public CAEXBasicObject.MemberElement_AdditionalInformation AdditionalInformation
 ```
 
 

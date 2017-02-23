@@ -6,7 +6,7 @@ Class AutomationMLContainer provides methods to save an AutomationML document an
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AML.Container.AutomationMLContainer<br />
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;AML.Container.AutomationMLContainer<br />
 public class AutomationMLContainer : IDisposable
 ```
 
-**VB**<br />
-``` VB
-Public Class AutomationMLContainer
-	Implements IDisposable
-```
-
 **C++**<br />
 ``` C++
 public ref class AutomationMLContainer : IDisposable
-```
-
-**J#**<br />
-``` J#
-public class AutomationMLContainer implements IDisposable
 ```
 
 The AutomationMLContainer type exposes the following members.

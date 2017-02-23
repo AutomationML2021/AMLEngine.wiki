@@ -6,7 +6,7 @@ Class MemberAttribute_Name.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeValueRequirementType.MemberAttribute_Name<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.AttributeValueRequirementType.Mem
 public class MemberAttribute_Name
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberAttribute_Name
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberAttribute_Name
-```
-
-**J#**<br />
-``` J#
-public class MemberAttribute_Name
 ```
 
 The AttributeValueRequirementType.MemberAttribute_Name type exposes the following members.

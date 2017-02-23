@@ -3,7 +3,7 @@
 
 Appends this instance.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ Appends this instance.
 public InterfaceClassLibType Append()
 ```
 
-**VB**<br />
-``` VB
-Public Function Append As InterfaceClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 InterfaceClassLibType^ Append()
-```
-
-**J#**<br />
-``` J#
-public InterfaceClassLibType Append()
 ```
 
 

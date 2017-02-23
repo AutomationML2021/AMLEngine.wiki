@@ -3,7 +3,7 @@
 
 This methods returns an Enumeration of all "WriterHeader" meta information out of an existing AutomationML file.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<MetaInformation> GetMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetMetaInformation ( 
-	myCAEXFile As CAEXFileType
-) As IEnumerable(Of MetaInformation)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<MetaInformation^>^ GetMetaInformation(
 	CAEXFileType^ myCAEXFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<MetaInformation> GetMetaInformation(
-	CAEXFileType myCAEXFile
 )
 ```
 

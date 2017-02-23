@@ -3,7 +3,7 @@
 
 Gets the InternalElement-Mirror Objects for a specified InternalElement. The Method will block, if any update tasks are pending.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<InternalElementType> InternalElementMirrors(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function InternalElementMirrors ( 
-	master As InternalElementType
-) As IEnumerable(Of InternalElementType)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<InternalElementType^>^ InternalElementMirrors(
 	InternalElementType^ master
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<InternalElementType> InternalElementMirrors(
-	InternalElementType master
 )
 ```
 

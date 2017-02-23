@@ -3,7 +3,7 @@
 
 Merging an InternalElement with the elements of another InternalElement. Header elements are not merged! As Attribute Names are unique, they are not duplicated but the according attribute from contentToMergeWith InternalElement is used to override this one.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public InternalElementType MergeContent(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function MergeContent ( 
-	contentToMergeWith As InternalElementType,
-	mergeRole As Boolean
-) As InternalElementType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType^ MergeContent(
 	InternalElementType^ contentToMergeWith, 
 	bool mergeRole
-)
-```
-
-**J#**<br />
-``` J#
-public InternalElementType MergeContent(
-	InternalElementType contentToMergeWith,
-	boolean mergeRole
 )
 ```
 

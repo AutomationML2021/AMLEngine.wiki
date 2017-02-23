@@ -3,7 +3,7 @@
 
 This method returns the parent CAEXBasicObject of the current CAEXBasicObject.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ This method returns the parent CAEXBasicObject of the current CAEXBasicObject.
 public CAEXBasicObject GetParent()
 ```
 
-**VB**<br />
-``` VB
-Public Function GetParent As CAEXBasicObject
-```
-
 **C++**<br />
 ``` C++
 public:
 CAEXBasicObject^ GetParent()
-```
-
-**J#**<br />
-``` J#
-public CAEXBasicObject GetParent()
 ```
 
 

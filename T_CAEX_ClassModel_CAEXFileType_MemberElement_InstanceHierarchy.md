@@ -6,7 +6,7 @@ Class MemberElement_InstanceHierarchy.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXFileType.MemberElement_InstanceHierarchy<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXFileType.MemberElement_Instan
 public class MemberElement_InstanceHierarchy : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_InstanceHierarchy
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_InstanceHierarchy : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_InstanceHierarchy implements IEnumerable
 ```
 
 The CAEXFileType.MemberElement_InstanceHierarchy type exposes the following members.

@@ -1,9 +1,9 @@
 # RevisionType.MemberElement_RevisionDate.Item Property 
  
 
-Gets the <a href="T_CAEX_ClassModel_xs_dateTimeType">dateTimeType</a> with the specified i.
+Gets the dateTimeType with the specified i.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,14 +14,6 @@ public dateTimeType this[
 ] { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Default Property Item ( 
-	i As Integer
-) As dateTimeType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -30,21 +22,12 @@ property dateTimeType^ default[int i] {
 }
 ```
 
-**J#**<br />
-``` J#
-/** @property */
-public dateTimeType get_Item(
-	int i
-)
-
-```
-
 
 #### Parameters
 &nbsp;<dl><dt>i</dt><dd>Type: System.Int32<br />The i.</dd></dl>
 
 #### Return Value
-Type: <a href="T_CAEX_ClassModel_xs_dateTimeType">dateTimeType</a><br />xs.dateTimeType.
+Type: dateTimeType<br />xs.dateTimeType.
 
 ## See Also
 

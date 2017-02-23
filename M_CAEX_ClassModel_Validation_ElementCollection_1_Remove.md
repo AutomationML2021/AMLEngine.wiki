@@ -3,7 +3,7 @@
 
 Removes the first occurrence of a specific object from the ICollection(T).
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public bool Remove(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Remove ( 
-	item As T
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual bool Remove(
 	T item
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final boolean Remove(
-	T item
-)
 ```
 
 

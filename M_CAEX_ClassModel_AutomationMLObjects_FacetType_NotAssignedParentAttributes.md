@@ -3,7 +3,7 @@
 
 Get the parent attributes which are yet not assigned with the facet
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_AutomationMLObjects">CAEX_ClassModel.AutomationMLObjects</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<AttributeType> NotAssignedParentAttributes(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function NotAssignedParentAttributes ( 
-	facet As InternalElementType
-) As IEnumerable(Of AttributeType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<AttributeType^>^ NotAssignedParentAttributes(
 	InternalElementType^ facet
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<AttributeType> NotAssignedParentAttributes(
-	InternalElementType facet
 )
 ```
 

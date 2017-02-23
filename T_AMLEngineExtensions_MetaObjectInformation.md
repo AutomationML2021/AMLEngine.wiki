@@ -6,7 +6,7 @@ MetaInformation which could be added to any CAEXObject, which holds information 
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.MetaObjectInformation<br />
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;AMLEngineExtensions.MetaObjectInformation<br />
 public class MetaObjectInformation
 ```
 
-**VB**<br />
-``` VB
-Public Class MetaObjectInformation
-```
-
 **C++**<br />
 ``` C++
 public ref class MetaObjectInformation
-```
-
-**J#**<br />
-``` J#
-public class MetaObjectInformation
 ```
 
 The MetaObjectInformation type exposes the following members.

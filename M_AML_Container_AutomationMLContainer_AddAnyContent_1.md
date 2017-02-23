@@ -3,7 +3,7 @@
 
 Adds any content to the package creating relationships to the package and to the part, containing the root document using the relationship type <a href="F_AML_Container_AutomationMLContainer_RelationshipType_AnyContent">AnyContent</a>.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,16 +17,6 @@ public PackagePart AddAnyContent(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function AddAnyContent ( 
-	rootDocument As PackagePart,
-	fileName As String,
-	partUri As Uri,
-	Optional mimeType As String = Nothing
-) As PackagePart
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -35,16 +25,6 @@ PackagePart^ AddAnyContent(
 	String^ fileName, 
 	Uri^ partUri, 
 	String^ mimeType = nullptr
-)
-```
-
-**J#**<br />
-``` J#
-public PackagePart AddAnyContent(
-	PackagePart rootDocument,
-	String fileName,
-	Uri partUri,
-	String mimeType = null
 )
 ```
 

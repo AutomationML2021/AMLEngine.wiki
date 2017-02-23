@@ -5,7 +5,7 @@
 
 Performs a document wide reference related consistency check across all Hierarchies and Libraries - checks existence of all references - checks existence of all external files - checks validity of all internal links - only works within the current CAEX document, does not perform a merge - works very fast based on Hash Tables instead of XPath
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -18,16 +18,6 @@ public static int CheckFastReferenceConsistency(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-<ObsoleteAttribute>
-Public Shared Function CheckFastReferenceConsistency ( 
-	myDoc As CAEXDocument,
-	ByRef referenceErrorList As Dictionary(Of String, CAEXBasicObject)
-) As Integer
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -36,16 +26,6 @@ public:
 static int CheckFastReferenceConsistency(
 	CAEXDocument^ myDoc, 
 	Dictionary<String^, CAEXBasicObject^>^% referenceErrorList
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-/** @attribute ObsoleteAttribute */
-public static int CheckFastReferenceConsistency(
-	CAEXDocument myDoc,
-	/** @ref */Dictionary<String, CAEXBasicObject> referenceErrorList
 )
 ```
 

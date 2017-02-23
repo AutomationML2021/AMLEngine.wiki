@@ -3,7 +3,7 @@
 
 An InternalElement is checked, whether its required role is derived from the AutomationML PropertySet RoleClass. This RoleClass is identified via its Path which should be <a href="F_AMLEngineExtensions_MappingExtension_AutomationMLPropertySetRoleClassReference">AutomationMLPropertySetRoleClassReference</a>
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static bool IsPropertySetElement(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function IsPropertySetElement ( 
-	internalElement As InternalElementType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static bool IsPropertySetElement(
 	InternalElementType^ internalElement
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean IsPropertySetElement(
-	InternalElementType internalElement
 )
 ```
 

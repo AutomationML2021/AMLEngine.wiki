@@ -3,7 +3,7 @@
 
 Tries to get the value.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public bool TryGetValue(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function TryGetValue ( 
-	caexTagName As String,
-	<OutAttribute> ByRef t As Type
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool TryGetValue(
 	String^ caexTagName, 
 	[OutAttribute] Type^% t
-)
-```
-
-**J#**<br />
-``` J#
-public boolean TryGetValue(
-	String caexTagName,
-	/** @attribute OutAttribute */ /** @ref */Type t
 )
 ```
 

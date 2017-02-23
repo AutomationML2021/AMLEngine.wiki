@@ -3,7 +3,7 @@
 
 The y name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The y name
 public const string Y_Name = "y"
 ```
 
-**VB**<br />
-``` VB
-Public Const Y_Name As String = "y"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ Y_Name = "y"
-```
-
-**J#**<br />
-``` J#
-public static final String Y_Name
 ```
 
 

@@ -3,7 +3,7 @@
 
 Number of managed InternalElements
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Number of managed InternalElements
 public int NumberOfInternalElements { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property NumberOfInternalElements As Integer
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property int NumberOfInternalElements {
 	int get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public int get_NumberOfInternalElements()
-
 ```
 
 

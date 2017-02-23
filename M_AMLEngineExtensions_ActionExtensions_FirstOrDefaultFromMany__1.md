@@ -3,7 +3,7 @@
 
 Enumerate and call predicate on each Object in the Tree (this method performs a recursive descent ) until the predicate is true, then it returns with the found element .
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -18,16 +18,6 @@ where T : CAEXBasicObject
 
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FirstOrDefaultFromMany(Of T As CAEXBasicObject) ( 
-	source As IEnumerable(Of T),
-	childrenSelector As Func(Of T, IEnumerable(Of T)),
-	condition As Predicate(Of T)
-) As T
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -39,11 +29,6 @@ static T FirstOrDefaultFromMany(
 	Func<T, IEnumerable<T>^>^ childrenSelector, 
 	Predicate<T>^ condition
 )
-```
-
-**J#**<br />
-``` J#
-
 ```
 
 

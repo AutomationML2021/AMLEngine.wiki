@@ -6,7 +6,7 @@ User defined exception that is thrown when an error occurs during instantiation 
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Exception<br />&nbsp;&nbsp;&nbsp;&nbsp;System.ApplicationException<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.ClassInstantiationException<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,23 +16,10 @@ System.Object<br />&nbsp;&nbsp;System.Exception<br />&nbsp;&nbsp;&nbsp;&nbsp;Sys
 public class ClassInstantiationException : ApplicationException
 ```
 
-**VB**<br />
-``` VB
-<SerializableAttribute>
-Public Class ClassInstantiationException
-	Inherits ApplicationException
-```
-
 **C++**<br />
 ``` C++
 [SerializableAttribute]
 public ref class ClassInstantiationException : public ApplicationException
-```
-
-**J#**<br />
-``` J#
-/** @attribute SerializableAttribute */ 
-public class ClassInstantiationException extends ApplicationException
 ```
 
 

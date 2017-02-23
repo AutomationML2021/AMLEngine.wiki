@@ -3,7 +3,7 @@
 
 Adds a document with the specified external reference interface to the document element. If the given internal element is not a document element or the defined class path to the external reference interface is not derived from the standard base class no interface is added.
 
-**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ExternalDataReference">AML.ExternalDataReference</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static InterfaceClassType AddDocumentReference(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AddDocumentReference ( 
-	documentElement As InternalElementType,
-	referenceName As String,
-	Optional externalDataReferenceInterfaceClassPath As String = "AutomationMLBPRInterfaceClassLib/ExternalDataReference"
-) As InterfaceClassType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static InterfaceClassType^ AddDocumentReference(
 	InternalElementType^ documentElement, 
 	String^ referenceName, 
 	String^ externalDataReferenceInterfaceClassPath = L"AutomationMLBPRInterfaceClassLib/ExternalDataReference"
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static InterfaceClassType AddDocumentReference(
-	InternalElementType documentElement,
-	String referenceName,
-	String externalDataReferenceInterfaceClassPath = "AutomationMLBPRInterfaceClassLib/ExternalDataReference"
 )
 ```
 

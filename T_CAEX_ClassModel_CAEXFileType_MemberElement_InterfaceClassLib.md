@@ -6,7 +6,7 @@ Class MemberElement_InterfaceClassLib.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXFileType.MemberElement_InterfaceClassLib<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.CAEXFileType.MemberElement_Interf
 public class MemberElement_InterfaceClassLib : IEnumerable
 ```
 
-**VB**<br />
-``` VB
-Public Class MemberElement_InterfaceClassLib
-	Implements IEnumerable
-```
-
 **C++**<br />
 ``` C++
 public ref class MemberElement_InterfaceClassLib : IEnumerable
-```
-
-**J#**<br />
-``` J#
-public class MemberElement_InterfaceClassLib implements IEnumerable
 ```
 
 The CAEXFileType.MemberElement_InterfaceClassLib type exposes the following members.

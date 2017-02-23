@@ -3,7 +3,7 @@
 
 This methods returns an Enumeration of all Informations related to document versions defined in the "DocumentVersions" information of an AutomationML document.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<DocumentVersionInformation> GetAllDocumentVersionInfor
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAllDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType
-) As IEnumerable(Of DocumentVersionInformation)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<DocumentVersionInformation^>^ GetAllDocumentVersionInformation(
 	CAEXFileType^ myCAEXFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<DocumentVersionInformation> GetAllDocumentVersionInformation(
-	CAEXFileType myCAEXFile
 )
 ```
 

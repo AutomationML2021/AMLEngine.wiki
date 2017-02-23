@@ -3,20 +3,13 @@
 
 the web URL of the vendor - helps to get in contact to the vendor
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public string WriterVendorURL { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property WriterVendorURL As String
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property String^ WriterVendorURL {
 	String^ get ();
 	void set (String^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_WriterVendorURL()
-/** @property */
-public void set_WriterVendorURL(String value)
-
 ```
 
 

@@ -5,7 +5,7 @@
 
 Check if this InternalElement is part of a combined kinematic.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,23 +15,11 @@ Check if this InternalElement is part of a combined kinematic.
 public bool IsPartOfCombinedKinematik()
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute("Check for combined kinematics is no more needed. It is replaced by explicit/implicit value of refType attribute")>
-Public Function IsPartOfCombinedKinematik As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 [ObsoleteAttribute(L"Check for combined kinematics is no more needed. It is replaced by explicit/implicit value of refType attribute")]
 bool IsPartOfCombinedKinematik()
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute("Check for combined kinematics is no more needed. It is replaced by explicit/implicit value of refType attribute") */
-public boolean IsPartOfCombinedKinematik()
 ```
 
 

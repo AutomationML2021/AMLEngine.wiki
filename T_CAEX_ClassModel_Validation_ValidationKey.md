@@ -6,7 +6,7 @@ Class ValidationKey.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;System.Tuple(String, <a href="T_CAEX_ClassModel_Validation_ValidationTypeEnum">ValidationTypeEnum</a>)<br />&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.Validation.ValidationKey<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;System.Tuple(String, <a href="T_CAEX_ClassModel_V
 public class ValidationKey : Tuple<string, ValidationTypeEnum>
 ```
 
-**VB**<br />
-``` VB
-Public Class ValidationKey
-	Inherits Tuple(Of String, ValidationTypeEnum)
-```
-
 **C++**<br />
 ``` C++
 public ref class ValidationKey : public Tuple<String^, ValidationTypeEnum>
-```
-
-**J#**<br />
-``` J#
-public class ValidationKey extends Tuple<String, ValidationTypeEnum>
 ```
 
 The ValidationKey type exposes the following members.

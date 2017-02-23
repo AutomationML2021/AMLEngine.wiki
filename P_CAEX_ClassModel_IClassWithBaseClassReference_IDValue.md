@@ -3,7 +3,7 @@
 
 Gets the identifier value.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,24 +12,11 @@ Gets the identifier value.
 string IDValue { get; }
 ```
 
-**VB**<br />
-``` VB
-ReadOnly Property IDValue As String
-	Get
-```
-
 **C++**<br />
 ``` C++
 property String^ IDValue {
 	String^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-String get_IDValue()
-
 ```
 
 

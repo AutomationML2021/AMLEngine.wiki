@@ -3,7 +3,7 @@
 
 Find a Caex-Object by Name in the provided Collection of CAEXObjects
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static CAEXObject FindCaexObjectByName(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function FindCaexObjectByName ( 
-	caexObjectCollection As IEnumerable,
-	name As String
-) As CAEXObject
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static CAEXObject^ FindCaexObjectByName(
 	IEnumerable^ caexObjectCollection, 
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CAEXObject FindCaexObjectByName(
-	IEnumerable caexObjectCollection,
-	String name
 )
 ```
 

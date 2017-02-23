@@ -8,7 +8,7 @@ The Tables are not automatically updated. There are these Update methods to Upda
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.Validation.CAEXTables<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,19 +17,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.Validation.CAEXTables<br />
 public class CAEXTables
 ```
 
-**VB**<br />
-``` VB
-Public Class CAEXTables
-```
-
 **C++**<br />
 ``` C++
 public ref class CAEXTables
-```
-
-**J#**<br />
-``` J#
-public class CAEXTables
 ```
 
 The CAEXTables type exposes the following members.

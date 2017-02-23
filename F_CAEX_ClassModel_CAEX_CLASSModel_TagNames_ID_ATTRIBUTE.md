@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Attribute 'ID'. This is defined for every <a href="T_CAEX_ClassModel_CAEXObject">CAEXObject</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Attribute 'ID'. This is defined for every <a href="T_CAEX_C
 public const string ID_ATTRIBUTE = "ID"
 ```
 
-**VB**<br />
-``` VB
-Public Const ID_ATTRIBUTE As String = "ID"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ID_ATTRIBUTE = "ID"
-```
-
-**J#**<br />
-``` J#
-public static final String ID_ATTRIBUTE
 ```
 
 

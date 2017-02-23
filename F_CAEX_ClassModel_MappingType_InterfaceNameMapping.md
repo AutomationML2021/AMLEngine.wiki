@@ -3,7 +3,7 @@
 
 The interface name mapping
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The interface name mapping
 public MappingType.MemberElement_InterfaceNameMapping InterfaceNameMapping
 ```
 
-**VB**<br />
-``` VB
-Public InterfaceNameMapping As MappingType.MemberElement_InterfaceNameMapping
-```
-
 **C++**<br />
 ``` C++
 public:
 MappingType.MemberElement_InterfaceNameMapping^ InterfaceNameMapping
-```
-
-**J#**<br />
-``` J#
-public MappingType.MemberElement_InterfaceNameMapping InterfaceNameMapping
 ```
 
 

@@ -3,7 +3,7 @@
 
 Adds an additional list item attribute to the list attribute. If the List attribute already contains some items, the new item will have the same item type as the already existing items. If this is the first item, the sopecified itemType is used as the attribute data type. If no itemType is defined, the default datatype for the list item is "xs:string". The Item name is automatically set to the Index if the List attribute is an orderd list, otherwise the defined itemName is used.
 
-**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_ListAttribute">AML.ListAttribute</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,16 +16,6 @@ public static AttributeType AddListItem(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AddListItem ( 
-	attribute As AttributeType,
-	Optional itemType As String = "",
-	Optional itemName As String = "item"
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ static AttributeType^ AddListItem(
 	AttributeType^ attribute, 
 	String^ itemType = L"", 
 	String^ itemName = L"item"
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AttributeType AddListItem(
-	AttributeType attribute,
-	String itemType = "",
-	String itemName = "item"
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Returns the hierarchical full node path of this object, e. g. "plant/unit/tank" or "plant/unit/tank/interface" or "plant/unit/tank/attribute". If the CAEXPath is required, use the method Path which delivers e.g. GUID:interface.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public string HierarchyPath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function HierarchyPath ( 
-	cObj As CAEXBasicObject
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ HierarchyPath(
 	CAEXBasicObject^ cObj
-)
-```
-
-**J#**<br />
-``` J#
-public String HierarchyPath(
-	CAEXBasicObject cObj
 )
 ```
 

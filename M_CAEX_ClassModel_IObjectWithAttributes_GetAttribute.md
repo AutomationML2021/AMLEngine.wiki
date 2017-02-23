@@ -3,7 +3,7 @@
 
 Gets the attribute with the specified name.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,24 +14,10 @@ AttributeType GetAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-Function GetAttribute ( 
-	name As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 AttributeType^ GetAttribute(
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-AttributeType GetAttribute(
-	String name
 )
 ```
 

@@ -6,7 +6,7 @@ Class that holds references to the concrete objects that are linked via an Inter
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.LinkedObjects<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_LinkedSystemUnitClass">CAEX_ClassModel.LinkedSystemUnitClass</a><br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,19 +15,9 @@ System.Object<br />&nbsp;&nbsp;CAEX_ClassModel.LinkedObjects<br />&nbsp;&nbsp;&n
 public class LinkedObjects
 ```
 
-**VB**<br />
-``` VB
-Public Class LinkedObjects
-```
-
 **C++**<br />
 ``` C++
 public ref class LinkedObjects
-```
-
-**J#**<br />
-``` J#
-public class LinkedObjects
 ```
 
 The LinkedObjects type exposes the following members.

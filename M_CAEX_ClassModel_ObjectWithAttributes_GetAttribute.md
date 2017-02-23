@@ -3,7 +3,7 @@
 
 Gets the attribute with the specified name.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static AttributeType GetAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAttribute ( 
-	objWithAttr As IObjectWithAttributes,
-	name As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static AttributeType^ GetAttribute(
 	IObjectWithAttributes^ objWithAttr, 
 	String^ name
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static AttributeType GetAttribute(
-	IObjectWithAttributes objWithAttr,
-	String name
 )
 ```
 

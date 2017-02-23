@@ -3,7 +3,7 @@
 
 This function returns the MetaInformation corresponding to the writerID, otherwise null.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static MetaInformation GetMetaInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetMetaInformation ( 
-	myCAEXFile As CAEXFileType,
-	writerID As String
-) As MetaInformation
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static MetaInformation^ GetMetaInformation(
 	CAEXFileType^ myCAEXFile, 
 	String^ writerID
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static MetaInformation GetMetaInformation(
-	CAEXFileType myCAEXFile,
-	String writerID
 )
 ```
 

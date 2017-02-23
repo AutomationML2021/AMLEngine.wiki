@@ -3,7 +3,7 @@
 
 Getting a referenced SystemUnitClass. Use FindFastByPath for speed optimizations.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public SystemUnitFamilyType getReferencedSystemUnitClass(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function getReferencedSystemUnitClass ( 
-	systemUnitClassReference As String
-) As SystemUnitFamilyType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitFamilyType^ getReferencedSystemUnitClass(
 	String^ systemUnitClassReference
-)
-```
-
-**J#**<br />
-``` J#
-public SystemUnitFamilyType getReferencedSystemUnitClass(
-	String systemUnitClassReference
 )
 ```
 

@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'InstanceHierarchy'. CAEX-Wrapper is <a href="T_CAEX_ClassModel_InstanceHierarchyType">InstanceHierarchyType</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'InstanceHierarchy'. CAEX-Wrapper is <a href="T_CAE
 public const string INSTANCEHIERARCHY_STRING = "InstanceHierarchy"
 ```
 
-**VB**<br />
-``` VB
-Public Const INSTANCEHIERARCHY_STRING As String = "InstanceHierarchy"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ INSTANCEHIERARCHY_STRING = "InstanceHierarchy"
-```
-
-**J#**<br />
-``` J#
-public static final String INSTANCEHIERARCHY_STRING
 ```
 
 

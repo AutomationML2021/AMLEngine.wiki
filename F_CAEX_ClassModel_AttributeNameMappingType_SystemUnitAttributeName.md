@@ -3,7 +3,7 @@
 
 The system unit attribute name
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The system unit attribute name
 public AttributeNameMappingType.MemberAttribute_SystemUnitAttributeName SystemUnitAttributeName
 ```
 
-**VB**<br />
-``` VB
-Public SystemUnitAttributeName As AttributeNameMappingType.MemberAttribute_SystemUnitAttributeName
-```
-
 **C++**<br />
 ``` C++
 public:
 AttributeNameMappingType.MemberAttribute_SystemUnitAttributeName^ SystemUnitAttributeName
-```
-
-**J#**<br />
-``` J#
-public AttributeNameMappingType.MemberAttribute_SystemUnitAttributeName SystemUnitAttributeName
 ```
 
 

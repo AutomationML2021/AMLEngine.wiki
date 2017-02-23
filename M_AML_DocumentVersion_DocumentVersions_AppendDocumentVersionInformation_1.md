@@ -3,7 +3,7 @@
 
 This function sets the DocumentVersion information for a referenced document. If DocumentVersion information about the same document Identifier already exists, this DocumentVersion information is replaced.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static bool AppendDocumentVersionInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function AppendDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType,
-	documentIdentifier As String,
-	documentVersion As String,
-	<OutAttribute> ByRef error As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static bool AppendDocumentVersionInformation(
 	String^ documentIdentifier, 
 	String^ documentVersion, 
 	[OutAttribute] String^% error
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean AppendDocumentVersionInformation(
-	CAEXFileType myCAEXFile,
-	String documentIdentifier,
-	String documentVersion,
-	/** @attribute OutAttribute */ /** @ref */String error
 )
 ```
 

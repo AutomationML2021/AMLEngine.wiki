@@ -5,7 +5,7 @@
 
 This method adds a CAEX object to the hash list. If required, it performs validation steps and can auto repair some errors.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -20,17 +20,6 @@ public void AddObjToHashList(
 )
 ```
 
-**VB**<br />
-``` VB
-<ObsoleteAttribute>
-Public Sub AddObjToHashList ( 
-	withValidation As Boolean,
-	obj As CAEXObject,
-	iDAndNameErrorList As Dictionary(Of String, CAEXBasicObject),
-	autoRepair As Boolean
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -40,17 +29,6 @@ void AddObjToHashList(
 	CAEXObject^ obj, 
 	Dictionary<String^, CAEXBasicObject^>^ iDAndNameErrorList, 
 	bool autoRepair
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ObsoleteAttribute */
-public void AddObjToHashList(
-	boolean withValidation,
-	CAEXObject obj,
-	Dictionary<String, CAEXBasicObject> iDAndNameErrorList,
-	boolean autoRepair
 )
 ```
 

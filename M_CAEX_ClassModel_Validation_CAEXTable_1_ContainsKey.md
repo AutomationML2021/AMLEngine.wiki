@@ -3,7 +3,7 @@
 
 Determines whether the dictionary contains the specified key.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool ContainsKey(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function ContainsKey ( 
-	Key As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool ContainsKey(
 	String^ Key
-)
-```
-
-**J#**<br />
-``` J#
-public boolean ContainsKey(
-	String Key
 )
 ```
 

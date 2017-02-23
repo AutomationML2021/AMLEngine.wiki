@@ -3,7 +3,7 @@
 
 Appending a class instance object to this hierarchy. Only instance objects of <a href="T_CAEX_ClassModel_InternalElementType">InternalElementType</a> are inserted. This is an alternative call for <a href="M_CAEX_ClassModel_InstanceHierarchyType_Insert_Element">Insert_Element(TypeBase)</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_NewInstance(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_NewInstance ( 
-	newInstanceObject As TypeBase
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_NewInstance(
 	TypeBase^ newInstanceObject
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_NewInstance(
-	TypeBase newInstanceObject
 )
 ```
 

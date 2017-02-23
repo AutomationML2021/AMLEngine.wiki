@@ -3,20 +3,13 @@
 
 Gets or sets the reference partner side b Internal Element.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public SystemUnitClassType RefPartnerSideBElement { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property RefPartnerSideBElement As SystemUnitClassType
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property SystemUnitClassType^ RefPartnerSideBElement {
 	SystemUnitClassType^ get ();
 	void set (SystemUnitClassType^ value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public SystemUnitClassType get_RefPartnerSideBElement()
-/** @property */
-public void set_RefPartnerSideBElement(SystemUnitClassType value)
-
 ```
 
 

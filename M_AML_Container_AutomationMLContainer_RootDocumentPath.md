@@ -3,7 +3,7 @@
 
 Gets the file path to the root aml document when the container is already extracted. <a href="M_AML_Container_AutomationMLContainer_Extract">Extract(DirectoryInfo)</a> If the container is created from a stream source or no root document is found, the return value is `string.Empty`.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public string RootDocumentPath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function RootDocumentPath ( 
-	dirInfo As DirectoryInfo
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ RootDocumentPath(
 	DirectoryInfo^ dirInfo
-)
-```
-
-**J#**<br />
-``` J#
-public String RootDocumentPath(
-	DirectoryInfo dirInfo
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Inserts a new InternalLink as the first InternalLink if nothing else if explicit defined.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public InternalLinkType New_InternalLink(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_InternalLink ( 
-	name As String,
-	Optional asFirst As Boolean = true
-) As InternalLinkType
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalLinkType^ New_InternalLink(
 	String^ name, 
 	bool asFirst = true
-)
-```
-
-**J#**<br />
-``` J#
-public InternalLinkType New_InternalLink(
-	String name,
-	boolean asFirst = true
 )
 ```
 

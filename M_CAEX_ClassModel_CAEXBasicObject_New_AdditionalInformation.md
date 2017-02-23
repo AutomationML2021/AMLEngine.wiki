@@ -3,7 +3,7 @@
 
 Adding a new AdditionalInformation node to this basic object. It is allowed to insert more than one AdditionalInformation node
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,13 +14,6 @@ public anyType New_AdditionalInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_AdditionalInformation ( 
-	Optional asFirst As Boolean = true
-) As anyType
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -29,19 +22,12 @@ virtual anyType^ New_AdditionalInformation(
 ) sealed
 ```
 
-**J#**<br />
-``` J#
-public final anyType New_AdditionalInformation(
-	boolean asFirst = true
-)
-```
-
 
 #### Parameters
-&nbsp;<dl><dt>asFirst (Optional)</dt><dd>Type: System.Boolean<br />\[Missing <param name="asFirst"/> documentation for "M:CAEX_ClassModel.CAEXBasicObject.New_AdditionalInformation(System.Boolean)"\]</dd></dl>
+&nbsp;<dl><dt>asFirst (Optional)</dt><dd>Type: System.Boolean<br /></dd></dl>
 
 #### Return Value
-Type: <a href="T_CAEX_ClassModel_xs_anyType">anyType</a><br />A new AdditionalInformation node as type anyType
+Type: anyType<br />A new AdditionalInformation node as type anyType
 
 ## See Also
 

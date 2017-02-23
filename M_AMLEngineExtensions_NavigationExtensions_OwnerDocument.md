@@ -3,7 +3,7 @@
 
 returns a CAEXDocument of an XML node
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static CAEXDocument OwnerDocument(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function OwnerDocument ( 
-	elem As TypeBase
-) As CAEXDocument
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static CAEXDocument^ OwnerDocument(
 	TypeBase^ elem
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static CAEXDocument OwnerDocument(
-	TypeBase elem
 )
 ```
 

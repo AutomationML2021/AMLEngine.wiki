@@ -3,7 +3,7 @@
 
 Returns the CAEX path of this object, search able with <a href="M_CAEX_ClassModel_CAEXFileType_FindFastByPath">FindFastByPath(String, Boolean)</a> methods. Examples: "plant/unit/tank" or GUID:interface. If the full hierarchical Path is required, use the method HierarchyPath instead which delivers the full node path.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public string CAEXPath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function CAEXPath ( 
-	cObj As CAEXBasicObject
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ CAEXPath(
 	CAEXBasicObject^ cObj
-)
-```
-
-**J#**<br />
-``` J#
-public String CAEXPath(
-	CAEXBasicObject cObj
 )
 ```
 

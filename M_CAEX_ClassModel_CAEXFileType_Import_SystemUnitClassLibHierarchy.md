@@ -3,7 +3,7 @@
 
 Importing a SystemUnitClassLib from another document context. Unlike method Insert_SystemUnitClassLibHierarchy(..) SystemUnitClassLibs that are coming from other files can be inserted.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public SystemUnitClassLibType Import_SystemUnitClassLibHierarchy(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function Import_SystemUnitClassLibHierarchy ( 
-	systemUnitClassLib As SystemUnitClassLibType
-) As SystemUnitClassLibType
-```
-
 **C++**<br />
 ``` C++
 public:
 SystemUnitClassLibType^ Import_SystemUnitClassLibHierarchy(
 	SystemUnitClassLibType^ systemUnitClassLib
-)
-```
-
-**J#**<br />
-``` J#
-public SystemUnitClassLibType Import_SystemUnitClassLibHierarchy(
-	SystemUnitClassLibType systemUnitClassLib
 )
 ```
 

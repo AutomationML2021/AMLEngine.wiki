@@ -3,7 +3,7 @@
 
 The reference base system unit path
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The reference base system unit path
 public InternalElementType.MemberAttribute_RefBaseSystemUnitPath RefBaseSystemUnitPath
 ```
 
-**VB**<br />
-``` VB
-Public RefBaseSystemUnitPath As InternalElementType.MemberAttribute_RefBaseSystemUnitPath
-```
-
 **C++**<br />
 ``` C++
 public:
 InternalElementType.MemberAttribute_RefBaseSystemUnitPath^ RefBaseSystemUnitPath
-```
-
-**J#**<br />
-``` J#
-public InternalElementType.MemberAttribute_RefBaseSystemUnitPath RefBaseSystemUnitPath
 ```
 
 

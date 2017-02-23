@@ -3,7 +3,7 @@
 
 Split a model at defined split points, insert the appropriate ExternalReferences and proxy objects, save each of the parts split off and the remainder separately to file, and re-merge the parts split off for further processing as a whole, removing unneeded ExternalReferences again. Returns true if no error occurs.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,17 +17,6 @@ public static bool SaveSplitModelParts(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function SaveSplitModelParts ( 
-	doc As CAEXDocument,
-	filePath As String,
-	saveLibraries As Boolean,
-	prettyPrint As Boolean
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -37,17 +26,6 @@ static bool SaveSplitModelParts(
 	String^ filePath, 
 	bool saveLibraries, 
 	bool prettyPrint
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static boolean SaveSplitModelParts(
-	CAEXDocument doc,
-	String filePath,
-	boolean saveLibraries,
-	boolean prettyPrint
 )
 ```
 

@@ -3,7 +3,7 @@
 
 Get the VersionType of this header object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Get the VersionType of this header object.
 public VersionType Version { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property Version As VersionType
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property VersionType^ Version {
 	VersionType^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public VersionType get_Version()
-
 ```
 
 

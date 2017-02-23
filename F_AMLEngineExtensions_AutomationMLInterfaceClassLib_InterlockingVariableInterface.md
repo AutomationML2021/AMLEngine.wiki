@@ -3,7 +3,7 @@
 
 The interlocking variable interface class path (a Part 4 Interface)
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The interlocking variable interface class path (a Part 4 Interface)
 public const string InterlockingVariableInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/VariableInterface/InterlockingVariableInterface"
 ```
 
-**VB**<br />
-``` VB
-Public Const InterlockingVariableInterface As String = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/VariableInterface/InterlockingVariableInterface"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ InterlockingVariableInterface = "AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/VariableInterface/InterlockingVariableInterface"
-```
-
-**J#**<br />
-``` J#
-public static final String InterlockingVariableInterface
 ```
 
 

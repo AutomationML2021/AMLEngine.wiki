@@ -3,7 +3,7 @@
 
 Determines whether the specified InternalElement is master. The Method will block, if any update tasks are pending.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public bool IsMaster(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function IsMaster ( 
-	element As InternalElementType
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 bool IsMaster(
 	InternalElementType^ element
-)
-```
-
-**J#**<br />
-``` J#
-public boolean IsMaster(
-	InternalElementType element
 )
 ```
 

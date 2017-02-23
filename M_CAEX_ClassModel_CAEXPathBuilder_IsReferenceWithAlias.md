@@ -3,7 +3,7 @@
 
 Determines whether the specified reference is defined with an alias separator.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static bool IsReferenceWithAlias(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function IsReferenceWithAlias ( 
-	ClassReference As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
 static bool IsReferenceWithAlias(
 	String^ ClassReference
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean IsReferenceWithAlias(
-	String ClassReference
 )
 ```
 

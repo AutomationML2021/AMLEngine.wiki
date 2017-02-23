@@ -3,7 +3,7 @@
 
 returns the mapping elements, which are related to the specified role reference. The Relation is bound to any AttributeNameMapping or InterfaceNameMapping, which refers to an attribute or interface of the referenced role.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<CAEXBasicObject> MappingReferencesOfRoleReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function MappingReferencesOfRoleReference ( 
-	roleReference As IObjectWithRoleReference
-) As IEnumerable(Of CAEXBasicObject)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<CAEXBasicObject^>^ MappingReferencesOfRoleReference(
 	IObjectWithRoleReference^ roleReference
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<CAEXBasicObject> MappingReferencesOfRoleReference(
-	IObjectWithRoleReference roleReference
 )
 ```
 

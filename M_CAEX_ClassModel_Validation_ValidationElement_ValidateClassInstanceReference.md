@@ -3,7 +3,7 @@
 
 Validates the class instance reference.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -16,15 +16,6 @@ public static bool ValidateClassInstanceReference(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function ValidateClassInstanceReference ( 
-	classReference As String,
-	instance As XmlElement,
-	<OutAttribute> ByRef message As String
-) As Boolean
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -32,15 +23,6 @@ static bool ValidateClassInstanceReference(
 	String^ classReference, 
 	XmlElement^ instance, 
 	[OutAttribute] String^% message
-)
-```
-
-**J#**<br />
-``` J#
-public static boolean ValidateClassInstanceReference(
-	String classReference,
-	XmlElement instance,
-	/** @attribute OutAttribute */ /** @ref */String message
 )
 ```
 

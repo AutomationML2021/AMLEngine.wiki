@@ -3,20 +3,13 @@
 
 Gets or sets the update action.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public UpdateActionEnum UpdateAction { get; set; }
-```
-
-**VB**<br />
-``` VB
-Public Property UpdateAction As UpdateActionEnum
-	Get
-	Set
 ```
 
 **C++**<br />
@@ -26,15 +19,6 @@ property UpdateActionEnum UpdateAction {
 	UpdateActionEnum get ();
 	void set (UpdateActionEnum value);
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public UpdateActionEnum get_UpdateAction()
-/** @property */
-public void set_UpdateAction(UpdateActionEnum value)
-
 ```
 
 

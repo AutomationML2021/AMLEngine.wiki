@@ -3,7 +3,7 @@
 
 Adds a CAEX schema part retrieved from a stream resource to the package and creates a package - part relationship to the package using the relationship type <a href="F_AML_Container_AutomationMLContainer_RelationshipType_CAEXSchema">CAEXSchema</a>.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public PackagePart AddCAEXSchema(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function AddCAEXSchema ( 
-	inStream As Stream,
-	partUri As Uri
-) As PackagePart
-```
-
 **C++**<br />
 ``` C++
 public:
 PackagePart^ AddCAEXSchema(
 	Stream^ inStream, 
 	Uri^ partUri
-)
-```
-
-**J#**<br />
-``` J#
-public PackagePart AddCAEXSchema(
-	Stream inStream,
-	Uri partUri
 )
 ```
 

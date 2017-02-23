@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_CAEX_ClassModel_ClassInstantiationException">ClassInstantiationException</a> class.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public ClassInstantiationException(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	message As String,
-	inner As Exception
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 ClassInstantiationException(
 	String^ message, 
 	Exception^ inner
-)
-```
-
-**J#**<br />
-``` J#
-public ClassInstantiationException(
-	String message,
-	Exception inner
 )
 ```
 

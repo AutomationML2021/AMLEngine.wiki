@@ -3,7 +3,7 @@
 
 Gets the Attribute Path. For Nested Attributes the Path is a concatenation of all Attribute names of the ancestor attributes separated with a dot. For Root Attributes, the Path is identical to the Attribute name.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ Gets the Attribute Path. For Nested Attributes the Path is a concatenation of al
 public string AttributePath { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property AttributePath As String
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property String^ AttributePath {
 	String^ get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public String get_AttributePath()
-
 ```
 
 

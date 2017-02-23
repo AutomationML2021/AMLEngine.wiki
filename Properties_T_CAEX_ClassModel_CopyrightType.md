@@ -5,10 +5,8 @@ The <a href="T_CAEX_ClassModel_CopyrightType">CopyrightType</a> type exposes the
 
 
 ## Properties
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CAEX_ClassModel_CopyrightType_StaticInfo">StaticInfo</a></td><td>
-Gets the static information.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_xs_stringType_Value">Value</a></td><td>
-Gets or sets the value.
- (Inherited from <a href="T_CAEX_ClassModel_xs_stringType">stringType</a>.)</td></tr></table>&nbsp;
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")![Static member](media/static.gif "Static member")</td><td><a href="P_CAEX_ClassModel_CopyrightType_StaticInfo">StaticInfo</a></td><td>
+Gets the static information.</td></tr></table>&nbsp;
 <a href="#copyrighttype-properties">Back to Top</a>
 
 ## See Also

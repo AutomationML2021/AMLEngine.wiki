@@ -1,9 +1,9 @@
-# InterfaceClassType.GetAttribute Method (String)
+# InterfaceClassType.GetAttribute Method 
  
 
 Gets the attribute with the specified name.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,26 +14,12 @@ public AttributeType GetAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function GetAttribute ( 
-	name As String
-) As AttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
 virtual AttributeType^ GetAttribute(
 	String^ name
 ) sealed
-```
-
-**J#**<br />
-``` J#
-public final AttributeType GetAttribute(
-	String name
-)
 ```
 
 
@@ -50,4 +36,4 @@ Type: <a href="T_CAEX_ClassModel_AttributeType">AttributeType</a><br />Attribute
 
 
 #### Reference
-<a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType Class</a><br /><a href="Overload_CAEX_ClassModel_InterfaceClassType_GetAttribute">GetAttribute Overload</a><br /><a href="N_CAEX_ClassModel">CAEX_ClassModel Namespace</a><br />
+<a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType Class</a><br /><a href="N_CAEX_ClassModel">CAEX_ClassModel Namespace</a><br />

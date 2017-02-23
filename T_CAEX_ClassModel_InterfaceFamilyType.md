@@ -8,7 +8,7 @@ Class InterfaceFamilyType.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;TypeBase<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_CAEXBasicObject">CAEX_ClassModel.CAEXBasicObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_CAEXObject">CAEX_ClassModel.CAEXObject</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_CAEX_ClassModel_InterfaceClassType">CAEX_ClassModel.InterfaceClassType</a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.InterfaceFamilyType<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -18,22 +18,10 @@ public class InterfaceFamilyType : InterfaceClassType,
 	IInstantiable
 ```
 
-**VB**<br />
-``` VB
-Public Class InterfaceFamilyType
-	Inherits InterfaceClassType
-	Implements IInstantiable
-```
-
 **C++**<br />
 ``` C++
 public ref class InterfaceFamilyType : public InterfaceClassType, 
 	IInstantiable
-```
-
-**J#**<br />
-``` J#
-public class InterfaceFamilyType extends InterfaceClassType implements IInstantiable
 ```
 
 The InterfaceFamilyType type exposes the following members.
@@ -67,7 +55,7 @@ Gets a value indicating whether this instance is a collada interface.
 Gets a value indicating whether this instance is PLC open logic interface.
  (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InterfaceClassType_IsPLCOpenVariableInterface">IsPLCOpenVariableInterface</a></td><td>
 Gets a value indicating whether this instance is PLC open variable interface.
- (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td>Node</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InterfaceClassType_ReferencedClassName">ReferencedClassName</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InterfaceClassType_ReferencedClassName">ReferencedClassName</a></td><td>
 Gets the name of the referenced base class.
  (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_CAEX_ClassModel_InterfaceClassType_ReferencedClassPath">ReferencedClassPath</a></td><td>
 Gets the full path of the referenced base class.
@@ -102,8 +90,8 @@ Clones the node.
 Clones the node.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_ConsistencyCheck_ClassReference">ConsistencyCheck_ClassReference</a></td><td>
 Check if the given classPath is a valid path to an existent class in the AML file.
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CountElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceFamilyType_CreateClassInstance">CreateClassInstance</a></td><td>
-Creates an instance of this class and returns the instance as an new InterfaceClassType.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>CreateElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_CreateInterfaceFamilyClass">CreateInterfaceFamilyClass</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceFamilyType_CreateClassInstance">CreateClassInstance</a></td><td>
+Creates an instance of this class and returns the instance as an new InterfaceClassType.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_CreateInterfaceFamilyClass">CreateInterfaceFamilyClass</a></td><td>
 Create an InterfaceClass from this interface (e.g. ExternalInterface). An InterfaceClass is of type InterfaceFamilyType and may contain InterfaceFamilyTypes as child elements.
  (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_Descendants">Descendants(Type)</a></td><td>
 Gets all Descendants of this instance which are of the specified descendantType. This returns all subordinate Children and their Descendants.
@@ -119,14 +107,14 @@ Determines, if the specified Object and the current Object are equal.
 Resolve a reference to an InternalElement and return the referenced element if found. Use FindFastByID for speed optimizations.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_FirstAncestor__1">FirstAncestor(T)</a></td><td>
 Gets the first ancestor of the specified type for this CaexObject
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_GetAttribute">GetAttribute(String)</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_GetAttribute">GetAttribute</a></td><td>
 Gets the attribute with the specified name.
- (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetAttribute(MemberInfo)</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_getAttributeField">getAttributeField</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceClassType_getAttributeField">getAttributeField</a></td><td>
 Getting this Attributes collection
  (Inherited from <a href="T_CAEX_ClassModel_InterfaceClassType">InterfaceClassType</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceFamilyType_getClassForPath">getClassForPath</a></td><td>
 Resolving a reference to a base class if this interface class has a reference to a base class</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_InterfaceFamilyType_GetDerivedAttributes">GetDerivedAttributes</a></td><td>
 Gets the derived attributes.
- (Overrides <a href="M_CAEX_ClassModel_InterfaceClassType_GetDerivedAttributes">InterfaceClassType.GetDerivedAttributes(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementFirst</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>GetElementLast</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_getFullNodePath">getFullNodePath</a></td><td>
+ (Overrides <a href="M_CAEX_ClassModel_InterfaceClassType_GetDerivedAttributes">InterfaceClassType.GetDerivedAttributes(Boolean)</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_getFullNodePath">getFullNodePath</a></td><td>
 Getting the full path from document root to the specified XmlNode. As name of an XmlNode is the value of the contained attribute "name" taken. Hierarchies are separated via the path separator (slash '/'). The name of the document root element CAEXFile is not contained in the path.
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_GetHashCode">GetHashCode</a></td><td>
 Returns a hash code for this instance.
@@ -171,7 +159,7 @@ Adding a new Interface class to this object.</td></tr><tr><td>![Public method](m
 Creating a new revision element. According to CAEX schema each revision element must contain at least the two sub elements "RevisionDate" and "AuthorName". They are created with this revision object. The sibling order according to the CAEX Schema is preserved in that way, that revision nodes are always inserted nodes of type VersionType
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_New_Version">New_Version</a></td><td>
 Creating a new version element. An exception is thrown when a version element is already present. The sibling order according to the CAEX Schema is preserved in that way, that version nodes are always inserted after nodes of type DescriptionType
- (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveAttribute</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElement</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td>RemoveElementAt</td><td> (Inherited from TypeBase.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
+ (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXBasicObject_RemoveHeader">RemoveHeader</a></td><td>
 Removing all header elements from this basic object
  (Inherited from <a href="T_CAEX_ClassModel_CAEXBasicObject">CAEXBasicObject</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_CAEX_ClassModel_CAEXObject_SetDescription">SetDescription</a></td><td>
 This method sets a description. If no description exists, it is created.

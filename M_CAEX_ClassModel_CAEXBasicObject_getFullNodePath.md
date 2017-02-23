@@ -3,7 +3,7 @@
 
 Getting the full path from document root to the specified XmlNode. As name of an XmlNode is the value of the contained attribute "name" taken. Hierarchies are separated via the path separator (slash '/'). The name of the document root element CAEXFile is not contained in the path.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public string getFullNodePath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function getFullNodePath ( 
-	xmlNode As XmlNode
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 String^ getFullNodePath(
 	XmlNode^ xmlNode
-)
-```
-
-**J#**<br />
-``` J#
-public String getFullNodePath(
-	XmlNode xmlNode
 )
 ```
 

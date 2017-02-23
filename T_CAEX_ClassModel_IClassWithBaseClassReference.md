@@ -3,7 +3,7 @@
 
 Interface IClassWithBaseClassReference
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,9 @@ Interface IClassWithBaseClassReference
 public interface IClassWithBaseClassReference : IObjectWithAttributes
 ```
 
-**VB**<br />
-``` VB
-Public Interface IClassWithBaseClassReference
-	Inherits IObjectWithAttributes
-```
-
 **C++**<br />
 ``` C++
 public interface class IClassWithBaseClassReference : IObjectWithAttributes
-```
-
-**J#**<br />
-``` J#
-public interface IClassWithBaseClassReference extends IObjectWithAttributes
 ```
 
 The IClassWithBaseClassReference type exposes the following members.

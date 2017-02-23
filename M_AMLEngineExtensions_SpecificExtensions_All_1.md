@@ -3,7 +3,7 @@
 
 provides the CAEXDocument.InterfaceClassLib as IEnumerable
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static IEnumerable<InterfaceClassLibType> All(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function All ( 
-	obj As CAEXFileType.MemberElement_InterfaceClassLib
-) As IEnumerable(Of InterfaceClassLibType)
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static IEnumerable<InterfaceClassLibType^>^ All(
 	CAEXFileType.MemberElement_InterfaceClassLib^ obj
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static IEnumerable<InterfaceClassLibType> All(
-	CAEXFileType.MemberElement_InterfaceClassLib obj
 )
 ```
 

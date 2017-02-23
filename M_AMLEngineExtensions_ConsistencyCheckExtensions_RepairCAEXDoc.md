@@ -5,7 +5,7 @@
 
 Repairs this CAEX document against missing or double ID's, missing vendor specific meta information, wrong schema name, wrong schema location
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -18,16 +18,6 @@ public static int RepairCAEXDoc(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-<ObsoleteAttribute>
-Public Shared Function RepairCAEXDoc ( 
-	myDoc As CAEXDocument,
-	ByRef repairList As Dictionary(Of String, CAEXBasicObject)
-) As Integer
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -36,16 +26,6 @@ public:
 static int RepairCAEXDoc(
 	CAEXDocument^ myDoc, 
 	Dictionary<String^, CAEXBasicObject^>^% repairList
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-/** @attribute ObsoleteAttribute */
-public static int RepairCAEXDoc(
-	CAEXDocument myDoc,
-	/** @ref */Dictionary<String, CAEXBasicObject> repairList
 )
 ```
 

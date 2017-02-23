@@ -3,7 +3,7 @@
 
 returns a collection of registered InternalLinks for the specified external interface.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel_Validation">CAEX_ClassModel.Validation</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public IEnumerable<CAEXBasicObject> InternalLinkReferences(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function InternalLinkReferences ( 
-	externalInterface As InterfaceClassType
-) As IEnumerable(Of CAEXBasicObject)
-```
-
 **C++**<br />
 ``` C++
 public:
 IEnumerable<CAEXBasicObject^>^ InternalLinkReferences(
 	InterfaceClassType^ externalInterface
-)
-```
-
-**J#**<br />
-``` J#
-public IEnumerable<CAEXBasicObject> InternalLinkReferences(
-	InterfaceClassType externalInterface
 )
 ```
 

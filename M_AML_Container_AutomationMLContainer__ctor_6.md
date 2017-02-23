@@ -3,7 +3,7 @@
 
 Initializes a new instance of the <a href="T_AML_Container_AutomationMLContainer">AutomationMLContainer</a> class using the specified container file to load or save the package.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -17,16 +17,6 @@ public AutomationMLContainer(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub New ( 
-	containerFilePath As String,
-	packageMode As FileMode,
-	packageAccess As FileAccess,
-	packageShare As FileShare
-)
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -34,16 +24,6 @@ AutomationMLContainer(
 	String^ containerFilePath, 
 	FileMode packageMode, 
 	FileAccess packageAccess, 
-	FileShare packageShare
-)
-```
-
-**J#**<br />
-``` J#
-public AutomationMLContainer(
-	String containerFilePath,
-	FileMode packageMode,
-	FileAccess packageAccess,
 	FileShare packageShare
 )
 ```

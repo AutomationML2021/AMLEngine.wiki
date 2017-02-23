@@ -3,7 +3,7 @@
 
 Returns the AutomationML Version of CAEX-File. This string is automatically be set by the AutomationML engine while creating a new CAEX document.
 
-**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AMLEngineExtensions">AMLEngineExtensions</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,28 +14,12 @@ public static string GetAutomationMLVersion(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetAutomationMLVersion ( 
-	caexFile As CAEXFileType
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 [ExtensionAttribute]
 static String^ GetAutomationMLVersion(
 	CAEXFileType^ caexFile
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static String GetAutomationMLVersion(
-	CAEXFileType caexFile
 )
 ```
 

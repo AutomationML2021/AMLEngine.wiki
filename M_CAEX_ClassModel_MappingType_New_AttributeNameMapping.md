@@ -3,7 +3,7 @@
 
 Adding a new AttributeNameMapping to this MappingObject. An AttributeNameMapping allows the definition of the mapping between attribute names of corresponding RoleClasses and SystemUnitClasses.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public AttributeNameMappingType New_AttributeNameMapping(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_AttributeNameMapping ( 
-	systemUnitAttributeName As String,
-	roleAttributeName As String
-) As AttributeNameMappingType
-```
-
 **C++**<br />
 ``` C++
 public:
 AttributeNameMappingType^ New_AttributeNameMapping(
 	String^ systemUnitAttributeName, 
 	String^ roleAttributeName
-)
-```
-
-**J#**<br />
-``` J#
-public AttributeNameMappingType New_AttributeNameMapping(
-	String systemUnitAttributeName,
-	String roleAttributeName
 )
 ```
 

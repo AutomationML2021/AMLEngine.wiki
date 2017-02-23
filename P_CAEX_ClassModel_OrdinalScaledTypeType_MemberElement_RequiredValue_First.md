@@ -3,19 +3,13 @@
 
 Gets the first.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
 **C#**<br />
 ``` C#
 public anyType First { get; }
-```
-
-**VB**<br />
-``` VB
-Public ReadOnly Property First As anyType
-	Get
 ```
 
 **C++**<br />
@@ -26,16 +20,9 @@ property anyType^ First {
 }
 ```
 
-**J#**<br />
-``` J#
-/** @property */
-public anyType get_First()
-
-```
-
 
 #### Property Value
-Type: <a href="T_CAEX_ClassModel_xs_anyType">anyType</a><br />The first.
+Type: anyType<br />The first.
 
 ## See Also
 

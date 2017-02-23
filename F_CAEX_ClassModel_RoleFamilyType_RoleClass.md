@@ -3,7 +3,7 @@
 
 The role class
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The role class
 public RoleFamilyType.MemberElement_RoleClass RoleClass
 ```
 
-**VB**<br />
-``` VB
-Public RoleClass As RoleFamilyType.MemberElement_RoleClass
-```
-
 **C++**<br />
 ``` C++
 public:
 RoleFamilyType.MemberElement_RoleClass^ RoleClass
-```
-
-**J#**<br />
-``` J#
-public RoleFamilyType.MemberElement_RoleClass RoleClass
 ```
 
 

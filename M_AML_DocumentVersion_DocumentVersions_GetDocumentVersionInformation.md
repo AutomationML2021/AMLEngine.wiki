@@ -3,7 +3,7 @@
 
 This function returns the DocumentVersion Information from the AutomationML document with the specified document Identifier, otherwise null.
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,15 +15,6 @@ public static DocumentVersionInformation GetDocumentVersionInformation(
 )
 ```
 
-**VB**<br />
-``` VB
-<ExtensionAttribute>
-Public Shared Function GetDocumentVersionInformation ( 
-	myCAEXFile As CAEXFileType,
-	documentIdentifier As String
-) As DocumentVersionInformation
-```
-
 **C++**<br />
 ``` C++
 public:
@@ -31,15 +22,6 @@ public:
 static DocumentVersionInformation^ GetDocumentVersionInformation(
 	CAEXFileType^ myCAEXFile, 
 	String^ documentIdentifier
-)
-```
-
-**J#**<br />
-``` J#
-/** @attribute ExtensionAttribute */
-public static DocumentVersionInformation GetDocumentVersionInformation(
-	CAEXFileType myCAEXFile,
-	String documentIdentifier
 )
 ```
 

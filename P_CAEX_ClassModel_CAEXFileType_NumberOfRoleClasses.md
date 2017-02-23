@@ -3,7 +3,7 @@
 
 number of checked RoleClasses
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,25 +12,12 @@ number of checked RoleClasses
 public int NumberOfRoleClasses { get; }
 ```
 
-**VB**<br />
-``` VB
-Public ReadOnly Property NumberOfRoleClasses As Integer
-	Get
-```
-
 **C++**<br />
 ``` C++
 public:
 property int NumberOfRoleClasses {
 	int get ();
 }
-```
-
-**J#**<br />
-``` J#
-/** @property */
-public int get_NumberOfRoleClasses()
-
 ```
 
 

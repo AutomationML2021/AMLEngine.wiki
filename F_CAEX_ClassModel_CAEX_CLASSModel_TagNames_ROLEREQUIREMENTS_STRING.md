@@ -3,7 +3,7 @@
 
 The Name of the CAEX-Element 'RoleRequirements'. The CAEX-Wrapper is <a href="T_CAEX_ClassModel_RoleRequirementsType">RoleRequirementsType</a>.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The Name of the CAEX-Element 'RoleRequirements'. The CAEX-Wrapper is <a href="T_
 public const string ROLEREQUIREMENTS_STRING = "RoleRequirements"
 ```
 
-**VB**<br />
-``` VB
-Public Const ROLEREQUIREMENTS_STRING As String = "RoleRequirements"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ ROLEREQUIREMENTS_STRING = "RoleRequirements"
-```
-
-**J#**<br />
-``` J#
-public static final String ROLEREQUIREMENTS_STRING
 ```
 
 

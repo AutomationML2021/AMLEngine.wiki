@@ -3,7 +3,7 @@
 
 Adds a Collada schema file to the package and creates a package - part relationship to the package using <a href="F_AML_Container_AutomationMLContainer_RelationshipType_ColladaSchema">ColladaSchema</a>.
 
-**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_Container">AML.Container</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,28 +15,12 @@ public PackagePart AddColladaSchema(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function AddColladaSchema ( 
-	fileName As String,
-	partUri As Uri
-) As PackagePart
-```
-
 **C++**<br />
 ``` C++
 public:
 PackagePart^ AddColladaSchema(
 	String^ fileName, 
 	Uri^ partUri
-)
-```
-
-**J#**<br />
-``` J#
-public PackagePart AddColladaSchema(
-	String fileName,
-	Uri partUri
 )
 ```
 

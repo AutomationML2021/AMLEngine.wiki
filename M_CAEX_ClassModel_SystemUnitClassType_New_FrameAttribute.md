@@ -3,7 +3,7 @@
 
 Creates a new frame attribute for this object. Position information is internally stored in more than one CAEX attribute.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public FrameAttributeType New_FrameAttribute(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Function New_FrameAttribute ( 
-	frameValues As FrameValues
-) As FrameAttributeType
-```
-
 **C++**<br />
 ``` C++
 public:
 FrameAttributeType^ New_FrameAttribute(
 	FrameValues^ frameValues
-)
-```
-
-**J#**<br />
-``` J#
-public FrameAttributeType New_FrameAttribute(
-	FrameValues frameValues
 )
 ```
 

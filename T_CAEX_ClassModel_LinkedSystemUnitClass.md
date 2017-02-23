@@ -6,7 +6,7 @@ Class LinkedSystemUnitClass.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;<a href="T_CAEX_ClassModel_LinkedObjects">CAEX_ClassModel.LinkedObjects</a><br />&nbsp;&nbsp;&nbsp;&nbsp;CAEX_ClassModel.LinkedSystemUnitClass<br />
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -15,20 +15,9 @@ System.Object<br />&nbsp;&nbsp;<a href="T_CAEX_ClassModel_LinkedObjects">CAEX_Cl
 public class LinkedSystemUnitClass : LinkedObjects
 ```
 
-**VB**<br />
-``` VB
-Public Class LinkedSystemUnitClass
-	Inherits LinkedObjects
-```
-
 **C++**<br />
 ``` C++
 public ref class LinkedSystemUnitClass : public LinkedObjects
-```
-
-**J#**<br />
-``` J#
-public class LinkedSystemUnitClass extends LinkedObjects
 ```
 
 The LinkedSystemUnitClass type exposes the following members.

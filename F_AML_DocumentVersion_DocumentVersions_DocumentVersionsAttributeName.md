@@ -3,7 +3,7 @@
 
 The document versions attribute name
 
-**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_AML_DocumentVersion">AML.DocumentVersion</a><br />**Assembly:**&nbsp;AMLEngineExtensions (in AMLEngineExtensions.dll) Version: 3.5
 
 ## Syntax
 
@@ -12,20 +12,10 @@ The document versions attribute name
 public const string DocumentVersionsAttributeName = "DocumentVersions"
 ```
 
-**VB**<br />
-``` VB
-Public Const DocumentVersionsAttributeName As String = "DocumentVersions"
-```
-
 **C++**<br />
 ``` C++
 public:
 literal String^ DocumentVersionsAttributeName = "DocumentVersions"
-```
-
-**J#**<br />
-``` J#
-public static final String DocumentVersionsAttributeName
 ```
 
 

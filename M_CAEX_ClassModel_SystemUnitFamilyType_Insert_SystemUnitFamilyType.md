@@ -3,7 +3,7 @@
 
 Appending a <a href="T_CAEX_ClassModel_SystemUnitFamilyType">SystemUnitFamilyType</a> object into this object.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public void Insert_SystemUnitFamilyType(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Sub Insert_SystemUnitFamilyType ( 
-	systemUnitFamilyType As SystemUnitFamilyType
-)
-```
-
 **C++**<br />
 ``` C++
 public:
 void Insert_SystemUnitFamilyType(
 	SystemUnitFamilyType^ systemUnitFamilyType
-)
-```
-
-**J#**<br />
-``` J#
-public void Insert_SystemUnitFamilyType(
-	SystemUnitFamilyType systemUnitFamilyType
 )
 ```
 

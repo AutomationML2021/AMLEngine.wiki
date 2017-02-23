@@ -3,7 +3,7 @@
 
 Builds the Reference-Path which includes all Names of CAEXObjects in the given list of elements.
 
-**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5.0.0 (3.5.0.0)
+**Namespace:**&nbsp;<a href="N_CAEX_ClassModel">CAEX_ClassModel</a><br />**Assembly:**&nbsp;AMLEngine (in AMLEngine.dll) Version: 3.5
 
 ## Syntax
 
@@ -14,25 +14,11 @@ public static string CAEXPath(
 )
 ```
 
-**VB**<br />
-``` VB
-Public Shared Function CAEXPath ( 
-	elements As IEnumerable(Of XmlElement)
-) As String
-```
-
 **C++**<br />
 ``` C++
 public:
 static String^ CAEXPath(
 	IEnumerable<XmlElement^>^ elements
-)
-```
-
-**J#**<br />
-``` J#
-public static String CAEXPath(
-	IEnumerable<XmlElement> elements
 )
 ```
 
