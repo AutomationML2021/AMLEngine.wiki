@@ -1,6 +1,6 @@
 - [Introduction](welcome)  
 - [Version History](Version history)
-  - [Version 3.4](Version 3.4)
+  - [Version 3.5](Version 3.4)
   - [Version 3.1](Version 3.0)
   - [Version 2.1](Version 2.1)
   - [Version 2.0](Version 2.0)
