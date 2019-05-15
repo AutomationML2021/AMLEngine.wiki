@@ -10,25 +10,28 @@ Loading a Document
 
 
 **C#**<br />
-``` C#
+
+```c#
 // using CAEX_ClassModel;
 
 var document = CAEXDocument.LoadFromFile ("myFile.aml");
-```</li><li id="Saving">
+```
+</li><li id="Saving">
 Saving a Document
 
 
 **C#**<br />
-``` C#
+```c#
 // using CAEX_ClassModel;
 
 CAEXDocument.SaveToFile ("myFile.aml", true);
-```</li><li id="BrowseExample">
+```
+</li><li id="BrowseExample">
 Traversing a Document with the <a href="P_CAEX_ClassModel_CAEXDocument_CAEXFile">CAEXFile</a>.
 
 
 **C#**<br />
-``` C#
+```c#
 // using CAEX_ClassModel;
 
 var document = CAEXDocument.LoadFromFile("myFile.aml");
@@ -42,12 +45,13 @@ foreach (var instanceHierary in document.CaexFile.InstanceHierarchies())
         // ToDo: import internal Element
     }
 }
-```</li><li>
+```
+</li><li>
 Validating a Document
 
 
 **C#**<br />
-``` C#
+``` c#
 // using CAEX_ClassModel;
 
 CEXDocument document = CAEXDocument.LoadFromFile (filepath);
@@ -69,12 +73,13 @@ foreach ( var isValidated in document.ValidateAll())
         }
     }
 }
-```</li><li id="RoleRef">
+```
+</li><li id="RoleRef">
 Accessing all InternalElement which have References to a specific RoleClass using: <a href="M_CAEX_ClassModel_Validation_CAEXTables_RegisteredReferences">RegisteredReferences</a>
 
 
 **C#**<br />
-``` C#
+``` c#
 // using CAEX_ClassModel;
 
 CAEXDocument document = CAEXDocument.LoadFromFile (filepath);
@@ -101,12 +106,13 @@ if (myRole != null)
         }
     }
 }
-```</li><li>
+```
+</li><li>
 Accessing all InternalElement - References to a specific RoleClass and its Specializations
 
 
 **C#**<br />
-``` C#
+``` c#
 // using CAEX_ClassModel;
 // using System.Linq;
 
@@ -135,4 +141,5 @@ foreach ( var key in keys )
         }
     }
 }
-```</li></ol>&nbsp;
+```
+</li></ol>&nbsp;
